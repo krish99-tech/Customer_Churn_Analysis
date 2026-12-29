@@ -144,7 +144,6 @@ jupyter notebook krish_project.ipynb
 
 ## Limitations
 
-- The original Excel dataset is not included in the repository.
 - Customer tenure for active subscriptions is calculated using the execution date.
 - The analysis identifies patterns and associations but does not establish causal relationships.
 
