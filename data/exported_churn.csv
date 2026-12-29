@@ -1,0 +1,1001 @@
+customerid,subscription_start_date,subscription_type,renewal_date,plan_type,contract_type,cancellation_date,cancellation_reason,monthly_charges,cltv,churn_score,churn_flag,customer_name,country,state,gender,dob,complaint_date,escalations,csat_score,complaint_count
+0001-QAHFT,2020-06-04,Organic,2024-06-04,Standard,Annual,2024-06-18,Billing issues,15.93,391,64,Yes,Kavya iyer,India,Delhi,Female,1999-07-14,,,,
+0002-RXCKA,2023-10-15,Paid,2023-11-15,Basic,Monthly,,,9.91,363,27,No,Tara mishra,India,Uttar Pradesh,Male,1965-07-31,,,,
+0003-FNAFQ,2022-07-07,Paid,2023-07-07,Basic,Annual,,,6.19,486,42,No,Kabir das,India,Gujarat,Female,1980-04-07,2023-11-30,Y,40.0,1.0
+0004-OFPVA,2019-03-18,Refferal,2019-06-18,Premium,Monthly,,,20.82,875,60,No,Keshav shah,India,Maharashtra,Male,,2024-09-07,N,70.0,1.0
+0005-USIEY,2022-02-26,Organic,2025-02-26,Premium,Annual,2025-03-28,Price too high,18.03,358,50,Yes,Ira kapoor,India,Telangana,Female,1996-06-28,,,,
+0006-ICCWP,2020-06-07,Paid,2025-06-07,Basic,Annual,,,9.22,981,25,No,Ishaan mehta,India,Telangana,Female,1960-12-09,2025-12-25,Y,40.0,2.0
+0007-USNZJ,2021-03-19,Paid,2026-03-19,Standard,Annual,,,14.82,515,61,No,Aanya sharma,India,Tamil Nadu,Male,1983-03-20,,,,
+0008-OVQWP,2022-11-04,Paid,2023-03-04,Standard,Monthly,,,14.61,361,45,No,Keshav kapoor,India,Telangana,Female,1958-05-10,,,,
+0009-SBFHC,2019-07-23,Organic,2019-11-23,Standard,Monthly,,,16.71,940,20,No,Ishaan das,India,Tamil Nadu,Female,1984-05-14,2024-01-30,N,70.0,1.0
+0010-GCHQJ,2023-08-29,Refferal,2023-11-29,Standard,Monthly,,,12.09,924,40,No,Dev kapoor,India,Karnataka,Male,1955-05-15,2025-01-19,N,90.0,2.0
+0011-JFGYQ,2020-08-15,Organic,2021-08-15,Premium,Annual,2021-09-15,No longer needed,23.34,3100,45,Yes,Saanvi das,India,Tamil Nadu,Male,1957-01-06,2025-08-01,N,90.0,1.0
+0012-PESEJ,2023-10-03,Organic,2026-10-03,Basic,Two Year,2025-10-01,Price too high,6.85,905,45,Yes,Kabir patel,India,Delhi,Male,1969-02-16,2022-12-08,N,90.0,1.0
+0013-ZQORV,2019-07-02,Organic,2019-09-02,Premium,Monthly,2019-10-14,Other,25.97,2354,59,Yes,Rohan patel,India,Tamil Nadu,Male,,,,,
+0014-UFAIG,2022-01-22,Refferal,2024-01-22,Basic,Two Year,,,7.47,609,1,No,Ira verma,India,Maharashtra,Female,1962-09-22,2022-08-26,Y,100.0,1.0
+0015-FYWIR,2021-10-30,Organic,2024-10-30,Standard,Two Year,,,16.39,603,1,No,Aditya kapoor,USA,Texas,Female,2002-11-11,,,,
+0016-KXLGG,2023-02-05,Organic,2024-02-05,Premium,Annual,,,25.04,2043,18,No,Raghav kumar,India,Uttar Pradesh,Male,1997-03-19,2024-03-09,Y,10.0,2.0
+0017-OGPXK,2022-01-24,Paid,2026-01-24,Standard,Two Year,2025-12-10,Moving,14.2,1207,34,Yes,Aarav patel,India,Uttar Pradesh,Male,1998-09-26,,,,
+0018-FZNCB,2021-11-16,Organic,2023-11-16,Premium,Annual,,,29.78,1472,36,No,Lalita joshi,India,Karnataka,Female,1984-03-27,2024-06-25,Y,40.0,1.0
+0019-CQUKB,2022-01-09,Organic,2022-02-09,Standard,Monthly,,,14.23,666,11,No,Keshav mishra,India,Karnataka,Female,1985-07-26,,,,
+0020-JZNZW,2023-08-25,Refferal,2025-08-25,Standard,Annual,,,14.37,493,1,No,Arjun gupta,USA,California,Male,1998-08-28,2022-10-17,N,40.0,1.0
+0021-ASRNG,2022-09-30,Organic,2022-11-30,Premium,Monthly,,,28.68,1656,59,No,Ananya reddy,USA,California,Male,1988-12-29,,,,
+0022-QCLLY,2022-05-13,Refferal,2025-05-13,Premium,Annual,,,19.8,1179,25,No,Lalita mehta,India,Delhi,Female,1995-08-22,2024-09-28,Y,100.0,1.0
+0023-WGNEX,2023-10-03,Organic,2023-11-03,Standard,Monthly,,,11.25,618,31,No,Saanvi sharma,India,Telangana,Female,1963-01-04,,,,
+0024-WHQPD,2023-06-07,Organic,2024-06-07,Standard,Annual,,,13.55,1082,1,No,Arjun mishra,Canada,Ontario,Female,1987-03-25,,,,
+0025-TOUNA,2021-09-25,Paid,2022-02-25,Premium,Monthly,,,20.68,667,19,No,Priya singh,India,Gujarat,Female,1970-07-23,,,,
+0026-IAYWV,2022-04-04,Refferal,2026-04-04,Basic,Annual,2026-04-21,Poor service,7.16,706,57,Yes,Ishaan iyer,India,Karnataka,Male,1956-05-29,,,,
+0027-HBWYC,2023-09-07,Paid,2024-09-07,Premium,Annual,2024-09-25,Moving,20.97,683,31,Yes,Nisha singh,USA,California,Male,1993-03-11,2025-09-10,N,100.0,2.0
+0028-MBTTD,2020-10-01,Paid,2021-02-01,Basic,Monthly,,,6.6,237,37,No,Ira kapoor,Canada,Ontario,Female,1979-02-26,,,,
+0029-MOGWL,2022-04-02,Organic,2026-04-02,Standard,Annual,2026-04-06,Poor service,14.25,1466,42,Yes,Kabir reddy,India,Delhi,Male,2002-03-24,2025-12-28,N,100.0,3.0
+0030-FOSFI,2021-12-30,Paid,2022-05-30,Basic,Monthly,,,8.45,368,24,No,Nisha sharma,USA,California,,1983-01-13,,,,
+0031-ZQLND,2021-09-09,Organic,2022-02-09,Standard,Monthly,2021-12-13,Poor service,14.6,1464,42,Yes,Dev singh,India,Telangana,Female,1981-06-07,,,,
+0032-FIPFF,2019-06-01,Refferal,2019-07-01,Premium,Monthly,,,28.74,1009,67,No,Pooja mehta,USA,California,Male,1959-08-19,2024-04-12,N,20.0,1.0
+0033-BQFXW,2022-08-03,Organic,2024-08-03,Premium,Annual,2024-08-03,Poor service,22.88,1818,54,Yes,Kabir sharma,India,Tamil Nadu,Female,1979-09-10,2024-02-13,Y,50.0,1.0
+0034-BGRFD,2020-01-18,Refferal,2022-01-18,Standard,Two Year,,,12.92,604,8,No,Rohan das,India,Gujarat,Female,1998-07-03,,,,
+0035-YOMUU,2019-02-14,Organic,2025-02-14,Standard,Two Year,,,15.49,422,46,No,Pooja reddy,India,West Bengal,Female,1976-05-07,2022-02-05,N,40.0,1.0
+0036-ECLLM,2021-05-28,Organic,2021-06-28,Basic,Monthly,2021-08-07,No longer needed,8.78,582,30,Yes,Priya mehta,India,Uttar Pradesh,Male,1990-10-10,2023-07-31,Y,100.0,1.0
+0037-SRZCK,2023-03-28,Refferal,2024-03-28,Premium,Annual,2024-04-05,Price too high,19.51,1736,59,Yes,Dev kapoor,India,West Bengal,Female,1956-01-24,,,,
+0038-IWGEL,2022-01-24,Paid,2023-01-24,Standard,Annual,,,13.76,292,1,No,Ananya mehta,India,West Bengal,Male,1979-06-16,2024-01-17,Y,90.0,3.0
+0039-KHGYL,2020-07-08,Paid,2020-08-08,Basic,Monthly,,,9.35,885,3,No,Ananya nair,India,,Male,1971-02-21,2025-08-04,Y,30.0,3.0
+0040-WOBZV,2020-06-26,Refferal,2025-06-26,Premium,Annual,,,24.45,1174,33,No,Vivaan sharma,India,Tamil Nadu,Female,1972-04-27,2025-12-08,Y,20.0,1.0
+0041-ZYWEM,2021-03-21,Organic,2026-03-21,Standard,Annual,,,12.86,763,44,No,Diya joshi,India,Karnataka,Male,1966-08-27,,,,
+0042-FKBJZ,2020-11-01,Refferal,2021-02-01,Standard,Monthly,2020-12-18,Billing issues,15.81,797,58,Yes,Kabir das,USA,Texas,Male,1995-09-06,2022-11-07,N,10.0,1.0
+0043-GULKY,2020-01-05,Paid,2020-05-05,Standard,Monthly,,,12.47,1503,27,No,Vivaan mehta,India,West Bengal,Female,1984-11-04,,,,
+0044-ZOSEH,2019-08-21,Refferal,2019-09-21,Standard,Monthly,2019-11-06,Other,15.09,1171,48,Yes,Ira kumar,India,Delhi,Male,,,,,
+0045-ZPOTB,2021-03-19,Refferal,2021-06-19,Basic,Monthly,,,7.63,143,1,No,Priya singh,India,,Male,1956-09-06,,,,
+0046-PNWEY,2020-06-16,Refferal,2020-11-16,Basic,Monthly,2020-09-20,Poor service,7.51,645,40,Yes,Ira verma,India,Uttar Pradesh,Female,,,,,
+0047-CEPRG,2023-07-11,Refferal,2023-12-11,Premium,Monthly,2024-02-06,Other,20.99,1660,45,Yes,Ananya joshi,Canada,Ontario,Female,1987-03-15,2024-04-01,N,80.0,1.0
+0048-DXGPQ,2020-07-15,Paid,2025-07-15,Premium,Annual,,,23.21,437,51,No,Neha kumar,India,Uttar Pradesh,Male,1981-01-05,2023-06-20,N,100.0,1.0
+0049-KPNYF,2020-06-20,Refferal,2020-09-20,Standard,Monthly,,,13.53,1153,36,No,Ishaan sharma,India,Uttar Pradesh,Female,1971-12-31,2025-02-13,Y,50.0,1.0
+0050-SGKRH,2019-03-01,Paid,2022-03-01,Standard,Annual,2022-03-05,Switched to competitor,16.78,1746,19,Yes,Vivaan shah,India,Uttar Pradesh,Male,1956-06-21,,,,
+0051-ITBLZ,2020-05-11,Refferal,2023-05-11,Standard,Annual,,,15.78,961,36,No,Aditya sharma,India,Delhi,Female,1975-11-26,,,,
+0052-ZBFGY,2020-01-13,Paid,2023-01-13,Premium,Annual,2023-02-02,Switched to competitor,21.46,1165,47,Yes,Dev mishra,USA,Texas,Female,1959-06-26,,,,
+0053-WWJEV,2019-04-20,Paid,2019-08-20,Basic,Monthly,2019-07-10,No longer needed,9.41,297,41,Yes,Keshav verma,India,Gujarat,Male,1960-08-29,2023-02-28,N,80.0,3.0
+0054-SPZRA,2023-12-11,Organic,2024-04-11,Standard,Monthly,,,13.4,611,42,No,Saanvi singh,India,Gujarat,Male,1959-02-02,,,,
+0055-VHRYD,2019-08-01,Paid,2019-11-01,Premium,Monthly,2019-12-27,Moving,29.79,2958,75,Yes,Arjun das,India,Maharashtra,Male,1966-12-19,2024-10-31,N,100.0,1.0
+0056-DCOHP,2023-06-21,Paid,2024-06-21,Basic,Annual,,,6.01,226,48,No,Ira iyer,India,Karnataka,Male,1980-06-15,2025-10-22,Y,90.0,1.0
+0057-SFQGM,2022-04-20,Organic,2026-04-20,Standard,Annual,,,15.26,327,13,No,Nisha singh,USA,California,Female,1958-05-17,,,,
+0058-XVCLH,2019-12-21,Paid,2022-12-21,Standard,Annual,,,16.57,2261,23,No,Nisha shah,Canada,Ontario,Male,1963-08-02,2023-03-02,Y,100.0,1.0
+0059-AUQGT,2019-10-04,Refferal,2024-10-04,Standard,Two Year,,,16.11,569,36,No,Priya singh,USA,Texas,Male,1997-07-24,,,,
+0060-OLABW,2019-08-16,Organic,2021-08-16,Basic,Two Year,2021-09-22,No longer needed,8.11,810,74,Yes,Tara sharma,India,Maharashtra,Female,1964-05-14,2022-10-18,N,70.0,2.0
+0061-XOVPD,2020-12-09,Paid,2024-12-09,Premium,Annual,,,18.57,2008,20,No,Tara joshi,India,West Bengal,Male,1972-10-30,2025-04-27,Y,100.0,2.0
+0062-DIXUW,2020-06-26,Refferal,2024-06-26,Standard,Two Year,,,11.76,1219,26,No,Saanvi reddy,India,Karnataka,Female,1997-04-03,,,,
+0063-XFGCU,2020-10-26,Refferal,2026-10-26,Standard,Two Year,,,11.27,508,7,No,Keshav shah,India,Telangana,Male,1979-03-13,,,,
+0064-WKQEY,2021-01-22,Organic,2021-05-22,Standard,Monthly,,,15.43,2069,6,No,Neha gupta,India,Tamil Nadu,Male,1969-01-24,2025-10-15,Y,10.0,1.0
+0065-WZVWA,2019-10-14,Refferal,2023-10-14,Premium,Two Year,,,29.81,2277,46,No,Aarav iyer,India,Uttar Pradesh,Male,1980-01-17,2023-10-17,Y,80.0,2.0
+0066-TIYUW,2023-02-06,Organic,2026-02-06,Premium,Two Year,2024-02-02,Switched to competitor,27.78,3609,82,Yes,Vivaan reddy,India,West Bengal,Male,1958-12-20,,,,
+0067-VGUCW,2022-09-22,Refferal,2022-11-22,Standard,Monthly,2023-01-07,Switched to competitor,12.01,877,53,Yes,Aanya iyer,India,Karnataka,Male,1956-02-12,2023-07-28,Y,90.0,1.0
+0068-WFVLH,2023-08-06,Organic,2023-12-06,Standard,Monthly,,,15.28,440,50,No,Meera reddy,India,Uttar Pradesh,Female,1957-03-10,2024-03-31,Y,90.0,1.0
+0069-UFAFI,2022-05-27,Refferal,2024-05-27,Basic,Annual,,,7.01,142,37,No,Kavya sharma,India,West Bengal,Female,1984-11-12,2023-02-10,Y,60.0,1.0
+0070-WZHQK,2023-06-12,Organic,2024-06-12,Premium,Two Year,,,24.53,1190,17,No,Pooja shah,India,Maharashtra,Female,2001-03-06,,,,
+0071-ZNYCZ,2020-11-08,Refferal,2023-11-08,Basic,Annual,,,6.13,653,37,No,Ananya kumar,India,Gujarat,Female,1967-06-02,2023-03-21,N,80.0,1.0
+0072-EZGCL,2019-08-01,Paid,2023-08-01,Standard,Annual,,,13.84,853,60,No,Kabir sharma,Canada,Ontario,Female,1992-12-10,2022-03-19,Y,80.0,2.0
+0073-SIPNK,2020-12-08,Paid,2026-12-08,Standard,Two Year,,,12.52,511,29,No,Pooja iyer,USA,California,Female,1988-01-11,,,,
+0074-OGSAY,2019-04-20,Organic,2021-04-20,Premium,Annual,,,28.54,1970,61,No,Rohan mehta,India,Karnataka,Male,1964-10-23,,,,
+0075-NSTRJ,2021-07-11,Refferal,2026-07-11,Basic,Annual,,,6.05,753,1,No,Priya shah,Canada,Ontario,Male,,2023-11-19,N,20.0,3.0
+0076-BRIIW,2022-10-03,Paid,2023-03-03,Basic,Monthly,,,6.58,439,46,No,Neha joshi,USA,California,Female,1985-10-02,,,,
+0077-SHIKK,2023-11-26,Organic,2026-11-26,Premium,Annual,,,24.8,1869,31,No,Kabir kumar,India,Tamil Nadu,Male,1970-05-29,2023-01-04,Y,80.0,1.0
+0078-HDKYR,2023-12-18,Organic,2026-12-18,Basic,Two Year,,,7.21,487,24,No,Rohan singh,Canada,Ontario,Male,1980-08-03,,,,
+0079-XQHOA,2023-09-12,Refferal,2023-12-12,Standard,Monthly,2023-11-11,Moving,15.08,408,56,Yes,Aadhya singh,India,Uttar Pradesh,Non-binary,1978-05-13,,,,
+0080-HLPRM,2022-01-11,Refferal,2026-01-11,Premium,Annual,2026-03-07,Switched to competitor,21.02,1032,15,Yes,Priya das,India,Maharashtra,Male,1991-04-18,2025-12-17,Y,80.0,2.0
+0081-LFMXU,2022-04-28,Refferal,2022-09-28,Basic,Monthly,,,6.94,315,25,No,Saanvi joshi,India,Uttar Pradesh,Male,1981-01-01,,,,
+0082-ECNQI,2022-09-12,Organic,2023-09-12,Standard,Annual,2023-11-03,Moving,16.51,867,62,Yes,Dev sharma,Canada,Ontario,Male,1965-06-26,,,,
+0083-VTRFF,2023-11-11,Organic,2024-11-11,Premium,Annual,,,24.93,550,59,No,Aditya nair,India,Gujarat,Non-binary,1957-01-08,,,,
+0084-AGMWB,2023-07-30,Paid,2023-09-30,Basic,Monthly,2023-08-09,No longer needed,6.69,573,44,Yes,Diya singh,USA,Texas,Male,1987-05-24,2022-02-20,Y,40.0,1.0
+0085-KQFSM,2021-02-16,Refferal,2021-03-16,Premium,Monthly,,,28.09,2976,13,No,Tara verma,India,Gujarat,Non-binary,1994-11-08,,,,
+0086-GRATU,2021-09-11,Organic,2022-09-11,Basic,Annual,,,8.18,259,19,No,Keshav mehta,India,Karnataka,Male,1967-11-20,,,,
+0087-CLEYN,2020-08-14,Organic,2020-10-14,Premium,Monthly,,,21.46,983,48,No,Ira singh,USA,Texas,Male,1979-07-10,2025-03-17,N,90.0,2.0
+0088-BGWLU,2022-04-22,Refferal,2023-04-22,Standard,Annual,,,12.65,1542,36,No,Priya nair,USA,California,Male,1982-04-07,,,,
+0089-RZPYX,2019-10-11,Organic,2020-01-11,Standard,Monthly,,,16.19,1838,19,No,Ira singh,USA,Texas,Male,1980-10-22,2024-07-26,Y,100.0,1.0
+0090-PSNVO,2019-03-13,Paid,2019-04-13,Standard,Monthly,,,16.0,296,40,No,Saanvi verma,USA,California,Female,1998-02-08,,,,
+0091-XTMGG,2020-11-05,Paid,2026-11-05,Standard,Two Year,2026-09-08,No longer needed,13.62,1658,56,Yes,Saanvi sharma,India,Tamil Nadu,Male,1969-08-11,2022-05-31,Y,20.0,1.0
+0092-QTNQH,2022-09-30,Paid,2022-12-30,Basic,Monthly,,,6.29,484,49,No,Neha kapoor,India,Tamil Nadu,Female,2002-07-07,,,,
+0093-CHHIO,2023-11-12,Organic,2023-12-12,Premium,Monthly,,,28.08,1592,15,No,Kabir joshi,USA,Texas,Male,1982-01-04,2023-03-11,Y,10.0,2.0
+0094-DGSSB,2023-07-13,Refferal,2023-10-13,Basic,Monthly,,,7.59,864,23,No,Rohan patel,India,West Bengal,Female,1985-07-13,,,,
+0095-KOKFK,2021-08-19,Refferal,2022-01-19,Basic,Monthly,,,7.46,250,22,No,Ira reddy,Canada,Ontario,Male,1965-03-23,,,,
+0096-XPSWT,2020-02-19,Paid,2020-04-19,Standard,Monthly,,,14.2,990,1,No,Rohan iyer,Canada,Ontario,Male,1985-09-08,,,,
+0097-JAJTW,2022-05-27,Refferal,2022-06-27,Premium,Monthly,,,20.8,1493,35,No,Ira iyer,India,Delhi,Female,1962-01-19,,,,
+0098-YKTOP,2022-03-04,Organic,2022-08-04,Premium,Monthly,,,25.91,1191,35,No,Priya patel,USA,California,Male,1960-04-26,,,,
+0099-FFLAI,2021-01-29,Paid,2025-01-29,Basic,Annual,,,7.44,512,30,No,Aarav patel,India,Delhi,Female,1986-07-16,,,,
+0100-RKEMD,2019-02-17,Paid,2021-02-17,Basic,Annual,2021-02-12,No longer needed,6.08,736,50,Yes,Saanvi das,India,Karnataka,Male,1963-11-22,2022-07-13,Y,90.0,1.0
+0101-QAKOA,2023-10-06,Organic,2024-10-06,Premium,Two Year,,,24.7,729,1,No,Aanya gupta,India,Uttar Pradesh,Female,1987-11-17,,,,
+0102-QDMBJ,2022-02-07,Paid,2026-02-07,Standard,Annual,,,16.6,1487,21,No,Meera patel,India,Telangana,Male,1966-02-02,,,,
+0103-FITJT,2021-11-11,Organic,2021-12-11,Standard,Monthly,,,13.91,411,23,No,Nisha iyer,India,Tamil Nadu,Female,1995-12-30,2025-05-26,Y,70.0,1.0
+0104-VGCAO,2021-09-26,Refferal,2022-02-26,Basic,Monthly,2022-03-24,Switched to competitor,9.13,1132,38,Yes,Rohan sharma,India,Uttar Pradesh,Male,1987-12-19,2023-12-31,Y,90.0,1.0
+0105-ZJQUQ,2020-07-28,Refferal,2020-12-28,Standard,Monthly,,,16.63,393,26,No,Tara kapoor,India,West Bengal,Male,1964-02-16,,,,
+0106-TYFAD,2021-09-04,Paid,2022-02-04,Basic,Monthly,,,7.79,1162,38,No,Kabir das,India,West Bengal,Female,1999-10-11,,,,
+0107-DROFS,2023-01-16,Paid,2026-01-16,Basic,Annual,,,6.41,426,67,No,Kabir singh,India,Uttar Pradesh,Female,2000-11-18,,,,
+0108-TEPTC,2023-09-03,Paid,2026-09-03,Standard,Annual,2026-10-21,No longer needed,15.67,750,58,Yes,Pooja sharma,India,Karnataka,Male,1999-09-09,2024-09-21,N,70.0,1.0
+0109-VZCAI,2023-08-28,Refferal,2024-01-28,Basic,Monthly,2024-02-17,Poor service,9.74,399,60,Yes,Meera kumar,Canada,Ontario,Female,1999-02-27,2024-10-11,N,70.0,1.0
+0110-RYKSB,2021-04-19,Paid,2021-05-19,Standard,Monthly,,,12.02,692,28,No,Diya reddy,India,West Bengal,Male,1965-09-08,,,,
+0111-RQCUW,2019-12-30,Organic,2024-12-30,Premium,Annual,,,21.93,1620,1,No,Ishaan mehta,India,Uttar Pradesh,Female,1993-08-21,2024-12-23,Y,70.0,1.0
+0112-PDZUJ,2019-07-02,Paid,2024-07-02,Basic,Annual,2024-06-29,Price too high,6.63,165,54,Yes,Vivaan verma,India,Delhi,Female,2000-06-16,2024-12-13,N,10.0,1.0
+0113-LJNIW,2021-03-08,Refferal,2025-03-08,Standard,Two Year,2025-04-17,Billing issues,11.03,795,56,Yes,Aadhya shah,India,Maharashtra,Female,1966-07-02,2025-08-03,Y,70.0,1.0
+0114-VCYQV,2023-03-23,Paid,2025-03-23,Basic,Two Year,,,8.29,443,79,No,Raghav kumar,USA,Texas,Male,1976-11-28,2022-11-22,Y,70.0,1.0
+0115-SLTZH,2023-12-20,Organic,2024-12-20,Standard,Annual,2025-02-10,Other,12.11,312,51,Yes,Saanvi nair,India,Uttar Pradesh,Female,1992-11-25,,,,
+0116-VNMLT,2023-11-01,Refferal,2024-11-01,Premium,Annual,2024-10-31,Poor service,19.62,606,61,Yes,Aanya joshi,India,Uttar Pradesh,Female,1963-12-23,,,,
+0117-GWVCW,2022-10-25,Refferal,2023-02-25,Standard,Monthly,,,16.43,802,29,No,Keshav mehta,India,Karnataka,Female,2003-01-27,,,,
+0118-GMPJA,2022-03-21,Refferal,2024-03-21,Premium,Annual,,,21.92,2353,6,No,Aditya gupta,India,Telangana,Female,1979-07-11,,,,
+0119-WEFUI,2021-12-04,Refferal,2022-05-04,Premium,Monthly,,,24.87,1212,52,No,Ira verma,India,Telangana,Female,1972-12-13,,,,
+0120-WSHAY,2020-06-10,Refferal,2020-10-10,Basic,Monthly,,,7.64,744,45,No,Pooja mishra,India,Uttar Pradesh,Female,1974-02-08,2025-11-16,Y,80.0,2.0
+0121-CSMTR,2019-10-17,Organic,2023-10-17,Standard,Two Year,2023-12-11,Price too high,15.86,1756,70,Yes,Kavya kumar,USA,Texas,Female,1960-05-16,,,,
+0122-QMUCF,2020-06-12,Organic,2020-08-12,Standard,Monthly,,,15.64,642,11,No,Ira mehta,USA,Texas,Female,1973-04-06,,,,
+0123-RHPMN,2019-05-21,Paid,2019-08-21,Basic,Monthly,,,9.87,746,58,No,Priya nair,India,Tamil Nadu,Male,1996-08-22,,,,
+0124-LTISH,2021-12-09,Paid,2023-12-09,Standard,Annual,2023-12-16,Moving,16.22,332,26,Yes,Rohan joshi,USA,Texas,Male,2004-05-28,2025-10-16,Y,70.0,2.0
+0125-GDFDN,2021-06-10,Paid,2021-10-10,Standard,Monthly,,,12.15,1520,41,No,Pooja joshi,India,West Bengal,Female,1987-08-10,,,,
+0126-TEFMS,2022-01-14,Refferal,2024-01-14,Standard,Annual,,,16.8,583,73,No,Kabir reddy,USA,Texas,Female,2002-02-14,,,,
+0127-ZNHCF,2023-10-07,Paid,2023-12-07,Premium,Monthly,,,18.56,1442,10,No,Ishaan patel,India,West Bengal,Male,1974-07-23,,,,
+0128-FEANH,2022-12-14,Organic,2023-03-14,Standard,Monthly,,,14.71,1104,18,No,Ira reddy,India,Telangana,Female,2003-12-17,,,,
+0129-ZOSDW,2020-02-26,Organic,2021-02-26,Premium,Annual,,,18.4,2376,31,No,Tara joshi,USA,California,Female,1958-02-14,2024-10-12,N,60.0,3.0
+0130-MWOML,2019-03-29,Organic,2022-03-29,Premium,Annual,,,18.32,674,19,No,Raghav mishra,India,,Female,2002-12-27,2025-02-14,N,100.0,2.0
+0131-EBYMV,2019-06-20,Paid,2024-06-20,Premium,Two Year,2024-07-17,Billing issues,29.29,380,23,Yes,Neha verma,India,Uttar Pradesh,Female,1983-06-16,,,,
+0132-KBQBD,2021-06-30,Paid,2022-06-30,Premium,Annual,2022-05-04,Switched to competitor,26.42,1763,56,Yes,Aanya mehta,India,Karnataka,Female,1969-05-21,2023-11-07,N,80.0,2.0
+0133-OHZDT,2020-10-07,Refferal,2023-10-07,Premium,Annual,,,29.28,720,8,No,Neha reddy,USA,Texas,Female,1971-06-26,2022-10-12,N,100.0,1.0
+0134-PUFNL,2019-10-04,Paid,2020-01-04,Premium,Monthly,,,22.28,272,39,No,Nisha joshi,Canada,Ontario,Female,1966-09-02,2024-12-30,N,30.0,1.0
+0135-LWZHQ,2023-04-05,Organic,2024-04-05,Basic,Annual,,,7.27,880,11,No,Ira shah,India,Gujarat,Female,1962-07-28,,,,
+0136-PTYFF,2023-12-05,Paid,2024-05-05,Standard,Monthly,,,13.63,379,60,No,Meera kumar,India,Gujarat,Female,1962-12-25,,,,
+0137-REEBA,2019-03-31,Refferal,2024-03-31,Basic,Two Year,,,9.05,585,14,No,Aarav iyer,USA,California,Female,1965-07-12,,,,
+0138-LPHGS,2022-02-01,Organic,2022-05-01,Premium,Monthly,,,26.91,1196,23,No,Diya singh,India,Tamil Nadu,Female,1999-05-02,2023-09-24,N,20.0,1.0
+0139-SLRYU,2022-09-26,Paid,2023-09-26,Basic,Annual,,,6.03,554,46,No,Kabir kumar,India,Maharashtra,Female,1981-01-13,,,,
+0140-QRYLO,2023-05-02,Organic,2025-05-02,Premium,Annual,2025-04-07,Switched to competitor,28.76,954,30,Yes,Pooja kumar,India,Telangana,Male,1990-09-01,,,,
+0141-QXVBE,2021-05-27,Refferal,2021-10-27,Premium,Monthly,,,29.66,740,34,No,Nisha joshi,India,Uttar Pradesh,Male,1986-10-14,,,,
+0142-HTOHD,2022-06-10,Refferal,2026-06-10,Premium,Two Year,,,22.03,1586,56,No,Lalita sharma,India,Telangana,Female,1966-11-12,2022-03-31,Y,90.0,1.0
+0143-RSYNM,2021-01-05,Organic,2021-03-05,Standard,Monthly,,,15.11,276,1,No,Arjun shah,India,Delhi,Female,1978-05-12,,,,
+0144-CBLIG,2019-03-10,Refferal,2019-07-10,Premium,Monthly,2019-05-13,Price too high,29.28,1733,58,Yes,Kavya shah,USA,California,Female,1978-08-30,2025-05-02,Y,80.0,1.0
+0145-CZVOY,2019-05-31,Paid,2023-05-31,Standard,Annual,,,12.57,987,35,No,Raghav singh,India,Delhi,Male,1959-11-24,2024-10-03,N,80.0,2.0
+0146-ZRHBT,2021-10-22,Paid,2021-12-22,Premium,Monthly,2021-11-16,Moving,28.67,2735,70,Yes,Meera reddy,Canada,Ontario,Male,1998-07-13,,,,
+0147-MQXEP,2022-12-02,Organic,2024-12-02,Basic,Two Year,,,6.07,330,5,No,Saanvi sharma,USA,California,Male,1974-01-20,2022-09-10,Y,90.0,1.0
+0148-QMCJI,2020-11-15,Paid,2021-01-15,Basic,Monthly,,,8.52,203,3,No,Diya shah,USA,Texas,Male,1965-12-11,,,,
+0149-RWISH,2020-10-03,Organic,2021-02-03,Basic,Monthly,,,7.13,211,40,No,Ananya sharma,USA,California,Female,1955-07-10,2022-01-28,Y,80.0,1.0
+0150-YVOLI,2022-07-09,Organic,2022-12-09,Premium,Monthly,2022-11-07,Price too high,27.34,1070,60,Yes,Ananya das,India,Maharashtra,Male,1980-05-20,,,,
+0151-IZKNZ,2019-02-01,Organic,2020-02-01,Premium,Annual,,,18.47,1385,35,No,Diya das,India,Gujarat,Male,1969-08-14,2022-03-15,N,60.0,1.0
+0152-ROKEJ,2020-12-30,Organic,2021-05-30,Premium,Monthly,,,28.95,640,36,No,Pooja patel,India,Delhi,Female,1987-03-19,2024-04-02,N,40.0,1.0
+0153-TQTFO,2019-07-01,Refferal,2019-11-01,Basic,Monthly,,,9.17,131,16,No,Nisha singh,India,West Bengal,Male,1988-01-14,2025-02-22,Y,70.0,2.0
+0154-YLSDZ,2020-11-16,Refferal,2026-11-16,Standard,Two Year,,,15.52,1390,34,No,Aditya mehta,USA,Texas,Male,2002-01-26,2024-10-17,Y,10.0,1.0
+0155-PGEOO,2021-07-12,Paid,2021-12-12,Basic,Monthly,,,6.34,583,35,No,Saanvi sharma,India,West Bengal,Female,1981-07-05,,,,
+0156-CZXLD,2019-12-10,Refferal,2020-02-10,Basic,Monthly,,,7.67,338,15,No,Kavya sharma,India,Tamil Nadu,Male,1962-05-03,2022-12-20,N,80.0,1.0
+0157-VMSNH,2019-10-17,Refferal,2020-01-17,Premium,Monthly,2020-01-16,Switched to competitor,20.23,1148,92,Yes,Pooja reddy,India,Telangana,Female,1995-10-27,2025-12-08,N,70.0,1.0
+0158-VZGOJ,2019-01-03,Refferal,2021-01-03,Basic,Two Year,,,9.19,429,39,No,Lalita sharma,India,Karnataka,Male,1993-12-01,2025-07-24,N,100.0,1.0
+0159-XNWWH,2019-01-13,Organic,2019-05-13,Premium,Monthly,2019-06-23,Price too high,29.48,2676,31,Yes,Aanya joshi,USA,California,Male,1987-05-13,,,,
+0160-UKYNV,2020-12-23,Paid,2026-12-23,Basic,Two Year,,,8.08,377,43,No,Priya joshi,India,Maharashtra,Female,1973-10-09,2024-10-10,Y,90.0,2.0
+0161-HHPZM,2022-03-04,Organic,2022-04-04,Basic,Monthly,2022-03-22,Billing issues,8.0,414,35,Yes,Aarav patel,India,Uttar Pradesh,Female,1992-11-06,2023-06-08,Y,90.0,1.0
+0162-DOIOO,2022-04-20,Organic,2024-04-20,Premium,Two Year,,,23.56,925,45,No,Vivaan shah,USA,California,Non-binary,1990-02-22,2023-03-03,N,80.0,1.0
+0163-LIESO,2021-02-20,Paid,2022-02-20,Premium,Annual,,,18.59,1278,53,No,Diya reddy,India,Maharashtra,Female,1998-09-26,,,,
+0164-GUBTS,2021-12-31,Refferal,2026-12-31,Basic,Annual,,,6.26,663,13,No,Lalita patel,USA,California,Male,1983-05-03,2023-03-25,N,60.0,1.0
+0165-VKRVZ,2022-04-06,Refferal,2022-06-06,Premium,Monthly,,,21.3,1329,49,No,Tara kumar,India,Delhi,Female,1980-11-02,,,,
+0166-MANPW,2019-07-16,Refferal,2023-07-16,Basic,Two Year,,,8.88,100,38,No,Ira mishra,India,Tamil Nadu,Male,1990-01-08,2024-02-19,N,100.0,1.0
+0167-WLNLS,2020-03-13,Organic,2025-03-13,Basic,Annual,,,8.49,218,46,No,Ishaan singh,India,Karnataka,Male,1998-04-28,,,,
+0168-KREMZ,2019-05-02,Refferal,2019-08-02,Standard,Monthly,2019-06-30,Other,13.91,794,92,Yes,Aadhya joshi,India,Telangana,Male,1978-05-26,2024-05-07,N,100.0,1.0
+0169-ISQWW,2021-12-10,Organic,2022-12-10,Standard,Annual,,,16.83,1327,25,No,Kabir shah,India,Gujarat,Female,1998-08-20,2023-07-03,Y,90.0,3.0
+0170-WJIST,2022-12-06,Organic,2023-02-06,Premium,Monthly,2022-12-12,Poor service,25.52,1447,39,Yes,Meera mishra,India,Maharashtra,Female,1994-04-12,,,,
+0171-WABQX,2023-01-03,Organic,2025-01-03,Basic,Annual,,,6.51,440,12,No,Neha patel,India,Karnataka,Male,1969-12-26,2025-09-19,N,70.0,3.0
+0172-ZTLCQ,2022-11-25,Organic,2026-11-25,Standard,Two Year,2024-01-03,No longer needed,15.3,902,38,Yes,Ishaan patel,India,Telangana,Female,1985-01-07,,,,
+0173-WLSXB,2020-11-18,Refferal,2026-11-18,Standard,Two Year,2024-01-02,Switched to competitor,13.37,257,53,Yes,Aadhya iyer,India,Karnataka,Male,1978-11-12,2024-04-16,Y,80.0,2.0
+0174-UHJDN,2023-08-24,Organic,2023-12-24,Standard,Monthly,,,13.38,1059,36,No,Ira kapoor,India,West Bengal,Male,,2025-01-01,Y,60.0,1.0
+0175-OUECW,2023-04-22,Refferal,2023-05-22,Premium,Monthly,,,19.93,1329,35,No,Ananya shah,India,Karnataka,Male,,2023-09-18,N,90.0,1.0
+0176-QGXDL,2023-03-01,Refferal,2023-06-01,Standard,Monthly,2023-07-31,Switched to competitor,16.18,574,71,Yes,Dev verma,USA,Texas,Male,2001-08-19,2022-03-07,Y,80.0,1.0
+0177-GGAUX,2019-09-02,Organic,2021-09-02,Standard,Two Year,,,12.48,1119,30,No,Aanya verma,USA,California,Female,1968-03-05,2025-05-20,Y,80.0,2.0
+0178-RELIP,2022-06-23,Paid,2022-08-23,Basic,Monthly,,,8.26,419,59,No,Lalita shah,India,Karnataka,Female,1958-04-26,,,,
+0179-QLGVF,2021-09-24,Paid,2021-10-24,Standard,Monthly,,,13.43,1208,24,No,Aarav sharma,India,Telangana,Female,1969-05-10,,,,
+0180-KMGOO,2021-08-01,Refferal,2023-08-01,Standard,Two Year,,,12.39,238,84,No,Kabir joshi,India,Maharashtra,Female,1988-06-17,2023-04-11,N,100.0,1.0
+0181-ZHZRH,2023-07-05,Paid,2023-10-05,Basic,Monthly,,,7.2,819,42,No,Nisha kumar,USA,California,Female,2002-11-04,2023-10-07,N,80.0,1.0
+0182-ORTBP,2022-09-05,Refferal,2023-01-05,Standard,Monthly,,,16.87,1584,12,No,Saanvi kumar,India,Telangana,Female,2001-05-02,2025-07-11,Y,50.0,1.0
+0183-MXHUP,2020-04-05,Organic,2023-04-05,Basic,Annual,,,7.2,227,8,No,Keshav reddy,India,Delhi,Female,1997-09-22,2024-05-13,Y,60.0,1.0
+0184-JQQRS,2023-09-30,Paid,2023-11-30,Standard,Monthly,2023-11-07,Billing issues,16.28,395,64,Yes,Tara verma,India,Uttar Pradesh,Female,1998-12-02,,,,
+0185-RVQXQ,2019-10-09,Refferal,2025-10-09,Premium,Two Year,,,24.65,1371,25,No,Priya sharma,India,Gujarat,Female,1995-11-10,2023-12-27,Y,90.0,1.0
+0186-ILPTC,2021-11-20,Refferal,2022-11-20,Premium,Annual,,,26.81,2855,44,No,Ishaan patel,India,Maharashtra,Female,2001-11-25,,,,
+0187-HTEDO,2019-07-20,Organic,2023-07-20,Basic,Annual,,,8.55,1166,39,No,Rohan mishra,India,,Male,1974-05-05,,,,
+0188-ZNXVG,2022-09-09,Organic,2026-09-09,Standard,Annual,,,12.31,880,28,No,Tara mishra,India,West Bengal,Male,1997-08-20,,,,
+0189-VMUTI,2023-01-14,Refferal,2024-01-14,Standard,Two Year,2024-12-31,Switched to competitor,16.83,800,38,Yes,Diya kumar,USA,California,Female,1991-10-01,,,,
+0190-CZDZW,2020-04-05,Refferal,2020-06-05,Basic,Monthly,2020-04-16,Moving,9.23,1035,24,Yes,Lalita joshi,USA,California,Female,1982-09-16,,,,
+0191-SZZUJ,2021-10-19,Refferal,2022-01-19,Premium,Monthly,,,21.19,2351,21,No,Aarav patel,India,Uttar Pradesh,Male,2000-02-04,,,,
+0192-UANLR,2022-02-28,Paid,2026-02-28,Standard,Annual,,,15.77,1845,47,No,Diya gupta,Canada,Ontario,Male,1983-09-30,2022-01-10,N,100.0,1.0
+0193-RPVYC,2023-01-18,Paid,2026-01-18,Basic,Annual,2026-01-05,No longer needed,7.43,521,59,Yes,Lalita singh,India,Karnataka,Male,1963-11-29,,,,
+0194-GAWOX,2021-03-02,Paid,2026-03-02,Premium,Two Year,,,22.58,961,5,No,Aanya sharma,India,Delhi,Female,1957-06-09,,,,
+0195-FBVXH,2019-09-17,Paid,2019-12-17,Standard,Monthly,,,13.21,750,33,No,Priya nair,India,Gujarat,Male,1976-03-20,,,,
+0196-KDYHM,2023-09-14,Organic,2026-09-14,Premium,Two Year,,,19.04,1552,37,No,Aarav mehta,USA,Texas,Female,1975-12-21,,,,
+0197-CXDLR,2020-10-23,Organic,2023-10-23,Premium,Annual,,,22.57,951,12,No,Keshav das,USA,Texas,Female,1999-11-24,,,,
+0198-TYKTE,2019-01-28,Paid,2019-04-28,Basic,Monthly,,,6.95,743,33,No,Neha singh,India,Uttar Pradesh,Female,1980-12-13,,,,
+0199-KCMKY,2020-01-07,Organic,2020-04-07,Basic,Monthly,,,9.98,826,31,No,Dev sharma,USA,California,Male,2000-10-13,2023-01-14,Y,60.0,1.0
+0200-AJLYW,2020-05-22,Organic,2022-05-22,Standard,Annual,,,15.89,1037,7,No,Ananya kapoor,India,Gujarat,Female,2000-04-15,2022-10-13,N,80.0,1.0
+0201-CROZJ,2023-01-11,Refferal,2026-01-11,Premium,Annual,,,22.94,1050,37,No,Aarav kapoor,USA,California,,1984-06-19,2025-10-08,Y,90.0,1.0
+0202-KEDWL,2019-02-07,Organic,2019-03-07,Standard,Monthly,,,16.63,1203,41,No,Aditya das,India,West Bengal,Female,2003-04-12,,,,
+0203-RQPAU,2019-06-12,Organic,2019-11-12,Standard,Monthly,,,11.54,416,51,No,Diya singh,India,West Bengal,Male,1987-02-11,,,,
+0204-GDOBT,2021-01-12,Paid,2024-01-12,Premium,Annual,,,28.75,2990,51,No,Keshav patel,India,Tamil Nadu,Male,1987-02-07,2023-11-09,Y,30.0,1.0
+0205-FFWID,2020-06-15,Refferal,2020-10-15,Basic,Monthly,2020-09-05,Price too high,6.44,736,27,Yes,Aarav kumar,USA,California,Male,1973-10-04,,,,
+0206-XAWDD,2022-11-17,Refferal,2025-11-17,Premium,Annual,2025-11-13,No longer needed,27.83,1636,36,Yes,Aditya gupta,USA,Texas,Female,1970-09-30,,,,
+0207-GERAA,2021-03-30,Organic,2025-03-30,Basic,Annual,2025-03-05,Other,6.77,420,65,Yes,Nisha mehta,India,Maharashtra,,2002-10-24,,,,
+0208-UGIEB,2022-07-12,Refferal,2024-07-12,Standard,Annual,2024-09-08,Moving,16.58,1547,65,Yes,Kabir patel,India,West Bengal,Female,1991-07-03,,,,
+0209-TNTMU,2022-09-10,Organic,2024-09-10,Basic,Two Year,,,9.67,558,40,No,Aarav verma,India,Uttar Pradesh,Male,1983-05-16,,,,
+0210-NCNYB,2019-05-15,Refferal,2019-08-15,Standard,Monthly,,,14.97,396,100,No,Ananya mehta,India,Gujarat,Male,,,,,
+0211-UWNLZ,2020-09-08,Refferal,2021-02-08,Premium,Monthly,,,27.49,1283,41,No,Raghav shah,India,Karnataka,Male,1997-06-27,2022-08-17,Y,50.0,1.0
+0212-BMKRM,2023-07-09,Paid,2024-07-09,Standard,Annual,,,16.95,394,52,No,Aditya sharma,India,Uttar Pradesh,Female,1966-03-14,,,,
+0213-XBCPB,2022-06-28,Organic,2022-08-28,Premium,Monthly,2022-09-29,Moving,27.3,582,74,Yes,Aditya patel,India,Tamil Nadu,Male,1993-09-28,2023-07-17,Y,70.0,1.0
+0214-HQOIZ,2023-01-27,Refferal,2026-01-27,Basic,Annual,,,7.37,486,43,No,Meera verma,USA,Texas,Male,1955-12-14,2023-06-26,Y,80.0,1.0
+0215-NLPCS,2022-10-30,Organic,2022-12-30,Basic,Monthly,,,6.67,789,23,No,Arjun patel,USA,California,Female,1972-04-08,2023-01-11,N,30.0,1.0
+0216-WQTSF,2022-12-03,Refferal,2025-12-03,Premium,Annual,2026-11-19,Other,25.29,2442,70,Yes,Rohan kumar,India,Uttar Pradesh,Female,1994-11-21,2024-01-15,N,50.0,1.0
+0217-LFILK,2023-05-20,Organic,2026-05-20,Basic,Annual,,,6.51,167,14,No,Priya mehta,India,Delhi,Female,1968-03-23,2025-10-18,N,60.0,2.0
+0218-CLRJD,2021-08-19,Organic,2021-09-19,Premium,Monthly,2021-12-26,Other,29.7,2222,50,Yes,Ira shah,Canada,Ontario,Female,1959-11-25,,,,
+0219-XBVCC,2021-11-01,Paid,2023-11-01,Standard,Annual,2023-09-17,Billing issues,11.22,319,45,Yes,Nisha mehta,USA,California,Female,1985-02-10,,,,
+0220-TVOPO,2023-09-28,Organic,2024-09-28,Basic,Two Year,,,9.56,757,31,No,Raghav reddy,India,Uttar Pradesh,Female,1974-02-14,,,,
+0221-IDJRT,2022-12-17,Paid,2023-04-17,Premium,Monthly,,,27.52,3498,76,No,Lalita patel,India,Telangana,Female,1957-09-10,2025-07-05,Y,80.0,1.0
+0222-WSZPJ,2021-12-29,Organic,2025-12-29,Standard,Annual,,,12.19,335,1,No,Tara singh,India,Gujarat,Male,1978-07-04,2025-11-02,Y,90.0,2.0
+0223-PFRFC,2020-03-19,Organic,2024-03-19,Basic,Two Year,,,9.8,355,43,No,Ananya kapoor,India,West Bengal,Male,1964-12-15,,,,
+0224-VJTOU,2023-03-25,Organic,2026-03-25,Basic,Annual,,,7.37,893,1,No,Ishaan kapoor,India,Karnataka,Male,1965-08-18,2024-05-05,Y,70.0,2.0
+0225-VZVPQ,2023-01-09,Refferal,2025-01-09,Basic,Annual,,,8.93,177,20,No,Lalita mehta,USA,California,Female,1971-12-19,,,,
+0226-AYVGE,2020-11-22,Organic,2020-12-22,Standard,Monthly,,,12.44,1396,51,No,Pooja gupta,India,Karnataka,Female,1997-03-23,2024-09-01,N,100.0,2.0
+0227-SIIAW,2019-05-17,Organic,2020-05-17,Premium,Annual,,,18.66,1722,31,No,Aanya reddy,India,Telangana,Male,2002-02-21,,,,
+0228-OKDQA,2023-08-23,Organic,2023-12-23,Premium,Monthly,,,21.77,1923,8,No,Diya kumar,India,Uttar Pradesh,Female,1976-01-11,,,,
+0229-TFKIJ,2022-08-30,Refferal,2024-08-30,Basic,Annual,2024-10-08,Price too high,9.54,358,40,Yes,Aadhya kumar,India,Uttar Pradesh,Male,2001-07-18,,,,
+0230-SUOCB,2021-11-07,Organic,2025-11-07,Basic,Annual,,,8.27,585,43,No,Meera kumar,India,Maharashtra,Male,1971-02-10,,,,
+0231-EQRHR,2020-10-04,Refferal,2024-10-04,Basic,Annual,2024-08-14,Billing issues,7.44,489,40,Yes,Aditya shah,India,Karnataka,Male,1965-08-21,,,,
+0232-MLHTC,2019-05-18,Paid,2019-09-18,Premium,Monthly,2019-10-26,No longer needed,21.2,2585,59,Yes,Kabir sharma,India,Delhi,Non-binary,2003-09-23,,,,
+0233-LHRMR,2020-07-10,Paid,2020-08-10,Premium,Monthly,,,26.64,1083,30,No,Raghav kumar,India,Delhi,Female,1990-08-30,2022-12-08,N,50.0,1.0
+0234-BKPAH,2022-01-25,Paid,2024-01-25,Basic,Annual,2023-12-13,Switched to competitor,7.9,118,41,Yes,Ira das,India,Telangana,Female,,,,,
+0235-FDGIA,2022-09-27,Organic,2023-02-27,Premium,Monthly,2023-03-23,Switched to competitor,23.94,410,97,Yes,Pooja mishra,India,Maharashtra,Female,1999-11-03,,,,
+0236-TEJSN,2022-03-16,Organic,2022-07-16,Premium,Monthly,,,22.83,1736,42,No,Ishaan singh,USA,California,Female,1957-11-21,2024-05-18,Y,80.0,1.0
+0237-VUBWB,2022-03-05,Organic,2025-03-05,Basic,Two Year,,,6.29,641,1,No,Lalita verma,India,West Bengal,Male,1960-09-18,2025-09-03,N,70.0,1.0
+0238-AXWOO,2023-06-23,Paid,2025-06-23,Basic,Annual,,,7.74,389,33,No,Vivaan mishra,Canada,Ontario,Male,1970-12-08,,,,
+0239-SKCAI,2022-11-25,Refferal,2026-11-25,Premium,Annual,,,25.45,1250,16,No,Vivaan shah,India,Karnataka,Male,1995-10-16,,,,
+0240-UQVXC,2020-03-01,Paid,2025-03-01,Premium,Two Year,2024-03-18,Poor service,26.31,752,72,Yes,Keshav singh,India,Karnataka,Female,1989-11-24,,,,
+0241-VGPNK,2020-09-24,Organic,2021-02-24,Premium,Monthly,,,26.69,928,14,No,Kabir kumar,USA,Texas,Male,1996-03-05,,,,
+0242-IIIEN,2019-10-24,Paid,2019-11-24,Premium,Monthly,,,18.82,1479,27,No,Tara patel,India,Uttar Pradesh,Female,1958-07-04,2025-06-26,Y,70.0,1.0
+0243-CNXJS,2020-07-11,Organic,2024-07-11,Premium,Two Year,,,23.46,797,40,No,Raghav singh,India,Delhi,Female,1992-03-27,,,,
+0244-VVGDF,2019-01-03,Paid,2019-06-03,Standard,Monthly,,,13.36,1347,47,No,Kabir kapoor,India,Gujarat,Female,1969-03-03,,,,
+0245-PTREU,2021-04-01,Organic,2021-08-01,Premium,Monthly,,,23.39,1557,5,No,Aadhya patel,Canada,Ontario,Male,1965-11-16,2024-06-02,Y,10.0,1.0
+0246-MTTLY,2021-02-28,Organic,2024-02-28,Premium,Two Year,2026-02-10,Poor service,29.88,348,48,Yes,Diya shah,USA,Texas,Male,1996-06-09,,,,
+0247-OQQWQ,2020-10-06,Refferal,2024-10-06,Basic,Annual,,,6.14,283,20,No,Aditya patel,India,Uttar Pradesh,Male,1996-05-22,2025-05-09,N,100.0,1.0
+0248-DBLHH,2020-01-17,Refferal,2026-01-17,Basic,Two Year,,,6.43,443,16,No,Dev patel,India,Karnataka,Female,1970-11-25,,,,
+0249-BNILB,2022-11-26,Organic,2023-02-26,Basic,Monthly,,,6.19,458,65,No,Keshav reddy,India,Maharashtra,Female,2002-10-03,2025-06-14,Y,100.0,2.0
+0250-VBWWP,2021-01-23,Organic,2021-03-23,Premium,Monthly,,,19.92,695,38,No,Vivaan das,India,Maharashtra,Female,1955-06-02,,,,
+0251-NMOUX,2019-06-10,Paid,2024-06-10,Standard,Annual,,,16.49,1531,4,No,Keshav joshi,India,Maharashtra,Female,1985-03-30,2025-12-12,N,70.0,1.0
+0252-LVQIM,2022-06-06,Paid,2022-09-06,Standard,Monthly,2022-08-19,Billing issues,14.93,1044,73,Yes,Ananya shah,Canada,Ontario,Female,1964-08-29,2022-12-21,Y,60.0,1.0
+0253-DBCXI,2020-03-29,Refferal,2020-06-29,Basic,Monthly,,,9.16,235,72,No,Aarav verma,India,,Male,1970-07-30,,,,
+0254-SNEGL,2022-04-21,Paid,2022-09-21,Basic,Monthly,,,9.33,309,50,No,Dev das,India,Gujarat,Female,1991-11-18,2024-12-23,Y,60.0,1.0
+0255-LNEJH,2020-08-06,Refferal,2020-11-06,Standard,Monthly,,,12.57,1362,1,No,Neha iyer,USA,California,Male,1984-02-06,2025-09-08,N,80.0,2.0
+0256-KIPUQ,2022-02-23,Paid,2022-04-23,Basic,Monthly,,,8.36,275,20,No,Ananya sharma,India,Uttar Pradesh,Female,1961-01-21,2025-10-23,Y,80.0,1.0
+0257-BCRHS,2023-01-21,Paid,2025-01-21,Premium,Two Year,,,27.8,2894,55,No,Raghav iyer,India,Karnataka,Male,1982-09-16,2022-08-08,Y,50.0,1.0
+0258-RXWIP,2019-07-24,Refferal,2019-08-24,Basic,Monthly,,,9.98,391,15,No,Tara kapoor,India,Gujarat,Female,1994-10-23,2024-01-30,N,70.0,2.0
+0259-DJZSK,2019-12-21,Organic,2020-04-21,Basic,Monthly,,,7.91,796,38,No,Raghav kumar,India,Telangana,Male,1985-09-30,,,,
+0260-PYIJU,2020-08-10,Organic,2024-08-10,Standard,Annual,,,13.01,521,45,No,Meera joshi,India,Telangana,Male,1971-06-20,,,,
+0261-VRVTR,2019-03-18,Organic,2019-04-18,Standard,Monthly,,,12.66,523,11,No,Keshav kumar,India,Delhi,Male,2004-03-28,2023-08-08,N,50.0,1.0
+0262-NQLJJ,2019-10-31,Organic,2021-10-31,Premium,Annual,2021-12-24,Switched to competitor,18.65,2227,53,Yes,Neha kumar,USA,California,Non-binary,1995-03-20,,,,
+0263-EFYMF,2023-05-14,Paid,2023-09-14,Standard,Monthly,,,16.14,1299,1,No,Priya sharma,India,West Bengal,Female,1968-12-25,2025-12-19,Y,80.0,1.0
+0264-DCVCU,2020-01-25,Paid,2020-04-25,Premium,Monthly,,,26.12,494,9,No,Dev reddy,India,West Bengal,Male,1996-08-05,2024-02-02,Y,100.0,2.0
+0265-VWAIT,2023-07-10,Organic,2023-12-10,Premium,Monthly,2024-01-09,Poor service,20.61,1135,49,Yes,Priya verma,Canada,Ontario,Male,1988-07-29,,,,
+0266-DJEVU,2022-11-25,Organic,2023-03-25,Basic,Monthly,2023-04-03,Poor service,6.33,392,30,Yes,Diya kapoor,India,Maharashtra,Male,1966-03-02,,,,
+0267-VELKR,2023-12-29,Organic,2024-04-29,Basic,Monthly,,,9.72,272,62,No,Neha verma,India,Telangana,Male,1960-03-05,2022-09-01,Y,60.0,1.0
+0268-GLHTL,2020-09-26,Refferal,2020-11-26,Standard,Monthly,,,13.43,213,1,No,Nisha reddy,India,Delhi,Female,1978-06-12,,,,
+0269-NIVMV,2021-07-12,Refferal,2025-07-12,Premium,Annual,,,26.89,1967,21,No,Aanya gupta,India,West Bengal,Female,1990-09-04,2025-04-12,Y,100.0,1.0
+0270-JYZMH,2023-08-30,Paid,2024-01-30,Premium,Monthly,,,21.76,729,32,No,Saanvi mehta,USA,Texas,Female,1989-05-05,,,,
+0271-JNZVU,2021-02-20,Paid,2022-02-20,Basic,Annual,,,9.53,872,58,No,Aanya mehta,India,Gujarat,Male,1990-09-14,2022-09-17,N,100.0,1.0
+0272-DGQWO,2021-06-16,Paid,2023-06-16,Standard,Two Year,,,12.57,425,1,No,Rohan shah,India,West Bengal,Female,1970-04-23,,,,
+0273-CVWHT,2019-04-30,Paid,2019-09-30,Standard,Monthly,2019-11-13,No longer needed,16.67,1295,78,Yes,Kabir kapoor,India,Delhi,Male,1972-03-19,2022-05-12,N,50.0,1.0
+0274-HXDLY,2021-03-11,Organic,2021-07-11,Standard,Monthly,,,15.37,943,30,No,Aditya shah,India,Karnataka,Female,,,,,
+0275-FLJAB,2019-10-01,Refferal,2021-10-01,Premium,Annual,2021-08-04,Price too high,27.51,694,35,Yes,Keshav nair,India,Maharashtra,Female,1963-09-09,2024-05-25,Y,90.0,1.0
+0276-NGZJA,2020-03-17,Refferal,2020-04-17,Basic,Monthly,2020-04-09,Billing issues,6.08,353,64,Yes,Ananya mishra,India,Telangana,Female,1985-10-11,,,,
+0277-YVQUD,2019-09-09,Organic,2023-09-09,Standard,Annual,,,13.18,1053,33,No,Aarav gupta,India,West Bengal,Female,1967-06-17,2022-04-20,N,50.0,1.0
+0278-HVSDS,2023-05-09,Organic,2023-10-09,Standard,Monthly,,,15.5,1976,17,No,Neha mishra,India,Gujarat,Female,1955-04-13,2022-07-20,Y,70.0,1.0
+0279-LACGV,2020-07-23,Refferal,2022-07-23,Basic,Annual,,,6.3,495,31,No,Aadhya verma,USA,California,Female,1962-04-20,,,,
+0280-OSNCH,2022-02-12,Organic,2026-02-12,Basic,Annual,2026-03-15,Price too high,6.93,1033,47,Yes,Kavya kapoor,India,Gujarat,Male,1967-11-05,,,,
+0281-HBKUL,2019-09-18,Organic,2023-09-18,Basic,Annual,,,9.78,1132,32,No,Arjun reddy,India,Delhi,Female,1995-01-14,,,,
+0282-CXPAN,2019-07-06,Paid,2019-09-06,Basic,Monthly,2019-07-14,Other,8.64,777,68,Yes,Ananya kapoor,India,Maharashtra,Female,1969-05-17,2023-10-22,N,50.0,1.0
+0283-GDLPG,2023-12-05,Paid,2026-12-05,Premium,Annual,,,28.59,3735,61,No,Aanya shah,India,Uttar Pradesh,Female,1963-02-11,2024-09-18,Y,90.0,1.0
+0284-KRCZB,2022-08-08,Refferal,2026-08-08,Standard,Annual,,,15.94,1545,5,No,Raghav kumar,Canada,Ontario,Male,1994-03-15,,,,
+0285-NNZOK,2023-11-01,Paid,2024-02-01,Basic,Monthly,,,7.54,304,72,No,Saanvi iyer,India,Telangana,Female,1989-02-09,,,,
+0286-MQZGA,2019-11-12,Organic,2023-11-12,Premium,Annual,,,19.77,1248,1,No,Pooja gupta,India,Delhi,,2001-08-18,,,,
+0287-UITQU,2020-10-10,Paid,2025-10-10,Premium,Annual,,,22.11,1214,26,No,Ishaan gupta,USA,Texas,Female,,2024-11-18,N,80.0,1.0
+0288-TIBOV,2021-11-04,Organic,2023-11-04,Basic,Annual,,,7.93,508,41,No,Neha mishra,India,Tamil Nadu,Male,1997-11-28,,,,
+0289-EUMSQ,2023-06-15,Organic,2023-08-15,Basic,Monthly,2023-08-22,Switched to competitor,6.33,558,60,Yes,Rohan mishra,India,Gujarat,Female,1959-09-19,2023-12-11,Y,70.0,3.0
+0290-VBULH,2022-11-28,Organic,2023-04-28,Standard,Monthly,,,15.83,412,17,No,Aadhya das,USA,Texas,Male,1997-06-22,,,,
+0291-BFBYN,2021-07-19,Organic,2025-07-19,Standard,Annual,,,15.15,1200,25,No,Aanya mehta,India,Telangana,Female,1959-11-09,2024-12-02,Y,80.0,1.0
+0292-ZOGTE,2020-12-22,Organic,2021-05-22,Premium,Monthly,,,21.01,1308,20,No,Aadhya iyer,USA,Texas,Female,1955-10-27,,,,
+0293-JUWID,2021-10-08,Organic,2021-12-08,Basic,Monthly,,,9.61,655,18,No,Rohan sharma,India,Telangana,Male,1997-07-06,,,,
+0294-JXTXK,2022-02-15,Organic,2022-04-15,Basic,Monthly,,,7.43,149,46,No,Priya mehta,India,Gujarat,Male,1990-08-02,2023-03-13,N,80.0,1.0
+0295-ZMMYN,2021-02-10,Refferal,2024-02-10,Premium,Annual,,,28.54,1419,37,No,Kabir joshi,USA,Texas,Male,1989-04-12,2025-05-02,N,80.0,1.0
+0296-USCPV,2023-02-16,Organic,2023-07-16,Basic,Monthly,,,6.8,299,16,No,Kabir iyer,USA,California,Female,1998-01-07,2025-10-23,N,60.0,3.0
+0297-OICRH,2020-09-16,Paid,2025-09-16,Standard,Annual,,,14.04,378,47,No,Aanya kapoor,India,Telangana,Female,1960-09-11,,,,
+0298-PLRJB,2019-02-12,Organic,2020-02-12,Standard,Annual,,,14.67,1134,36,No,Aanya mishra,USA,California,Female,2003-05-10,,,,
+0299-WJZHZ,2022-06-07,Organic,2025-06-07,Basic,Annual,,,9.14,428,46,No,Ananya patel,Canada,Ontario,Male,1995-02-14,2025-12-27,Y,50.0,1.0
+0300-YBQJU,2021-03-24,Paid,2021-05-24,Basic,Monthly,,,9.78,431,42,No,Lalita singh,India,Tamil Nadu,,1987-08-14,2022-07-17,Y,30.0,1.0
+0301-RYDPU,2020-01-14,Organic,2020-05-14,Standard,Monthly,2020-07-09,No longer needed,12.9,699,38,Yes,Meera singh,USA,Texas,Non-binary,2002-12-01,,,,
+0302-ABUJJ,2019-06-14,Paid,2025-06-14,Premium,Two Year,,,18.99,318,18,No,Vivaan kumar,India,Maharashtra,Male,1976-04-09,,,,
+0303-OPRYJ,2022-03-18,Paid,2024-03-18,Basic,Annual,2024-02-28,Switched to competitor,8.36,1193,69,Yes,Aditya nair,USA,California,Male,1992-11-10,,,,
+0304-TONKQ,2019-03-28,Organic,2019-06-28,Standard,Monthly,,,15.53,646,42,No,Aditya joshi,Canada,Ontario,Male,1973-04-12,2025-09-23,Y,70.0,2.0
+0305-GCTMK,2021-08-06,Organic,2023-08-06,Premium,Annual,,,22.89,1613,29,No,Ira verma,India,Delhi,Male,1983-05-20,,,,
+0306-OGGLZ,2019-03-29,Refferal,2019-04-29,Standard,Monthly,,,14.97,331,32,No,Kabir singh,India,Telangana,,1984-12-02,,,,
+0307-HXMDW,2020-11-26,Organic,2021-01-26,Premium,Monthly,,,19.27,2302,55,No,Kavya iyer,India,Karnataka,Male,1970-10-07,,,,
+0308-LXLCR,2020-07-12,Organic,2022-07-12,Premium,Annual,2022-08-03,Price too high,28.26,503,43,Yes,Rohan shah,India,Karnataka,Female,1959-04-21,,,,
+0309-VIJBO,2023-08-25,Refferal,2023-09-25,Standard,Monthly,,,15.49,2208,40,No,Kabir sharma,India,Uttar Pradesh,Male,1966-06-12,,,,
+0310-XWSYQ,2021-02-01,Organic,2025-02-01,Premium,Annual,,,23.0,1035,25,No,Aanya reddy,USA,Texas,Female,1992-07-10,,,,
+0311-UNDFD,2019-08-01,Paid,2020-08-01,Premium,Annual,,,21.91,442,25,No,Ananya mishra,India,Tamil Nadu,Female,1991-06-21,,,,
+0312-UAOJU,2023-03-17,Paid,2023-04-17,Basic,Monthly,2023-06-14,No longer needed,9.17,839,76,Yes,Ira joshi,India,Uttar Pradesh,Female,1955-12-17,2022-07-25,N,40.0,1.0
+0313-OPCIZ,2022-07-31,Paid,2024-07-31,Standard,Annual,,,14.11,859,46,No,Aanya verma,India,Gujarat,Female,1955-08-27,,,,
+0314-SNTVB,2023-11-18,Refferal,2024-02-18,Premium,Monthly,,,19.42,429,46,No,Rohan joshi,USA,California,Male,1995-04-02,,,,
+0315-ZQLRI,2020-01-05,Organic,2020-03-05,Premium,Monthly,,,29.15,606,56,No,Rohan shah,India,Uttar Pradesh,Female,1989-01-04,2025-01-31,Y,90.0,2.0
+0316-WUQEZ,2019-02-05,Organic,2019-03-05,Basic,Monthly,,,7.13,362,30,No,Aarav iyer,India,Tamil Nadu,Female,1974-02-11,2025-10-08,N,80.0,1.0
+0317-LXBDD,2020-07-30,Refferal,2025-07-30,Premium,Annual,,,27.26,479,43,No,Aadhya sharma,India,Uttar Pradesh,Male,1960-02-28,,,,
+0318-EISIY,2021-07-03,Refferal,2021-11-03,Premium,Monthly,,,25.3,1177,23,No,Keshav patel,India,West Bengal,Female,,,,,
+0319-XVGQO,2019-07-17,Paid,2024-07-17,Premium,Annual,,,20.38,233,36,No,Aadhya verma,India,Telangana,Non-binary,1981-11-06,,,,
+0320-DHNNE,2021-05-14,Refferal,2021-07-14,Premium,Monthly,2021-09-11,Poor service,18.02,798,52,Yes,Aanya kumar,India,Maharashtra,Male,1987-03-25,2024-04-21,Y,70.0,1.0
+0321-YERSP,2020-02-01,Paid,2022-02-01,Basic,Annual,,,6.01,371,31,No,Arjun verma,USA,Texas,Male,1978-11-05,2025-01-05,Y,80.0,3.0
+0322-VOVAB,2020-05-15,Paid,2024-05-15,Premium,Two Year,,,26.51,2198,41,No,Arjun das,India,Delhi,Female,1964-11-04,2022-02-17,N,40.0,1.0
+0323-QOQTK,2023-09-22,Paid,2025-09-22,Premium,Annual,,,27.33,362,13,No,Priya mehta,India,Maharashtra,Female,1993-12-19,2022-07-24,Y,100.0,1.0
+0324-QMQHY,2021-12-29,Refferal,2023-12-29,Standard,Annual,,,15.53,1145,71,No,Keshav reddy,India,Gujarat,Female,1993-07-02,2022-08-22,N,50.0,1.0
+0325-MURHB,2023-12-27,Organic,2024-05-27,Premium,Monthly,,,28.71,4184,9,No,Ishaan verma,India,Gujarat,Male,1965-10-22,,,,
+0326-BLMFP,2023-07-27,Paid,2024-07-27,Premium,Annual,2024-08-16,Switched to competitor,22.02,2105,30,Yes,Dev iyer,India,West Bengal,Male,2002-02-05,,,,
+0327-ISTWZ,2021-03-25,Organic,2021-05-25,Standard,Monthly,,,14.3,206,53,No,Aadhya iyer,India,Telangana,Male,1980-03-03,2022-02-26,N,30.0,1.0
+0328-DJOIM,2020-01-24,Refferal,2020-06-24,Basic,Monthly,2020-07-11,Other,6.79,133,70,Yes,Ira singh,USA,California,Male,1964-01-15,2025-04-11,Y,80.0,2.0
+0329-GGCHJ,2021-11-06,Organic,2023-11-06,Standard,Annual,,,16.38,1490,42,No,Nisha shah,USA,California,Male,2002-06-12,,,,
+0330-PGWEI,2021-12-18,Organic,2022-01-18,Standard,Monthly,,,16.71,561,42,No,Keshav iyer,USA,California,Female,1972-02-01,2024-01-11,N,100.0,1.0
+0331-PITMN,2021-05-15,Organic,2024-05-15,Premium,Annual,,,19.99,2204,29,No,Keshav verma,India,Maharashtra,Female,1966-06-20,,,,
+0332-MIAYN,2023-10-20,Paid,2026-10-20,Basic,Annual,,,9.07,613,12,No,Aditya reddy,India,Karnataka,Male,1994-02-15,,,,
+0333-ZFJBM,2019-08-28,Refferal,2020-01-28,Premium,Monthly,,,19.32,1183,31,No,Tara mishra,India,Maharashtra,Non-binary,1972-01-24,,,,
+0334-WRMNW,2022-08-10,Refferal,2022-11-10,Standard,Monthly,2022-12-06,Switched to competitor,14.95,425,41,Yes,Keshav singh,India,West Bengal,Male,1979-05-11,,,,
+0335-LWSTJ,2022-12-07,Refferal,2023-03-07,Premium,Monthly,,,29.43,1980,49,No,Raghav mehta,India,Tamil Nadu,Male,1982-03-22,2022-10-18,N,60.0,1.0
+0336-KOFOB,2023-11-17,Organic,2023-12-17,Basic,Monthly,2024-01-04,Poor service,7.28,522,52,Yes,Kabir mishra,India,Tamil Nadu,Female,1966-12-06,,,,
+0337-NTHZR,2020-10-29,Paid,2021-01-29,Premium,Monthly,,,23.21,1980,13,No,Aditya iyer,India,Telangana,Female,1984-02-13,2025-05-13,Y,70.0,1.0
+0338-DZKUI,2023-12-21,Paid,2024-05-21,Basic,Monthly,,,7.77,305,23,No,Kabir sharma,India,Tamil Nadu,Female,1970-11-09,2024-06-18,N,90.0,1.0
+0339-YTFNN,2021-05-16,Refferal,2024-05-16,Basic,Annual,,,9.05,494,38,No,Keshav mishra,USA,Texas,Female,2004-06-03,2025-10-15,N,90.0,2.0
+0340-BDIML,2019-01-08,Refferal,2024-01-08,Standard,Annual,,,12.83,568,18,No,Priya patel,India,Telangana,Male,1968-04-22,,,,
+0341-PNIPE,2022-06-19,Refferal,2025-06-19,Standard,Annual,,,12.64,583,13,No,Rohan mishra,India,Tamil Nadu,Male,1969-08-13,,,,
+0342-ZTHIV,2023-10-01,Paid,2024-02-01,Standard,Monthly,,,12.45,1188,34,No,Tara das,Canada,Ontario,Male,1967-04-26,,,,
+0343-NSHVJ,2020-02-27,Refferal,2020-07-27,Premium,Monthly,2020-07-15,Price too high,27.69,1567,59,Yes,Ishaan joshi,India,Karnataka,,1979-01-05,2025-01-20,N,90.0,3.0
+0344-RZPUS,2020-06-27,Organic,2020-07-27,Premium,Monthly,,,19.99,1703,19,No,Priya das,India,Gujarat,Male,1967-06-29,2023-08-15,N,100.0,2.0
+0345-RAMZU,2020-10-31,Paid,2022-10-31,Basic,Two Year,2022-10-29,Moving,6.65,126,45,Yes,Aarav mishra,Canada,Ontario,Female,1966-01-15,,,,
+0346-UPSPE,2022-05-17,Organic,2024-05-17,Premium,Two Year,,,20.14,734,34,No,Ishaan shah,India,West Bengal,Male,1989-07-29,2024-03-11,N,40.0,1.0
+0347-QQVDR,2023-04-27,Paid,2023-09-27,Premium,Monthly,2023-10-22,Poor service,24.87,1343,26,Yes,Dev shah,India,Gujarat,Female,1964-02-16,,,,
+0348-AYCAI,2022-09-27,Refferal,2025-09-27,Basic,Annual,,,8.47,466,1,No,Ananya gupta,India,West Bengal,Female,2002-08-04,2023-03-24,Y,60.0,1.0
+0349-DRKUX,2019-08-06,Organic,2023-08-06,Basic,Annual,,,6.05,460,15,No,Kabir das,USA,Texas,Female,1988-02-12,,,,
+0350-WTBDF,2019-04-07,Refferal,2019-05-07,Premium,Monthly,,,22.13,1660,25,No,Aditya patel,India,Uttar Pradesh,Male,1997-12-03,2024-07-25,N,90.0,1.0
+0351-IRNIE,2023-12-25,Refferal,2025-12-25,Standard,Two Year,2025-12-10,Poor service,14.86,647,61,Yes,Aanya verma,India,West Bengal,Female,1998-03-06,,,,
+0352-XIJUS,2023-04-21,Refferal,2024-04-21,Premium,Annual,,,25.97,1094,59,No,Lalita mishra,India,Uttar Pradesh,Female,2002-10-09,2025-07-06,Y,70.0,1.0
+0353-QSPEG,2019-04-17,Paid,2023-04-17,Premium,Annual,,,28.94,1902,47,No,Keshav mishra,India,Telangana,Female,1955-04-04,2022-08-19,N,100.0,1.0
+0354-OFZHH,2023-12-04,Refferal,2024-12-04,Basic,Annual,,,6.44,331,26,No,Raghav kumar,Canada,Ontario,Female,1992-10-10,2024-05-01,N,70.0,1.0
+0355-FSIJY,2019-09-09,Organic,2019-12-09,Standard,Monthly,,,12.81,420,29,No,Aanya patel,India,Telangana,Female,,,,,
+0356-UHDRJ,2021-03-16,Organic,2024-03-16,Standard,Annual,,,14.34,1911,9,No,Ishaan das,USA,California,Female,1992-05-13,,,,
+0357-ZVYUH,2020-09-08,Refferal,2024-09-08,Basic,Two Year,2026-08-20,No longer needed,9.14,820,54,Yes,Arjun singh,India,Maharashtra,Male,1980-09-22,,,,
+0358-HSJLG,2023-11-22,Organic,2024-02-22,Standard,Monthly,2024-04-11,Poor service,15.6,349,49,Yes,Saanvi nair,Canada,Ontario,Male,1978-02-24,,,,
+0359-MFOYS,2020-04-28,Paid,2020-07-28,Standard,Monthly,2020-07-07,Moving,15.75,1363,61,Yes,Raghav verma,USA,California,Female,1960-01-09,,,,
+0360-DQPGR,2020-08-13,Organic,2023-08-13,Standard,Annual,,,14.57,484,13,No,Vivaan das,India,West Bengal,Male,1969-10-14,2024-11-11,N,100.0,2.0
+0361-NQBKS,2021-12-30,Paid,2022-01-30,Standard,Monthly,,,15.97,606,40,No,Lalita patel,India,Tamil Nadu,Male,1969-08-08,2025-02-18,Y,10.0,1.0
+0362-CUAOY,2020-03-22,Organic,2020-08-22,Basic,Monthly,2020-07-09,Other,6.0,343,85,Yes,Saanvi das,USA,California,Male,1959-01-10,,,,
+0363-KYWMF,2019-05-20,Paid,2025-05-20,Basic,Two Year,,,9.68,1086,27,No,Ishaan iyer,India,West Bengal,Female,1986-12-04,,,,
+0364-ZIQXC,2019-11-18,Paid,2020-02-18,Premium,Monthly,,,25.7,1684,38,No,Dev singh,India,Uttar Pradesh,Male,1958-05-10,,,,
+0365-ONSYX,2022-12-29,Paid,2024-12-29,Standard,Annual,,,12.02,386,43,No,Tara gupta,Canada,Ontario,Female,2001-04-27,2024-09-23,Y,70.0,1.0
+0366-EWEXZ,2019-10-14,Refferal,2022-10-14,Basic,Annual,,,7.61,361,21,No,Raghav kumar,USA,Texas,Female,1989-10-10,,,,
+0367-KMYZY,2019-06-22,Paid,2019-07-22,Standard,Monthly,,,16.49,742,34,No,Aditya reddy,India,Tamil Nadu,Male,2004-02-01,2025-12-18,Y,90.0,2.0
+0368-WAOCZ,2022-05-12,Organic,2022-09-12,Standard,Monthly,,,12.83,1010,30,No,Priya mehta,India,Uttar Pradesh,Female,1978-02-21,,,,
+0369-HZOMY,2020-12-31,Organic,2023-12-31,Standard,Annual,,,16.23,1955,31,No,Meera shah,India,West Bengal,Male,1966-07-28,2025-03-31,Y,30.0,3.0
+0370-WMFCE,2023-09-03,Paid,2024-09-03,Basic,Annual,,,7.42,1015,14,No,Aanya mishra,India,Maharashtra,Male,1976-12-18,2024-11-17,Y,60.0,1.0
+0371-LGETU,2020-02-13,Organic,2020-07-13,Basic,Monthly,2020-07-18,Price too high,6.14,237,55,Yes,Aadhya reddy,USA,Texas,Male,1963-05-22,,,,
+0372-OTEWX,2021-12-21,Organic,2022-01-21,Basic,Monthly,2022-02-12,No longer needed,8.74,820,64,Yes,Diya shah,India,West Bengal,Male,1972-11-23,2024-03-31,Y,100.0,2.0
+0373-VNCRE,2019-03-18,Organic,2024-03-18,Premium,Annual,,,28.67,1206,59,No,Ishaan joshi,India,Delhi,Female,1997-02-28,,,,
+0374-DIGGG,2021-09-09,Organic,2023-09-09,Basic,Annual,,,7.13,203,49,No,Aarav das,India,Maharashtra,Male,1973-12-22,2024-07-06,N,90.0,1.0
+0375-TYHSA,2020-10-03,Paid,2021-02-03,Premium,Monthly,,,21.66,1284,73,No,Keshav joshi,India,West Bengal,Female,2002-01-29,,,,
+0376-QSBDH,2023-02-01,Refferal,2023-07-01,Basic,Monthly,,,6.4,149,14,No,Priya reddy,India,Telangana,Male,1992-08-07,2025-04-06,N,80.0,2.0
+0377-KNXSI,2021-09-06,Organic,2021-12-06,Standard,Monthly,,,13.97,1027,47,No,Tara joshi,India,Gujarat,Female,1961-12-24,2025-01-23,N,90.0,1.0
+0378-DXHPF,2022-04-28,Refferal,2025-04-28,Basic,Annual,2024-06-11,Moving,9.94,364,58,Yes,Priya mishra,India,Uttar Pradesh,Male,1968-03-25,2024-11-24,Y,80.0,1.0
+0379-DDTPK,2020-06-10,Refferal,2024-06-10,Standard,Two Year,,,16.82,1391,73,No,Vivaan kumar,USA,California,Female,1963-09-29,2022-01-20,N,30.0,1.0
+0380-OMNRF,2023-06-07,Refferal,2023-07-07,Basic,Monthly,,,6.18,300,13,No,Aadhya mishra,USA,California,Female,1956-04-15,,,,
+0381-GTWCL,2019-02-04,Paid,2021-02-04,Premium,Annual,2021-03-06,Billing issues,26.5,701,38,Yes,Ira nair,India,Telangana,Male,2003-09-01,,,,
+0382-SCOBO,2021-12-05,Refferal,2022-03-05,Basic,Monthly,,,8.59,1070,18,No,Neha mehta,India,Tamil Nadu,Male,1994-04-01,,,,
+0383-NODIN,2020-09-01,Paid,2025-09-01,Premium,Annual,,,23.48,818,1,No,Priya iyer,India,West Bengal,Male,1964-04-20,,,,
+0384-DFPCN,2023-08-15,Refferal,2025-08-15,Standard,Annual,,,14.8,1356,19,No,Meera nair,India,Gujarat,Male,1974-12-30,2025-11-03,N,70.0,1.0
+0385-VLNLB,2023-02-28,Refferal,2023-07-28,Basic,Monthly,2023-09-01,Moving,6.71,476,39,Yes,Aadhya das,India,West Bengal,Male,1955-09-07,,,,
+0386-MUSKV,2022-09-14,Paid,2024-09-14,Basic,Two Year,,,7.19,617,33,No,Aarav sharma,India,West Bengal,Female,1957-12-06,2024-04-28,Y,70.0,3.0
+0387-TPBIB,2019-06-17,Organic,2019-09-17,Premium,Monthly,,,24.34,1428,36,No,Keshav gupta,Canada,Ontario,Female,1990-02-10,2023-03-23,N,100.0,1.0
+0388-ZYBYA,2023-06-06,Refferal,2023-08-06,Standard,Monthly,,,13.97,1378,67,No,Ira kumar,Canada,Ontario,Female,1969-03-19,2025-03-21,Y,80.0,1.0
+0389-KTTZQ,2019-08-03,Refferal,2019-10-03,Premium,Monthly,,,18.35,1121,49,No,Aditya patel,India,,Male,1973-04-12,,,,
+0390-KZJWX,2019-08-22,Paid,2024-08-22,Basic,Annual,,,8.43,851,18,No,Neha joshi,India,Delhi,Male,1995-09-15,2025-08-20,Y,70.0,1.0
+0391-JRROQ,2020-11-20,Refferal,2021-11-20,Premium,Annual,,,27.53,3970,12,No,Aditya kapoor,India,,Female,1979-09-02,2025-11-29,Y,30.0,2.0
+0392-JENNS,2022-03-19,Refferal,2024-03-19,Basic,Annual,,,7.77,337,39,No,Rohan patel,India,Tamil Nadu,Male,1978-07-04,,,,
+0393-FAAHR,2023-10-31,Refferal,2024-02-29,Premium,Monthly,,,20.48,663,3,No,Keshav joshi,USA,Texas,Male,1961-11-05,2023-01-22,Y,30.0,1.0
+0394-ONVGJ,2020-10-03,Refferal,2025-10-03,Basic,Annual,,,9.01,434,66,No,Arjun shah,USA,California,Female,1957-10-27,2023-02-03,N,100.0,1.0
+0395-HYSCV,2020-10-14,Organic,2021-02-14,Basic,Monthly,2021-02-27,Price too high,8.97,460,78,Yes,Kavya nair,Canada,Ontario,Female,,,,,
+0396-KTWAF,2020-05-24,Paid,2025-05-24,Basic,Two Year,,,9.4,287,20,No,Priya kumar,India,Tamil Nadu,Male,1979-07-21,,,,
+0397-CAPSB,2020-12-16,Organic,2021-04-16,Basic,Monthly,,,8.29,519,1,No,Keshav joshi,India,Tamil Nadu,Male,1970-07-08,,,,
+0398-TKGFW,2023-10-19,Paid,2024-10-19,Basic,Annual,2024-09-06,Switched to competitor,7.12,242,82,Yes,Meera verma,India,Uttar Pradesh,Male,1993-11-20,,,,
+0399-BNHVT,2021-03-31,Paid,2021-06-30,Premium,Monthly,,,27.53,915,27,No,Rohan kapoor,India,Karnataka,Male,1995-04-27,,,,
+0400-IPRIH,2019-10-14,Organic,2021-10-14,Basic,Two Year,,,8.75,595,54,No,Ananya verma,India,Karnataka,Female,1971-02-21,,,,
+0401-DRFHB,2020-03-04,Paid,2020-08-04,Basic,Monthly,,,8.81,506,1,No,Keshav reddy,India,Maharashtra,Male,1984-07-03,,,,
+0402-YWXQL,2019-07-05,Paid,2019-10-05,Standard,Monthly,2019-09-17,Switched to competitor,14.98,1345,43,Yes,Saanvi kapoor,India,Tamil Nadu,Female,1961-09-17,,,,
+0403-MZYRU,2022-04-12,Organic,2024-04-12,Standard,Annual,,,13.07,313,30,No,Arjun patel,India,Tamil Nadu,Male,,2025-03-30,Y,90.0,2.0
+0404-IKDJT,2021-03-15,Paid,2026-03-15,Basic,Two Year,,,8.63,686,30,No,Dev singh,India,Maharashtra,Female,,,,,
+0405-MWHSU,2020-01-08,Organic,2020-03-08,Premium,Monthly,,,25.12,1770,20,No,Kabir shah,India,West Bengal,Male,1982-01-02,2025-11-12,Y,50.0,2.0
+0406-XOZOD,2020-12-03,Refferal,2026-12-03,Basic,Two Year,,,8.07,261,42,No,Nisha patel,India,Karnataka,,1988-07-18,,,,
+0407-GFQXW,2022-10-30,Organic,2022-11-30,Basic,Monthly,,,8.48,764,8,No,Lalita sharma,India,Gujarat,Female,1988-02-04,,,,
+0408-CSEGR,2020-11-16,Refferal,2023-11-16,Standard,Annual,2023-11-03,Moving,15.96,258,52,Yes,Kabir iyer,USA,California,Male,1989-01-19,,,,
+0409-PWETS,2022-01-24,Refferal,2022-05-24,Basic,Monthly,2022-05-17,Other,6.02,209,57,Yes,Kavya kumar,India,Karnataka,Male,2001-10-23,,,,
+0410-OMWIY,2019-07-29,Paid,2019-10-29,Premium,Monthly,2019-12-04,Other,21.24,1167,65,Yes,Lalita mishra,India,Karnataka,Male,1986-09-02,,,,
+0411-AYZDZ,2020-03-08,Refferal,2025-03-08,Standard,Two Year,2025-03-11,Other,14.44,621,69,Yes,Diya kumar,India,Gujarat,Female,1996-12-31,2023-04-06,N,90.0,1.0
+0412-MGPFX,2022-05-27,Refferal,2023-05-27,Premium,Annual,,,20.07,2410,7,No,Arjun kapoor,India,Delhi,Male,2000-04-05,,,,
+0413-OUJNJ,2021-11-08,Paid,2022-02-08,Standard,Monthly,,,15.52,1833,1,No,Pooja mehta,India,West Bengal,Male,1969-09-24,2023-04-26,Y,40.0,1.0
+0414-GNMCZ,2022-01-06,Refferal,2026-01-06,Basic,Annual,2025-12-11,No longer needed,9.37,685,80,Yes,Kabir sharma,India,Uttar Pradesh,Male,1971-10-12,2023-03-23,Y,40.0,1.0
+0415-MVXJK,2023-07-09,Paid,2024-07-09,Basic,Annual,,,9.15,1168,36,No,Kavya shah,Canada,Ontario,Female,1993-08-27,,,,
+0416-OFDGY,2023-05-08,Organic,2024-05-08,Basic,Annual,2024-05-12,Moving,7.21,662,40,Yes,Kavya gupta,USA,California,Female,1979-10-03,,,,
+0417-PKDIJ,2021-10-07,Organic,2022-02-07,Standard,Monthly,,,14.9,728,61,No,Aditya nair,India,Tamil Nadu,Female,1976-06-02,2022-08-05,N,90.0,1.0
+0418-VMRRG,2020-03-15,Organic,2020-07-15,Standard,Monthly,2020-06-14,Moving,11.07,512,57,Yes,Keshav singh,India,Tamil Nadu,Female,1999-06-04,,,,
+0419-VZQME,2019-08-19,Organic,2025-08-19,Basic,Two Year,,,8.04,659,53,No,Tara mehta,USA,California,Female,1997-10-09,,,,
+0420-UESMX,2022-01-21,Refferal,2022-03-21,Standard,Monthly,2022-01-25,Other,12.58,1042,56,Yes,Ira shah,India,Maharashtra,Male,1997-07-30,2025-07-12,N,90.0,3.0
+0421-OQBAW,2019-12-15,Organic,2023-12-15,Basic,Two Year,,,8.43,409,71,No,Priya mishra,USA,California,Female,1955-02-02,,,,
+0422-YRTKV,2019-01-15,Refferal,2019-04-15,Basic,Monthly,,,6.07,460,65,No,Dev das,India,Karnataka,Non-binary,1963-12-21,2022-09-06,N,50.0,1.0
+0423-GSANJ,2020-07-11,Refferal,2020-09-11,Basic,Monthly,,,7.07,377,25,No,Aanya shah,India,Telangana,Female,1982-01-06,2023-06-13,Y,90.0,3.0
+0424-QRQMM,2019-06-04,Paid,2019-10-04,Premium,Monthly,2019-10-25,Moving,25.38,1805,74,Yes,Ishaan verma,USA,Texas,Female,1956-11-10,,,,
+0425-AOANH,2021-08-11,Refferal,2022-01-11,Standard,Monthly,,,11.9,670,42,No,Neha patel,India,Gujarat,Female,1988-11-22,,,,
+0426-ZAVRU,2021-04-13,Organic,2021-06-13,Standard,Monthly,,,11.46,678,57,No,Ananya verma,USA,Texas,Male,1986-04-18,,,,
+0427-XCCDE,2020-08-16,Organic,2020-10-16,Basic,Monthly,2020-12-01,Poor service,7.67,341,35,Yes,Dev patel,India,Uttar Pradesh,Male,1986-02-17,,,,
+0428-NVGKJ,2021-02-22,Paid,2022-02-22,Premium,Annual,2021-12-25,Billing issues,22.57,741,68,Yes,Dev patel,India,,Male,1998-09-04,,,,
+0429-KOZFR,2022-08-29,Paid,2022-10-29,Basic,Monthly,,,6.12,429,51,No,Vivaan mehta,India,Telangana,Female,1955-01-22,2025-05-09,N,80.0,1.0
+0430-WQWTC,2023-01-17,Paid,2023-06-17,Standard,Monthly,,,12.17,503,1,No,Saanvi kapoor,India,Gujarat,Male,1993-10-05,,,,
+0431-JOBAE,2021-08-10,Refferal,2021-11-10,Basic,Monthly,,,6.23,157,6,No,Nisha mehta,India,Tamil Nadu,Female,1982-02-04,,,,
+0432-MLUOW,2019-01-26,Paid,2019-05-26,Basic,Monthly,2019-07-01,Switched to competitor,8.45,437,14,Yes,Dev mehta,Canada,Ontario,Female,1972-11-24,2025-06-27,Y,80.0,3.0
+0433-CNBFW,2019-11-25,Organic,2020-01-25,Premium,Monthly,,,27.75,2477,24,No,Aanya shah,Canada,Ontario,Male,1994-08-24,2025-06-05,Y,90.0,1.0
+0434-XMBBY,2022-09-03,Refferal,2022-11-03,Basic,Monthly,,,6.47,225,44,No,Ira patel,Canada,Ontario,Male,1957-05-15,2023-01-21,N,80.0,1.0
+0435-XOAYI,2023-05-04,Organic,2023-09-04,Basic,Monthly,2023-07-27,No longer needed,9.99,906,85,Yes,Ishaan verma,India,Maharashtra,Female,1990-03-24,,,,
+0436-YPTSK,2023-09-05,Paid,2023-12-05,Standard,Monthly,2023-10-24,Poor service,12.46,889,56,Yes,Nisha patel,India,Karnataka,Female,1984-12-01,2024-05-07,N,80.0,1.0
+0437-CEGVK,2023-10-21,Organic,2025-10-21,Basic,Annual,2025-10-11,Switched to competitor,7.43,100,87,Yes,Ishaan nair,India,Gujarat,Female,2001-04-25,,,,
+0438-XITDZ,2022-04-18,Refferal,2022-05-18,Basic,Monthly,,,9.81,965,2,No,Arjun patel,India,Uttar Pradesh,Male,1973-01-02,,,,
+0439-SNZBL,2020-07-10,Organic,2020-11-10,Standard,Monthly,,,16.29,231,1,No,Diya reddy,India,Karnataka,Female,1981-11-27,,,,
+0440-VITYK,2021-05-11,Refferal,2024-05-11,Standard,Annual,,,11.56,666,28,No,Rohan singh,India,Delhi,Female,1956-12-10,2024-07-16,Y,70.0,2.0
+0441-UAHZM,2021-08-11,Paid,2024-08-11,Premium,Annual,,,24.68,1340,37,No,Aadhya joshi,USA,California,Male,1999-03-24,,,,
+0442-JYLRR,2023-08-22,Refferal,2026-08-22,Premium,Annual,,,22.2,420,29,No,Saanvi mehta,India,West Bengal,Male,1955-12-28,,,,
+0443-CQUSC,2022-09-28,Paid,2023-02-28,Premium,Monthly,2023-04-12,Other,29.06,1764,13,Yes,Aarav singh,India,Uttar Pradesh,Male,1979-11-04,,,,
+0444-ESQTI,2022-12-10,Refferal,2023-05-10,Premium,Monthly,2023-05-21,Billing issues,28.61,2128,53,Yes,Neha iyer,India,Delhi,Male,1986-07-26,,,,
+0445-CAIJH,2021-05-12,Paid,2021-09-12,Standard,Monthly,,,16.98,1147,3,No,Diya reddy,USA,Texas,Female,1998-05-26,2025-09-07,Y,90.0,1.0
+0446-DELOK,2021-07-23,Refferal,2021-12-23,Premium,Monthly,,,20.76,2114,43,No,Aditya sharma,India,Telangana,Female,1991-03-23,2023-01-05,N,40.0,1.0
+0447-AJCPI,2019-08-13,Organic,2023-08-13,Standard,Annual,,,14.71,353,37,No,Rohan iyer,India,Gujarat,Male,1964-06-16,2023-07-08,Y,90.0,1.0
+0448-KHKCX,2019-04-14,Organic,2019-09-14,Basic,Monthly,,,7.56,384,11,No,Nisha joshi,India,Uttar Pradesh,Female,1988-07-31,,,,
+0449-XZOEJ,2023-05-28,Organic,2023-07-28,Standard,Monthly,,,14.23,589,19,No,Meera joshi,India,Tamil Nadu,Female,1999-01-22,,,,
+0450-DHMBL,2021-10-29,Organic,2021-12-29,Premium,Monthly,,,29.58,1204,8,No,Keshav sharma,USA,Texas,Male,1963-08-19,,,,
+0451-KMBGG,2023-01-03,Refferal,2025-01-03,Basic,Annual,2025-02-05,Switched to competitor,9.98,755,53,Yes,Keshav mishra,Canada,Ontario,Male,1999-07-07,,,,
+0452-QPFCH,2023-11-10,Organic,2024-02-10,Basic,Monthly,,,9.5,100,49,No,Saanvi patel,India,West Bengal,Female,1961-05-11,,,,
+0453-YIQUI,2022-01-28,Organic,2024-01-28,Standard,Annual,,,15.45,718,10,No,Aanya shah,India,Tamil Nadu,Male,1990-01-10,2023-04-16,Y,70.0,1.0
+0454-IVWZD,2022-06-07,Organic,2022-11-07,Premium,Monthly,,,24.85,409,40,No,Lalita iyer,USA,California,Non-binary,1960-01-31,,,,
+0455-IYFIZ,2021-04-11,Refferal,2022-04-11,Premium,Annual,,,29.45,1690,19,No,Ishaan kumar,India,Telangana,Female,1960-04-30,,,,
+0456-ZHSMO,2022-07-09,Refferal,2022-09-09,Basic,Monthly,2022-09-07,Moving,8.73,1011,39,Yes,Aadhya patel,USA,California,Male,1958-03-04,,,,
+0457-GJVKC,2023-05-03,Paid,2025-05-03,Premium,Annual,2025-03-05,Poor service,26.59,2340,52,Yes,Kavya kumar,India,Maharashtra,Female,1999-07-21,,,,
+0458-OPORO,2022-01-17,Organic,2024-01-17,Premium,Two Year,,,23.09,950,9,No,Nisha mishra,India,Gujarat,Female,2002-12-04,,,,
+0459-YMSLH,2019-02-17,Refferal,2026-02-17,Premium,Two Year,2026-02-12,Other,21.32,828,43,Yes,Arjun reddy,Canada,Ontario,Male,1967-05-12,2025-01-19,Y,80.0,3.0
+0460-SVUKM,2020-05-15,Refferal,2022-05-15,Basic,Two Year,2022-03-27,Poor service,8.08,718,31,Yes,Ira iyer,India,Maharashtra,Male,1975-05-18,2023-07-09,Y,90.0,1.0
+0461-QGRSU,2022-11-22,Organic,2023-04-22,Basic,Monthly,,,9.03,282,69,No,Meera singh,India,Maharashtra,Female,1966-05-15,2025-11-20,N,50.0,2.0
+0462-BZMKN,2020-01-23,Paid,2021-01-23,Basic,Annual,,,7.44,238,30,No,Aditya mehta,USA,Texas,Female,1961-11-21,,,,
+0463-XROUJ,2019-03-03,Paid,2019-07-03,Premium,Monthly,2019-07-17,No longer needed,25.28,3069,41,Yes,Neha kumar,Canada,Ontario,Female,1981-04-04,,,,
+0464-XNQCT,2021-06-23,Organic,2021-07-23,Basic,Monthly,2021-09-13,Billing issues,6.22,596,59,Yes,Kavya kumar,India,Gujarat,Female,1967-04-21,,,,
+0465-RJQBZ,2023-04-26,Paid,2024-04-26,Premium,Annual,,,24.07,1417,27,No,Arjun sharma,USA,Texas,Male,1995-09-16,,,,
+0466-RKTZL,2022-05-06,Paid,2024-05-06,Basic,Two Year,,,6.59,117,25,No,Aarav mishra,India,West Bengal,Male,1999-06-10,2022-08-30,N,80.0,1.0
+0467-AGNNP,2021-10-22,Paid,2025-10-22,Standard,Two Year,,,15.12,693,42,No,Nisha das,India,Telangana,Female,1957-05-01,,,,
+0468-OLKUP,2022-07-28,Organic,2024-07-28,Standard,Two Year,,,11.95,891,45,No,Tara kapoor,India,West Bengal,Male,1993-05-10,,,,
+0469-NIACK,2019-01-18,Refferal,2019-03-18,Premium,Monthly,,,19.13,1370,19,No,Kabir singh,USA,California,Male,2001-07-21,,,,
+0470-ZDYDI,2020-11-10,Paid,2020-12-10,Premium,Monthly,2021-03-03,Billing issues,23.01,1244,43,Yes,Dev shah,India,Gujarat,Male,2003-09-12,,,,
+0471-LFMML,2023-11-10,Paid,2025-11-10,Basic,Two Year,,,6.23,142,24,No,Kabir mishra,India,Tamil Nadu,Male,1983-10-19,2023-07-16,Y,80.0,1.0
+0472-SIHVC,2021-04-16,Organic,2021-05-16,Basic,Monthly,,,8.24,311,1,No,Kabir kapoor,USA,California,Male,1962-02-19,,,,
+0473-WQREZ,2023-01-21,Organic,2026-01-21,Basic,Two Year,2025-02-24,Poor service,9.92,1181,24,Yes,Ishaan mishra,USA,Texas,Male,1970-08-27,,,,
+0474-GEEOY,2019-07-03,Paid,2019-10-03,Premium,Monthly,2019-11-06,Switched to competitor,26.57,1460,82,Yes,Aanya mehta,India,,Female,1960-06-15,,,,
+0475-GKEQL,2023-07-27,Organic,2026-07-27,Standard,Annual,2026-09-17,No longer needed,13.28,706,87,Yes,Meera patel,India,Karnataka,Male,2000-06-24,,,,
+0476-APFPK,2021-05-08,Organic,2025-05-08,Standard,Two Year,2026-05-27,Poor service,15.94,343,50,Yes,Nisha das,India,Maharashtra,Male,1984-04-18,2023-09-25,N,60.0,1.0
+0477-SFTVB,2021-10-19,Refferal,2023-10-19,Premium,Annual,,,21.7,685,41,No,Ishaan kapoor,India,Maharashtra,Male,1981-02-04,2025-12-18,Y,100.0,2.0
+0478-CWEIL,2021-05-13,Refferal,2021-09-13,Premium,Monthly,,,20.02,1131,36,No,Pooja iyer,India,West Bengal,Female,1957-12-04,2025-11-02,Y,80.0,2.0
+0479-GWNQP,2019-09-16,Paid,2021-09-16,Standard,Annual,2021-09-06,Poor service,13.71,1253,100,Yes,Tara verma,USA,Texas,Female,2004-03-08,2023-10-17,N,50.0,1.0
+0480-PPJVQ,2022-12-02,Paid,2024-12-02,Basic,Annual,2025-01-29,Other,7.09,734,77,Yes,Raghav shah,India,Gujarat,Male,1981-04-17,,,,
+0481-VSHPC,2022-01-22,Refferal,2022-04-22,Premium,Monthly,,,21.51,631,27,No,Aditya shah,India,West Bengal,Female,1987-06-20,2022-03-14,Y,50.0,1.0
+0482-DDHES,2019-05-04,Paid,2022-05-04,Basic,Annual,,,6.14,213,10,No,Raghav das,India,Delhi,Female,2003-03-26,,,,
+0483-NKDJE,2021-10-22,Paid,2024-10-22,Basic,Annual,,,6.49,364,1,No,Ishaan gupta,India,West Bengal,Male,2000-04-22,,,,
+0484-QSQZO,2019-04-20,Organic,2019-08-20,Premium,Monthly,,,27.04,1858,34,No,Ishaan mishra,India,Uttar Pradesh,Non-binary,1964-01-23,2024-06-05,N,80.0,1.0
+0485-MDILB,2020-11-19,Refferal,2024-11-19,Standard,Annual,,,14.62,418,14,No,Aanya nair,India,Delhi,Female,1991-02-04,,,,
+0486-JADVZ,2023-05-29,Organic,2023-09-29,Premium,Monthly,,,26.28,2710,1,No,Meera kapoor,India,Karnataka,Male,1986-11-05,2023-12-12,Y,50.0,2.0
+0487-NMRKV,2019-07-27,Paid,2024-07-27,Standard,Annual,,,15.63,410,17,No,Ishaan kapoor,Canada,Ontario,Male,1962-07-08,,,,
+0488-MCATH,2020-05-25,Refferal,2020-09-25,Basic,Monthly,,,7.22,673,8,No,Priya shah,India,Gujarat,Female,1981-09-04,2023-01-28,Y,90.0,1.0
+0489-HNELT,2023-11-26,Refferal,2026-11-26,Premium,Two Year,,,18.77,1767,63,No,Tara kapoor,India,Delhi,Female,1958-10-06,2023-09-18,Y,60.0,1.0
+0490-TOCCU,2019-02-17,Organic,2026-02-17,Standard,Two Year,2025-04-06,Switched to competitor,16.19,566,72,Yes,Priya reddy,India,Tamil Nadu,Male,1979-07-27,2023-08-26,Y,70.0,2.0
+0491-VJVBS,2019-07-06,Organic,2019-10-06,Standard,Monthly,,,12.17,397,29,No,Keshav nair,India,Delhi,Female,1963-08-11,2025-10-13,Y,100.0,1.0
+0492-OZCVT,2020-05-21,Paid,2022-05-21,Premium,Two Year,,,22.81,2868,59,No,Keshav mehta,India,Maharashtra,Female,1988-02-26,2024-01-30,Y,100.0,1.0
+0493-HZLJV,2019-01-09,Paid,2021-01-09,Standard,Annual,,,11.84,1268,31,No,Ira reddy,India,Karnataka,Female,1994-11-14,,,,
+0494-LZUGV,2019-04-19,Refferal,2023-04-19,Basic,Two Year,,,6.24,183,12,No,Rohan nair,India,Karnataka,Female,1984-05-06,,,,
+0495-PJSQE,2023-08-23,Organic,2025-08-23,Basic,Annual,,,6.31,186,60,No,Keshav mishra,Canada,Ontario,Female,1983-06-27,,,,
+0496-DFFBJ,2020-09-01,Refferal,2026-09-01,Basic,Two Year,,,6.95,551,40,No,Kabir reddy,USA,Texas,Male,1972-07-21,2024-06-12,N,90.0,1.0
+0497-HOISH,2023-08-12,Paid,2024-01-12,Standard,Monthly,,,11.26,1288,9,No,Aditya reddy,India,Maharashtra,Male,1993-12-18,,,,
+0498-GWZRC,2023-12-16,Paid,2024-12-16,Premium,Two Year,,,26.57,721,26,No,Pooja singh,India,Uttar Pradesh,Female,2002-08-04,2024-01-12,N,40.0,1.0
+0499-ZUXZW,2019-07-21,Organic,2022-07-21,Premium,Annual,,,23.59,2071,12,No,Raghav patel,India,Tamil Nadu,Male,1963-08-30,,,,
+0500-DWGSV,2022-07-11,Organic,2022-09-11,Standard,Monthly,,,13.03,512,2,No,Pooja patel,India,Uttar Pradesh,Female,1983-08-11,,,,
+0501-TRMPG,2021-08-25,Paid,2026-08-25,Premium,Two Year,,,26.1,2164,48,No,Kabir nair,India,Maharashtra,Female,1981-02-06,2022-12-28,N,100.0,1.0
+0502-KLQWC,2019-10-09,Paid,2024-10-09,Basic,Annual,,,8.85,880,68,No,Kabir kapoor,India,West Bengal,Female,1990-10-07,,,,
+0503-NHYJY,2019-02-26,Organic,2024-02-26,Basic,Annual,,,9.11,601,2,No,Neha patel,Canada,Ontario,Female,,,,,
+0504-IAUTT,2022-10-18,Organic,2024-10-18,Premium,Annual,2026-10-20,No longer needed,29.84,1763,66,Yes,Lalita patel,India,Telangana,Male,1986-08-23,,,,
+0505-LRJBN,2020-11-24,Organic,2021-11-24,Standard,Annual,,,16.26,602,16,No,Ira kumar,India,Telangana,,1984-09-27,2023-11-07,N,10.0,2.0
+0506-FLFGV,2020-01-08,Paid,2025-01-08,Basic,Annual,,,8.68,576,20,No,Vivaan singh,India,,Female,,2025-07-21,N,80.0,1.0
+0507-IPOMI,2023-11-11,Organic,2025-11-11,Basic,Two Year,2026-01-01,Switched to competitor,6.67,214,43,Yes,Aditya patel,India,Tamil Nadu,Male,1962-08-14,,,,
+0508-RBCUL,2023-11-30,Paid,2024-01-30,Basic,Monthly,2024-02-13,Moving,9.87,263,37,Yes,Keshav mishra,USA,California,Female,,,,,
+0509-DWLAY,2022-10-01,Paid,2024-10-01,Standard,Annual,2024-10-26,Billing issues,16.07,558,55,Yes,Diya mehta,USA,Texas,Male,1997-04-16,,,,
+0510-FRDQE,2022-10-30,Refferal,2023-02-28,Premium,Monthly,2023-04-17,Billing issues,26.27,3869,38,Yes,Aadhya das,India,Uttar Pradesh,Non-binary,1990-04-25,2025-07-17,Y,50.0,1.0
+0511-YHRGJ,2023-12-03,Organic,2025-12-03,Standard,Two Year,2025-11-25,No longer needed,11.32,950,60,Yes,Ananya singh,USA,Texas,Male,1982-11-13,2024-05-14,N,60.0,1.0
+0512-XEKHS,2019-05-29,Paid,2019-06-29,Basic,Monthly,2019-08-28,Other,6.78,741,53,Yes,Kavya iyer,India,West Bengal,Female,1997-06-25,,,,
+0513-GRSAM,2019-11-17,Organic,2020-01-17,Premium,Monthly,2020-01-25,Poor service,26.97,2007,50,Yes,Aarav mehta,USA,California,Female,1991-06-22,,,,
+0514-DFRAS,2022-01-14,Refferal,2026-01-14,Basic,Annual,2026-03-11,Other,6.87,226,36,Yes,Tara iyer,Canada,Ontario,Male,2004-10-09,,,,
+0515-VZKDB,2023-07-16,Paid,2023-08-16,Standard,Monthly,2023-11-17,Billing issues,16.14,1016,43,Yes,Vivaan kapoor,India,Uttar Pradesh,Female,1965-03-13,2024-08-21,N,60.0,1.0
+0516-JSCIW,2021-01-16,Refferal,2026-01-16,Standard,Annual,,,15.18,1075,45,No,Dev iyer,India,Karnataka,Female,1994-01-25,2025-01-30,Y,10.0,1.0
+0517-DUTDZ,2023-11-13,Organic,2024-11-13,Basic,Two Year,2026-09-14,Other,7.23,190,65,Yes,Kavya gupta,India,Gujarat,Female,1988-04-22,,,,
+0518-DNAQL,2020-07-19,Paid,2025-07-19,Standard,Two Year,2024-07-23,Other,15.6,1928,35,Yes,Ananya verma,India,Uttar Pradesh,Male,1955-11-18,,,,
+0519-SQDKR,2019-09-08,Organic,2019-11-08,Premium,Monthly,,,22.03,3099,31,No,Nisha reddy,India,Karnataka,Female,1960-06-25,,,,
+0520-WCCTP,2022-01-23,Refferal,2026-01-23,Standard,Annual,2025-12-23,No longer needed,12.97,839,70,Yes,Aadhya gupta,India,West Bengal,Female,1982-06-06,2025-04-20,N,60.0,2.0
+0521-JZIDH,2021-11-03,Refferal,2022-02-03,Standard,Monthly,,,11.92,535,1,No,Saanvi patel,India,Delhi,Male,1978-08-03,,,,
+0522-COPPU,2023-07-22,Refferal,2025-07-22,Basic,Annual,2025-06-29,Other,8.93,669,65,Yes,Keshav singh,USA,California,Female,1997-06-21,2025-08-14,N,90.0,1.0
+0523-RWRHN,2021-01-27,Paid,2025-01-27,Standard,Annual,2024-12-06,Switched to competitor,13.8,520,41,Yes,Ishaan nair,India,Karnataka,Male,1959-09-07,2024-05-30,N,80.0,1.0
+0524-NTHBX,2019-05-06,Refferal,2023-05-06,Basic,Annual,,,7.44,764,41,No,Dev mishra,India,Uttar Pradesh,Female,1986-11-06,,,,
+0525-YMCMP,2022-08-06,Organic,2026-08-06,Premium,Annual,2026-08-08,Moving,26.66,1049,39,Yes,Priya iyer,India,West Bengal,Male,1994-08-15,,,,
+0526-NZZYD,2019-02-02,Refferal,2023-02-02,Standard,Annual,,,15.92,1390,1,No,Tara verma,USA,Texas,Female,1986-01-15,,,,
+0527-WOJRT,2021-07-29,Refferal,2025-07-29,Basic,Annual,2025-07-02,Moving,6.64,750,22,Yes,Aarav gupta,Canada,Ontario,Male,1972-06-26,2024-07-24,Y,70.0,1.0
+0528-YUABG,2021-04-04,Paid,2024-04-04,Basic,Two Year,,,8.21,164,30,No,Vivaan iyer,India,Uttar Pradesh,Female,,2025-12-05,Y,100.0,1.0
+0529-BBUNQ,2020-05-28,Organic,2020-09-28,Premium,Monthly,,,28.7,885,35,No,Rohan reddy,India,Uttar Pradesh,Male,1998-12-27,2025-04-11,Y,30.0,1.0
+0530-NKSCN,2023-10-27,Paid,2025-10-27,Standard,Annual,,,12.24,1166,11,No,Ira mishra,India,Delhi,Male,1962-06-06,,,,
+0531-QHINF,2022-11-17,Paid,2023-04-17,Basic,Monthly,,,6.86,599,42,No,Pooja mishra,India,Maharashtra,Non-binary,1984-11-04,,,,
+0532-VNKQV,2022-05-28,Organic,2022-06-28,Standard,Monthly,,,14.09,848,1,No,Aditya kumar,India,West Bengal,Male,1960-07-07,2024-12-08,N,90.0,2.0
+0533-RBSSW,2019-12-28,Refferal,2020-03-28,Standard,Monthly,2020-03-12,Other,15.65,810,53,Yes,Dev mehta,India,Delhi,Female,1955-04-16,2022-07-30,N,70.0,1.0
+0534-BCLLP,2022-05-21,Paid,2026-05-21,Basic,Annual,,,8.3,720,5,No,Tara patel,India,Karnataka,Female,1971-05-17,,,,
+0535-ITTDS,2021-05-28,Organic,2023-05-28,Standard,Two Year,,,12.14,534,16,No,Pooja joshi,India,Gujarat,Female,1982-08-12,2024-10-31,N,100.0,3.0
+0536-SEYNU,2023-02-17,Organic,2023-07-17,Standard,Monthly,,,13.99,400,30,No,Ira kumar,India,Delhi,Non-binary,1983-04-23,2023-01-06,Y,60.0,1.0
+0537-SEDUG,2022-04-16,Paid,2023-04-16,Basic,Annual,,,9.31,387,12,No,Neha nair,India,Telangana,Male,1986-04-19,2025-06-04,N,80.0,1.0
+0538-XUAUH,2020-03-06,Refferal,2024-03-06,Standard,Two Year,2024-04-05,Switched to competitor,15.36,369,47,Yes,Neha das,India,West Bengal,Female,1986-02-14,2023-10-26,Y,80.0,1.0
+0539-BSOCL,2021-09-14,Organic,2021-10-14,Standard,Monthly,,,15.97,958,50,No,Keshav reddy,India,Gujarat,Female,1978-03-02,2025-12-19,Y,80.0,1.0
+0540-JMOJG,2021-10-04,Paid,2021-12-04,Basic,Monthly,2022-01-26,Poor service,9.11,553,43,Yes,Ananya iyer,USA,Texas,Male,1958-01-14,2025-12-29,N,100.0,1.0
+0541-COSFN,2023-09-11,Paid,2024-09-11,Premium,Annual,,,20.78,1413,46,No,Meera nair,India,,Male,1969-08-07,,,,
+0542-BWGMJ,2022-03-30,Refferal,2022-08-30,Basic,Monthly,,,6.74,548,7,No,Nisha shah,India,Tamil Nadu,Female,1988-06-25,,,,
+0543-DYWOX,2023-06-16,Organic,2024-06-16,Standard,Annual,,,12.1,1019,40,No,Saanvi verma,India,West Bengal,Male,1979-03-02,2023-11-10,N,40.0,2.0
+0544-TKIKS,2021-05-14,Organic,2022-05-14,Standard,Annual,,,13.78,374,58,No,Pooja shah,India,Delhi,Female,1966-08-27,,,,
+0545-HCJNX,2021-03-30,Refferal,2024-03-30,Basic,Two Year,,,9.54,581,1,No,Keshav kapoor,India,Maharashtra,Female,1968-03-25,,,,
+0546-EUZYB,2020-02-11,Organic,2020-06-11,Standard,Monthly,,,12.09,700,14,No,Priya singh,India,Telangana,Female,1955-06-12,,,,
+0547-MHVIO,2023-11-03,Organic,2025-11-03,Premium,Annual,,,21.33,1199,41,No,Ishaan shah,India,Karnataka,Female,1989-10-09,,,,
+0548-AFOHQ,2022-01-10,Organic,2022-06-10,Basic,Monthly,,,8.96,333,25,No,Priya joshi,India,Karnataka,Female,1986-02-13,2022-09-24,N,20.0,1.0
+0549-MPMUF,2023-12-10,Organic,2024-05-10,Premium,Monthly,,,21.89,1043,37,No,Aditya joshi,USA,California,Male,1990-09-21,2023-05-08,N,100.0,2.0
+0550-XTGAK,2019-09-18,Organic,2019-11-18,Standard,Monthly,,,12.07,545,17,No,Pooja mishra,India,Tamil Nadu,Male,1989-09-14,,,,
+0551-GJVWY,2023-08-11,Organic,2023-11-11,Premium,Monthly,,,18.56,1731,31,No,Neha mishra,India,Telangana,Male,1964-02-05,,,,
+0552-ARWSC,2019-09-14,Organic,2023-09-14,Standard,Annual,,,13.36,421,26,No,Vivaan mehta,India,West Bengal,Female,1992-11-25,,,,
+0553-NGMBZ,2022-02-06,Organic,2025-02-06,Basic,Annual,2025-03-13,No longer needed,8.34,702,78,Yes,Arjun das,Canada,Ontario,Female,1987-09-25,2023-08-12,Y,90.0,2.0
+0554-SCXXN,2023-01-20,Paid,2023-06-20,Standard,Monthly,2023-07-25,Other,12.8,1206,60,Yes,Kavya mishra,India,Tamil Nadu,Male,,2022-04-17,N,50.0,1.0
+0555-SJZCC,2023-11-19,Organic,2023-12-19,Premium,Monthly,,,18.11,518,36,No,Kabir verma,USA,Texas,Female,1988-02-18,,,,
+0556-DVBOL,2022-05-03,Organic,2022-07-03,Basic,Monthly,,,9.61,843,21,No,Nisha patel,USA,Texas,Male,1958-03-13,2022-02-08,Y,10.0,1.0
+0557-ZGGIU,2022-06-23,Paid,2022-09-23,Premium,Monthly,2022-08-22,Switched to competitor,24.86,1176,45,Yes,Kabir shah,India,Uttar Pradesh,Female,1993-09-04,2022-10-17,N,80.0,1.0
+0558-STIHB,2020-05-21,Paid,2020-06-21,Basic,Monthly,2020-09-23,Poor service,6.97,823,46,Yes,Aadhya sharma,India,Karnataka,Female,1984-04-19,2022-06-22,Y,10.0,1.0
+0559-FUPEE,2023-10-14,Refferal,2025-10-14,Premium,Two Year,2025-09-27,Billing issues,28.61,1081,62,Yes,Diya sharma,India,Tamil Nadu,Female,1992-11-27,2024-07-30,N,80.0,2.0
+0560-MKNZF,2019-03-10,Organic,2019-07-10,Premium,Monthly,,,24.04,1354,21,No,Nisha nair,India,Tamil Nadu,Male,1982-03-15,,,,
+0561-IGDER,2022-07-01,Organic,2022-09-01,Basic,Monthly,,,9.49,346,35,No,Kavya joshi,India,Delhi,Male,,2023-03-19,N,60.0,1.0
+0562-VSBVI,2022-04-27,Refferal,2022-05-27,Premium,Monthly,,,18.31,1678,71,No,Nisha das,India,Tamil Nadu,Male,1996-06-27,,,,
+0563-CGJNR,2020-04-17,Paid,2020-07-17,Standard,Monthly,,,11.53,245,47,No,Saanvi verma,USA,California,Female,,2024-05-15,Y,50.0,1.0
+0564-GZAKL,2023-03-19,Paid,2026-03-19,Premium,Annual,2026-01-25,No longer needed,25.2,478,48,Yes,Keshav nair,India,Uttar Pradesh,Male,1999-10-07,2025-07-11,N,70.0,1.0
+0565-TGMUD,2020-02-10,Organic,2020-06-10,Standard,Monthly,2020-04-19,Moving,14.52,834,79,Yes,Tara nair,India,Karnataka,Female,,2023-05-16,Y,30.0,1.0
+0566-AVZDV,2023-05-06,Organic,2025-05-06,Premium,Two Year,,,20.43,2271,21,No,Aarav das,India,West Bengal,Male,1992-04-07,2022-11-05,Y,50.0,1.0
+0567-JQQPG,2022-04-15,Paid,2022-08-15,Standard,Monthly,2022-08-16,Switched to competitor,11.45,450,14,Yes,Keshav kumar,India,Karnataka,Male,1990-07-03,,,,
+0568-VABXL,2021-05-17,Paid,2024-05-17,Standard,Annual,,,12.9,954,9,No,Nisha mehta,India,Gujarat,Female,1992-07-07,,,,
+0569-DXVIB,2020-05-30,Organic,2020-07-30,Premium,Monthly,,,18.29,496,1,No,Diya reddy,India,West Bengal,Male,1975-03-13,2024-07-07,Y,90.0,3.0
+0570-LEOVK,2019-02-24,Organic,2019-07-24,Basic,Monthly,,,8.63,700,22,No,Pooja kapoor,India,Uttar Pradesh,Male,1970-06-15,2025-10-14,N,100.0,2.0
+0571-AREFE,2020-07-07,Paid,2020-09-07,Premium,Monthly,,,19.26,1003,30,No,Aditya gupta,USA,California,Female,2000-02-28,,,,
+0572-HWAQG,2019-01-21,Organic,2019-04-21,Basic,Monthly,2019-05-05,Billing issues,8.87,436,88,Yes,Lalita nair,USA,California,Male,1989-12-05,,,,
+0573-HKOBH,2023-09-20,Refferal,2024-01-20,Standard,Monthly,,,16.49,384,36,No,Keshav gupta,India,Karnataka,Non-binary,1957-10-09,,,,
+0574-DFXNQ,2019-09-17,Paid,2019-12-17,Basic,Monthly,2019-12-26,Billing issues,6.6,319,50,Yes,Rohan kumar,USA,California,,,2025-05-24,N,90.0,1.0
+0575-UUZUJ,2023-06-23,Refferal,2025-06-23,Basic,Annual,,,8.35,122,46,No,Kabir kapoor,India,Karnataka,Female,1992-06-02,2024-02-06,N,90.0,1.0
+0576-OMXNK,2021-09-16,Organic,2025-09-16,Standard,Annual,,,14.79,761,1,No,Diya mishra,India,Maharashtra,Female,1981-04-13,,,,
+0577-EIFXU,2023-04-01,Organic,2023-09-01,Premium,Monthly,2023-10-22,Poor service,23.15,2502,59,Yes,Saanvi das,India,Delhi,Female,1978-07-20,,,,
+0578-BZNTZ,2021-08-14,Paid,2024-08-14,Standard,Annual,,,12.64,705,45,No,Meera kapoor,India,Telangana,Male,1961-08-24,2024-10-25,N,40.0,1.0
+0579-ZCRGV,2023-02-14,Refferal,2025-02-14,Premium,Annual,,,24.49,1394,1,No,Ishaan singh,India,Tamil Nadu,Female,1958-03-17,2024-07-02,N,90.0,1.0
+0580-XBZFW,2023-06-14,Refferal,2023-10-14,Basic,Monthly,,,6.06,330,52,No,Pooja mehta,India,Uttar Pradesh,Female,1994-06-18,,,,
+0581-UJVVE,2022-04-12,Refferal,2025-04-12,Standard,Annual,,,16.53,1740,36,No,Ishaan gupta,India,Gujarat,Female,1982-03-07,2022-02-26,Y,70.0,1.0
+0582-PUSXA,2021-02-03,Organic,2021-07-03,Standard,Monthly,2021-05-27,Moving,12.0,1037,46,Yes,Ananya nair,India,Delhi,Male,1999-12-15,,,,
+0583-SYOOE,2020-01-11,Paid,2020-05-11,Basic,Monthly,,,9.02,375,42,No,Raghav mehta,India,Karnataka,Female,1985-09-18,,,,
+0584-ZWMIM,2020-01-22,Paid,2023-01-22,Basic,Annual,2022-12-14,Price too high,8.57,545,100,Yes,Raghav iyer,India,Maharashtra,Male,2002-01-08,2024-08-31,N,10.0,1.0
+0585-CGFNA,2020-08-11,Organic,2022-08-11,Premium,Annual,2022-09-09,Other,18.13,1330,58,Yes,Vivaan reddy,Canada,Ontario,Female,1962-02-16,2024-09-10,N,70.0,1.0
+0586-XFDSX,2022-11-21,Organic,2023-01-21,Standard,Monthly,2023-03-08,Moving,13.38,1181,59,Yes,Nisha mehta,India,Delhi,Female,1958-08-11,2025-05-07,N,60.0,2.0
+0587-VIAPX,2021-01-09,Organic,2021-03-09,Basic,Monthly,,,7.9,100,20,No,Saanvi das,India,Gujarat,Female,1976-11-19,2022-05-02,Y,90.0,1.0
+0588-UWWYJ,2022-06-12,Organic,2022-07-12,Premium,Monthly,,,20.63,769,13,No,Keshav patel,India,Karnataka,Female,1997-09-15,2025-03-15,N,90.0,1.0
+0589-YKCHD,2019-10-03,Refferal,2020-02-03,Basic,Monthly,,,6.34,454,46,No,Saanvi das,USA,Texas,Male,1972-06-23,,,,
+0590-EYUYQ,2019-04-06,Paid,2019-05-06,Premium,Monthly,,,19.71,344,12,No,Neha mehta,Canada,Ontario,Female,1980-06-16,,,,
+0591-EZSYU,2021-03-30,Organic,2021-07-30,Basic,Monthly,,,7.89,212,31,No,Ananya kapoor,India,Uttar Pradesh,Male,1955-08-02,,,,
+0592-FPEHR,2022-12-22,Paid,2025-12-22,Basic,Annual,,,6.05,258,20,No,Keshav das,Canada,Ontario,Male,1971-05-22,,,,
+0593-DSYYK,2021-05-17,Organic,2021-09-17,Premium,Monthly,2021-08-02,Other,19.75,1074,64,Yes,Ananya singh,USA,California,Male,1968-11-13,2024-03-26,N,90.0,1.0
+0594-ZZAPX,2021-04-20,Organic,2021-09-20,Standard,Monthly,2021-09-15,Billing issues,12.69,390,61,Yes,Tara mehta,USA,California,Female,1992-05-27,2023-11-15,N,70.0,3.0
+0595-ZFOYD,2019-07-23,Paid,2019-10-23,Standard,Monthly,,,11.69,503,50,No,Ira gupta,India,Uttar Pradesh,Male,1982-08-20,,,,
+0596-TGZEX,2022-09-10,Paid,2025-09-10,Standard,Two Year,,,13.85,1796,19,No,Aanya kumar,India,Tamil Nadu,Male,1956-09-30,,,,
+0597-CSQXL,2023-10-25,Paid,2026-10-25,Premium,Annual,,,21.5,585,24,No,Nisha nair,India,Gujarat,Male,1974-04-15,2025-07-16,Y,100.0,1.0
+0598-GGBGC,2023-07-15,Paid,2023-10-15,Standard,Monthly,,,11.59,331,10,No,Aanya kapoor,USA,Texas,Female,1989-12-29,,,,
+0599-AKTZW,2022-06-23,Organic,2024-06-23,Basic,Annual,2024-08-14,No longer needed,7.19,190,46,Yes,Dev patel,India,Telangana,Non-binary,1994-04-22,2024-08-13,Y,100.0,1.0
+0600-MJOCM,2020-09-22,Paid,2020-12-22,Basic,Monthly,2020-11-26,Other,9.06,431,62,Yes,Meera kumar,India,Gujarat,Female,1962-11-23,2022-05-24,Y,90.0,1.0
+0601-WQREB,2020-02-07,Paid,2024-02-07,Premium,Annual,,,21.06,260,45,No,Meera iyer,India,Telangana,Male,1987-05-29,2025-09-25,N,90.0,1.0
+0602-VHIYB,2023-05-02,Refferal,2025-05-02,Standard,Annual,2025-05-13,No longer needed,16.04,660,36,Yes,Arjun joshi,India,Maharashtra,Male,1967-08-02,,,,
+0603-EJTOX,2019-12-21,Organic,2020-04-21,Premium,Monthly,2020-02-22,Moving,26.46,518,72,Yes,Kavya mishra,India,West Bengal,Female,1957-11-17,,,,
+0604-CPPMA,2023-11-26,Organic,2024-02-26,Standard,Monthly,2024-01-08,Poor service,15.44,1037,82,Yes,Lalita singh,Canada,Ontario,Female,1965-01-28,2025-05-13,N,90.0,1.0
+0605-YEXEC,2023-05-17,Paid,2024-05-17,Basic,Annual,2024-05-25,Price too high,8.32,155,63,Yes,Meera kapoor,India,Tamil Nadu,Male,1996-10-12,2025-01-26,Y,90.0,1.0
+0606-FESSS,2020-09-16,Paid,2024-09-16,Premium,Annual,2024-09-20,Switched to competitor,19.12,2049,92,Yes,Diya gupta,India,West Bengal,Male,1956-12-04,,,,
+0607-GHGBO,2021-07-25,Paid,2021-11-25,Basic,Monthly,,,8.16,929,14,No,Meera joshi,India,Telangana,Male,2002-10-05,2024-07-06,N,70.0,1.0
+0608-VDJLH,2023-12-05,Refferal,2024-04-05,Standard,Monthly,,,11.78,796,5,No,Rohan patel,India,Gujarat,Female,1982-09-04,,,,
+0609-RPFAE,2023-07-16,Refferal,2025-07-16,Standard,Two Year,,,14.94,387,1,No,Keshav mehta,USA,Texas,Female,1973-09-25,2023-09-20,N,70.0,1.0
+0610-HCVIK,2023-03-09,Organic,2024-03-09,Basic,Annual,,,6.59,381,59,No,Aarav reddy,India,Karnataka,Male,1988-08-26,,,,
+0611-MRCOE,2019-01-23,Paid,2022-01-23,Standard,Annual,,,11.24,1441,43,No,Kavya kapoor,India,Karnataka,Male,1970-09-16,2025-08-09,N,80.0,2.0
+0612-XJLGM,2019-02-11,Organic,2019-04-11,Standard,Monthly,,,13.46,239,28,No,Keshav patel,India,West Bengal,Male,1972-02-19,,,,
+0613-FGBTR,2020-04-11,Paid,2024-04-11,Standard,Annual,,,16.48,487,35,No,Aadhya mehta,India,Karnataka,Male,1986-10-27,,,,
+0614-CIOZP,2021-09-16,Organic,2023-09-16,Basic,Annual,,,9.26,1172,7,No,Kabir iyer,India,Uttar Pradesh,Male,1956-06-03,,,,
+0615-OVVKN,2022-01-27,Refferal,2026-01-27,Premium,Two Year,,,20.19,1952,78,No,Vivaan gupta,India,Uttar Pradesh,Male,1958-07-01,,,,
+0616-WMWMC,2022-08-08,Paid,2022-09-08,Premium,Monthly,,,18.18,1364,32,No,Tara das,Canada,Ontario,Male,1968-07-31,2024-02-25,Y,90.0,2.0
+0617-XSNXU,2020-11-04,Organic,2021-02-04,Premium,Monthly,,,25.16,1321,32,No,Aarav das,India,Tamil Nadu,Female,1983-10-21,2025-04-15,N,10.0,3.0
+0618-RQDTE,2022-03-18,Refferal,2022-06-18,Premium,Monthly,,,27.75,2587,44,No,Rohan patel,Canada,Ontario,Non-binary,1970-03-25,,,,
+0619-ZZVDL,2023-03-29,Organic,2025-03-29,Basic,Annual,,,8.96,583,39,No,Nisha das,India,Uttar Pradesh,Female,1967-01-22,,,,
+0620-ZLZQV,2023-09-25,Paid,2026-09-25,Premium,Annual,,,19.65,1581,34,No,Priya iyer,India,Karnataka,Female,1997-11-12,2022-02-05,N,60.0,1.0
+0621-GXXBK,2022-08-19,Paid,2026-08-19,Premium,Annual,,,27.17,1765,14,No,Nisha patel,India,West Bengal,Male,1980-04-29,2025-06-30,N,40.0,2.0
+0622-KIHLW,2019-03-02,Refferal,2019-05-02,Basic,Monthly,,,9.35,646,39,No,Ananya verma,India,Tamil Nadu,Female,1966-10-25,2024-03-06,N,20.0,1.0
+0623-UQNKK,2022-10-16,Refferal,2024-10-16,Standard,Two Year,,,12.14,623,67,No,Neha sharma,India,Maharashtra,Male,1967-10-29,,,,
+0624-DPTYY,2023-09-15,Refferal,2026-09-15,Premium,Annual,,,29.16,1391,56,No,Meera kumar,USA,California,Female,1991-05-24,,,,
+0625-OCHNI,2020-10-23,Refferal,2024-10-23,Basic,Two Year,,,7.84,1147,61,No,Priya das,India,Tamil Nadu,Male,1985-08-04,2023-05-14,Y,80.0,1.0
+0626-KJMPA,2021-05-16,Organic,2024-05-16,Premium,Annual,,,21.14,647,19,No,Ishaan patel,India,Maharashtra,Female,2003-09-29,,,,
+0627-HDPSB,2023-01-10,Organic,2025-01-10,Premium,Annual,2026-03-03,Poor service,29.43,872,35,Yes,Rohan verma,India,Karnataka,Male,2000-04-12,2024-07-18,N,40.0,1.0
+0628-XIGTX,2020-09-11,Paid,2025-09-11,Premium,Annual,,,18.22,1769,27,No,Saanvi mishra,Canada,Ontario,Female,1968-08-13,,,,
+0629-XAVHH,2021-07-09,Organic,2021-11-09,Premium,Monthly,,,20.15,2004,31,No,Neha joshi,USA,Texas,Female,1969-11-10,2023-09-12,Y,10.0,1.0
+0630-MSCWD,2019-01-05,Refferal,2019-06-05,Premium,Monthly,,,19.94,822,51,No,Dev verma,India,Maharashtra,Male,1990-12-18,,,,
+0631-ZLVHK,2023-03-01,Refferal,2025-03-01,Basic,Annual,,,8.78,860,1,No,Keshav kapoor,Canada,Ontario,Female,1982-12-15,2023-08-01,Y,10.0,1.0
+0632-QEFVT,2019-06-04,Refferal,2019-11-04,Basic,Monthly,,,7.65,438,60,No,Neha verma,India,West Bengal,Male,1969-04-21,,,,
+0633-TWVNE,2021-02-10,Organic,2024-02-10,Premium,Two Year,2026-04-04,Price too high,20.65,1684,51,Yes,Keshav reddy,USA,California,Female,1968-08-15,2025-10-08,Y,100.0,1.0
+0634-INDWW,2021-02-16,Refferal,2024-02-16,Premium,Annual,,,29.04,3987,21,No,Arjun nair,India,Uttar Pradesh,Non-binary,1981-10-22,,,,
+0635-AFVVG,2019-07-10,Organic,2019-09-10,Standard,Monthly,2019-07-18,No longer needed,15.64,1819,34,Yes,Arjun joshi,India,West Bengal,Female,1977-12-01,2024-09-11,Y,90.0,1.0
+0636-LXSHV,2022-07-15,Refferal,2022-11-15,Basic,Monthly,,,6.8,264,1,No,Raghav mishra,USA,California,Male,1987-07-12,2025-10-28,N,70.0,1.0
+0637-NQDAJ,2023-11-09,Refferal,2025-11-09,Standard,Two Year,2025-10-01,Switched to competitor,11.95,1269,71,Yes,Ananya verma,India,Tamil Nadu,Male,2000-07-23,2024-10-14,N,60.0,1.0
+0638-PEWPJ,2022-08-26,Organic,2025-08-26,Standard,Two Year,,,16.04,972,31,No,Arjun das,India,West Bengal,Female,1978-11-04,2024-01-21,Y,80.0,1.0
+0639-EXTRH,2021-07-26,Refferal,2021-12-26,Premium,Monthly,,,24.94,1265,4,No,Saanvi patel,India,Karnataka,Female,1963-11-05,2023-12-29,N,50.0,1.0
+0640-KEOZW,2021-08-14,Refferal,2022-08-14,Basic,Annual,2022-10-12,Moving,7.67,661,29,Yes,Meera gupta,India,Telangana,Female,1994-06-30,2023-10-14,Y,60.0,1.0
+0641-QRGKA,2023-12-17,Organic,2025-12-17,Basic,Two Year,,,9.19,151,23,No,Arjun mehta,India,Maharashtra,Female,1984-07-06,,,,
+0642-UTAXQ,2021-12-22,Organic,2022-01-22,Basic,Monthly,,,8.49,821,63,No,Vivaan shah,India,Tamil Nadu,Female,1995-01-05,2025-01-06,N,80.0,1.0
+0643-PAGUH,2021-05-12,Refferal,2021-08-12,Standard,Monthly,,,12.61,841,24,No,Rohan mishra,India,West Bengal,Female,1986-04-08,,,,
+0644-ZQLJJ,2020-01-12,Organic,2023-01-12,Premium,Annual,,,26.16,1458,1,No,Ananya gupta,India,Karnataka,Male,1991-06-06,,,,
+0645-GMRVK,2019-01-23,Organic,2022-01-23,Premium,Annual,2021-12-14,No longer needed,29.16,3192,50,Yes,Ananya sharma,India,Delhi,Female,1970-02-13,,,,
+0646-CNRVJ,2022-05-06,Refferal,2022-06-06,Basic,Monthly,,,9.82,215,24,No,Keshav patel,USA,California,Male,1961-10-24,,,,
+0647-QPHCB,2020-06-29,Organic,2024-06-29,Premium,Annual,,,18.7,1848,1,No,Tara mishra,India,West Bengal,Non-binary,1964-04-18,2025-02-01,N,60.0,1.0
+0648-ZQWGS,2019-09-28,Organic,2025-09-28,Basic,Two Year,2025-11-04,Poor service,7.49,912,53,Yes,Aarav reddy,USA,Texas,Female,1979-07-25,2022-04-29,N,90.0,1.0
+0649-XHDTX,2020-12-27,Paid,2021-04-27,Standard,Monthly,2021-05-05,Other,14.0,1268,50,Yes,Nisha reddy,India,Gujarat,Female,1956-11-11,2022-12-16,N,60.0,1.0
+0650-UUPRR,2020-07-24,Organic,2022-07-24,Standard,Annual,2022-09-14,Price too high,15.95,1666,68,Yes,Aanya das,India,West Bengal,Male,1978-06-17,,,,
+0651-SRZGK,2020-12-22,Paid,2025-12-22,Standard,Two Year,2025-12-09,No longer needed,16.98,1041,91,Yes,Aanya kumar,India,Delhi,Female,1983-11-10,,,,
+0652-KASOE,2019-11-08,Refferal,2023-11-08,Basic,Two Year,,,7.7,702,52,No,Tara shah,USA,California,Non-binary,1975-06-10,,,,
+0653-SFNUX,2021-12-19,Refferal,2022-05-19,Basic,Monthly,,,6.51,607,24,No,Aditya singh,India,Uttar Pradesh,Female,1994-02-17,,,,
+0654-RNVVW,2019-12-23,Paid,2020-01-23,Standard,Monthly,,,12.11,287,7,No,Tara sharma,India,Tamil Nadu,Female,1977-08-10,,,,
+0655-ECDGV,2022-02-28,Refferal,2023-02-28,Standard,Annual,2023-02-26,No longer needed,13.49,2043,100,Yes,Ananya kumar,USA,Texas,Male,1982-05-02,,,,
+0656-TERIC,2019-12-29,Refferal,2020-03-29,Standard,Monthly,,,14.65,2119,31,No,Saanvi patel,India,Maharashtra,Male,1987-02-24,,,,
+0657-JTHUI,2023-08-09,Paid,2024-01-09,Premium,Monthly,2024-02-14,Moving,24.57,2111,55,Yes,Neha kapoor,India,Delhi,Female,1957-08-24,2022-08-15,N,70.0,1.0
+0658-GHWMW,2021-11-20,Paid,2022-03-20,Standard,Monthly,,,14.66,1258,29,No,Ananya singh,India,Uttar Pradesh,Female,1967-06-05,2023-03-17,Y,100.0,1.0
+0659-PYBXN,2019-09-06,Refferal,2020-02-06,Basic,Monthly,,,6.19,449,33,No,Ananya reddy,USA,Texas,Female,1962-04-26,2025-01-26,Y,90.0,3.0
+0660-WJHBW,2023-07-24,Organic,2023-10-24,Basic,Monthly,,,8.4,826,27,No,Aarav sharma,India,Maharashtra,Female,2002-06-21,2025-12-11,Y,60.0,2.0
+0661-DFKOX,2019-09-16,Refferal,2019-10-16,Basic,Monthly,,,9.58,246,18,No,Rohan nair,USA,Texas,Female,1999-09-12,2022-04-17,Y,40.0,1.0
+0662-LISUM,2022-12-01,Paid,2023-04-01,Basic,Monthly,,,9.35,602,19,No,Meera sharma,Canada,Ontario,Female,1968-05-09,,,,
+0663-QEQAH,2023-02-26,Paid,2025-02-26,Basic,Annual,,,9.47,408,29,No,Saanvi nair,USA,Texas,Male,1971-03-09,2024-08-25,Y,60.0,1.0
+0664-TETMT,2019-08-31,Organic,2020-01-31,Premium,Monthly,2020-02-21,Price too high,23.94,2429,44,Yes,Arjun joshi,India,West Bengal,Male,1995-03-09,2024-04-02,Y,50.0,1.0
+0665-CPQKZ,2022-04-26,Refferal,2026-04-26,Premium,Annual,,,21.92,695,15,No,Pooja iyer,India,Maharashtra,Male,1998-02-06,,,,
+0666-JAFJA,2022-11-29,Organic,2022-12-29,Standard,Monthly,,,14.72,271,32,No,Lalita joshi,Canada,Ontario,Male,1990-05-13,,,,
+0667-IVERQ,2020-04-23,Organic,2020-06-23,Basic,Monthly,,,8.27,451,24,No,Arjun shah,India,Maharashtra,Non-binary,1999-01-26,2025-08-06,N,70.0,1.0
+0668-GSIDJ,2022-06-28,Refferal,2024-06-28,Premium,Two Year,,,22.8,2316,60,No,Dev kapoor,India,Gujarat,Female,1963-01-01,,,,
+0669-PEVHH,2023-07-31,Paid,2023-10-31,Standard,Monthly,,,14.19,353,1,No,Lalita sharma,India,Gujarat,Female,1986-07-23,2023-10-19,Y,20.0,1.0
+0670-SPIXZ,2020-05-18,Refferal,2021-05-18,Standard,Annual,,,14.68,1601,51,No,Raghav iyer,India,Uttar Pradesh,Female,1971-08-30,2023-09-22,N,10.0,1.0
+0671-IXJEY,2020-11-13,Organic,2024-11-13,Premium,Two Year,,,28.97,2132,54,No,Aarav kapoor,India,Karnataka,Non-binary,1981-01-21,,,,
+0672-XKFSD,2020-09-26,Organic,2020-12-26,Standard,Monthly,,,12.54,447,1,No,Ishaan gupta,India,Maharashtra,Male,1968-12-27,,,,
+0673-TPEJQ,2022-09-06,Organic,2023-02-06,Standard,Monthly,2022-12-14,Billing issues,16.09,1028,48,Yes,Aanya sharma,India,Tamil Nadu,Female,1991-09-17,,,,
+0674-AWGNB,2019-12-14,Organic,2020-03-14,Basic,Monthly,2020-03-27,Switched to competitor,6.89,714,47,Yes,Aanya das,India,West Bengal,Female,1958-10-01,,,,
+0675-ZRQAR,2022-11-24,Refferal,2023-04-24,Premium,Monthly,,,28.02,729,1,No,Rohan iyer,Canada,Ontario,Male,1984-05-15,,,,
+0676-KJOMD,2021-09-18,Paid,2022-01-18,Basic,Monthly,,,6.75,515,14,No,Aditya nair,India,West Bengal,Male,1973-02-18,2025-10-07,Y,100.0,1.0
+0677-SQHRR,2020-07-17,Paid,2023-07-17,Premium,Annual,,,25.3,1527,7,No,Aditya das,India,West Bengal,Male,1971-07-20,,,,
+0678-HPDVC,2023-03-16,Organic,2026-03-16,Basic,Two Year,,,9.09,304,65,No,Tara shah,India,,Female,1973-11-17,,,,
+0679-SDCCF,2022-11-17,Refferal,2026-11-17,Standard,Annual,,,11.45,348,48,No,Diya singh,India,Maharashtra,Female,1990-02-08,,,,
+0680-FGNFS,2019-03-11,Refferal,2025-03-11,Standard,Two Year,,,11.53,643,55,No,Dev nair,India,Gujarat,Male,2002-06-02,2024-04-14,N,80.0,2.0
+0681-HBMFY,2022-04-29,Organic,2022-07-29,Standard,Monthly,,,13.29,306,44,No,Vivaan singh,India,Telangana,,,,,,
+0682-IARXV,2022-02-17,Organic,2026-02-17,Basic,Annual,,,7.37,228,7,No,Neha sharma,India,Karnataka,Female,1975-02-22,,,,
+0683-RDCNS,2020-10-19,Organic,2026-10-19,Standard,Two Year,,,12.62,810,19,No,Pooja reddy,India,Uttar Pradesh,Male,1976-04-27,2024-06-04,Y,90.0,2.0
+0684-CGGZH,2022-05-18,Organic,2026-05-18,Basic,Annual,,,8.58,100,39,No,Neha iyer,India,Delhi,Female,1980-09-25,2024-04-12,N,60.0,1.0
+0685-MCEBH,2022-04-18,Organic,2022-05-18,Premium,Monthly,,,21.73,642,5,No,Ira iyer,India,Maharashtra,Male,1996-04-06,,,,
+0686-UITCT,2023-04-08,Refferal,2023-09-08,Basic,Monthly,,,6.7,152,44,No,Meera verma,India,Uttar Pradesh,Male,1995-07-31,2023-09-21,Y,100.0,1.0
+0687-BWREJ,2021-02-22,Refferal,2021-04-22,Premium,Monthly,2021-04-09,No longer needed,26.77,3652,50,Yes,Meera nair,USA,Texas,Male,1987-08-09,,,,
+0688-LQWCV,2022-11-02,Organic,2024-11-02,Premium,Two Year,,,23.33,660,22,No,Vivaan kumar,USA,California,Male,1991-12-22,,,,
+0689-EKZHK,2022-05-30,Organic,2023-05-30,Standard,Annual,,,12.68,690,44,No,Saanvi joshi,India,Gujarat,Female,1989-08-17,,,,
+0690-WUQUC,2023-01-19,Paid,2023-05-19,Basic,Monthly,,,6.79,739,38,No,Raghav mishra,India,Telangana,Female,1997-01-14,,,,
+0691-SBYEK,2020-06-23,Organic,2025-06-23,Premium,Annual,,,28.79,2628,22,No,Aarav sharma,India,Karnataka,Male,1962-09-10,2022-07-30,Y,70.0,1.0
+0692-PUREJ,2021-11-01,Refferal,2026-11-01,Premium,Annual,,,23.79,1231,53,No,Nisha kapoor,India,Karnataka,Male,1987-07-24,,,,
+0693-JARVZ,2023-01-05,Paid,2023-06-05,Basic,Monthly,,,8.15,767,8,No,Ira patel,India,Delhi,Female,1969-08-24,,,,
+0694-DXCKB,2023-11-08,Organic,2023-12-08,Basic,Monthly,,,8.71,738,42,No,Arjun das,India,Delhi,Male,1994-11-30,2025-11-23,N,100.0,1.0
+0695-GISRT,2019-07-17,Organic,2019-10-17,Premium,Monthly,2019-09-07,Billing issues,22.05,1887,66,Yes,Meera kapoor,USA,California,Male,1971-04-25,2022-07-11,Y,20.0,1.0
+0696-OOZRI,2019-09-02,Organic,2020-01-02,Basic,Monthly,,,7.17,686,23,No,Pooja verma,India,Delhi,Female,1981-12-03,,,,
+0697-NSCRG,2019-10-28,Paid,2019-12-28,Premium,Monthly,,,28.85,1779,36,No,Nisha das,India,Karnataka,Non-binary,1986-10-28,2025-12-09,Y,40.0,1.0
+0698-IRKVO,2021-01-14,Refferal,2024-01-14,Standard,Annual,,,15.35,462,4,No,Ananya kapoor,India,Maharashtra,Male,1998-12-04,,,,
+0699-ZBQEW,2022-10-22,Refferal,2024-10-22,Basic,Annual,2024-10-11,Moving,7.77,413,73,Yes,Pooja patel,USA,Texas,Female,,2022-09-10,N,80.0,1.0
+0700-WWBMG,2020-11-25,Paid,2025-11-25,Standard,Annual,,,13.52,1143,26,No,Vivaan iyer,India,West Bengal,Female,1989-11-04,2022-09-15,Y,90.0,1.0
+0701-ZBFQK,2019-09-28,Paid,2023-09-28,Basic,Two Year,,,7.3,549,19,No,Lalita kumar,India,Telangana,Female,1978-06-20,2025-06-20,N,100.0,2.0
+0702-GLULW,2020-04-20,Paid,2024-04-20,Premium,Two Year,,,22.6,576,50,No,Arjun kumar,India,Maharashtra,Female,1966-07-13,,,,
+0703-LDMQC,2021-09-22,Organic,2025-09-22,Basic,Annual,,,6.85,219,15,No,Ishaan gupta,India,Telangana,Female,1961-04-25,,,,
+0704-KOACP,2021-03-16,Refferal,2021-07-16,Standard,Monthly,,,12.42,374,1,No,Tara kapoor,India,Delhi,Male,1972-11-24,,,,
+0705-QHNFR,2021-12-23,Organic,2023-12-23,Premium,Two Year,2023-10-25,Price too high,25.59,2039,23,Yes,Keshav reddy,India,Telangana,Female,2002-06-28,,,,
+0706-YJBFL,2023-10-27,Organic,2023-11-27,Premium,Monthly,2024-01-09,Switched to competitor,19.41,1296,67,Yes,Kavya sharma,India,Uttar Pradesh,Female,1971-08-04,,,,
+0707-OQMRS,2021-01-17,Paid,2021-06-17,Standard,Monthly,,,13.02,1683,4,No,Ananya das,India,Gujarat,Female,1971-10-13,2023-02-01,N,80.0,2.0
+0708-CTFIV,2022-03-10,Paid,2022-08-10,Standard,Monthly,2022-09-02,Price too high,12.38,840,90,Yes,Kavya sharma,India,Telangana,Female,1976-08-07,,,,
+0709-ZHNSB,2019-04-12,Paid,2024-04-12,Standard,Annual,,,11.25,594,1,No,Aditya joshi,India,Maharashtra,,1993-08-02,,,,
+0710-EDSSC,2020-08-27,Paid,2023-08-27,Standard,Annual,,,16.88,290,63,No,Saanvi mehta,USA,Texas,Female,1960-11-28,2025-09-17,N,80.0,1.0
+0711-PEYKL,2023-03-11,Organic,2026-03-11,Standard,Annual,,,15.15,598,34,No,Vivaan iyer,India,Gujarat,Female,1970-04-20,,,,
+0712-USCKY,2022-02-15,Refferal,2022-07-15,Basic,Monthly,,,8.86,506,28,No,Ishaan iyer,India,Uttar Pradesh,Male,1968-09-12,2025-07-08,N,20.0,1.0
+0713-VPULR,2020-03-08,Refferal,2020-06-08,Standard,Monthly,,,13.38,927,19,No,Ishaan gupta,India,West Bengal,Male,1970-07-02,,,,
+0714-YDMNB,2021-01-29,Organic,2021-05-29,Premium,Monthly,,,23.93,1211,37,No,Raghav kumar,Canada,Ontario,Female,1979-11-29,,,,
+0715-YVMNX,2023-07-21,Paid,2023-11-21,Basic,Monthly,,,7.23,235,29,No,Aanya reddy,India,Karnataka,Female,1984-01-02,,,,
+0716-EPSDK,2023-11-04,Paid,2024-11-04,Standard,Annual,2026-12-16,Price too high,11.09,232,77,Yes,Pooja gupta,USA,Texas,Male,1982-11-13,,,,
+0717-PWNKZ,2019-05-26,Organic,2019-07-26,Premium,Monthly,,,18.04,1802,32,No,Meera shah,India,Karnataka,Male,1956-08-03,2023-07-02,N,80.0,2.0
+0718-XTHZZ,2021-05-16,Paid,2022-05-16,Standard,Annual,,,13.53,866,33,No,Aanya kumar,India,Telangana,Female,1984-09-13,,,,
+0719-LDKST,2019-09-22,Paid,2019-12-22,Basic,Monthly,,,6.83,300,22,No,Saanvi reddy,India,Gujarat,Male,1998-11-01,,,,
+0720-HSWSY,2019-04-26,Paid,2022-04-26,Premium,Annual,2022-05-23,Moving,26.93,2117,53,Yes,Meera verma,India,Tamil Nadu,Male,1961-01-02,,,,
+0721-QFQHI,2019-04-22,Refferal,2019-08-22,Basic,Monthly,,,8.28,844,36,No,Aadhya mishra,India,Maharashtra,Female,1984-05-10,,,,
+0722-RZQYN,2022-07-29,Refferal,2026-07-29,Standard,Annual,,,16.78,2000,1,No,Nisha gupta,USA,Texas,Male,1971-11-19,2023-01-27,N,100.0,2.0
+0723-SIDJM,2020-03-15,Paid,2020-07-15,Basic,Monthly,2020-06-26,Billing issues,8.2,771,28,Yes,Keshav singh,India,Tamil Nadu,Male,1978-06-01,,,,
+0724-ORKTV,2022-10-05,Organic,2026-10-05,Premium,Annual,,,29.45,1049,44,No,Nisha reddy,Canada,Ontario,Male,1969-01-30,2022-04-02,N,90.0,1.0
+0725-HWVNA,2020-05-12,Refferal,2026-05-12,Standard,Two Year,2025-04-15,Price too high,15.8,852,58,Yes,Vivaan mishra,India,Maharashtra,Female,1966-02-12,2025-08-08,Y,90.0,2.0
+0726-DRFTE,2022-02-28,Organic,2022-03-28,Premium,Monthly,,,22.31,594,26,No,Ananya gupta,India,West Bengal,Female,1970-12-20,2025-02-05,Y,40.0,1.0
+0727-HGVRH,2022-11-14,Paid,2026-11-14,Basic,Annual,2026-11-26,Price too high,9.13,836,55,Yes,Aditya kapoor,India,Delhi,Female,1999-07-24,2024-09-04,N,70.0,2.0
+0728-TAVCW,2020-01-17,Paid,2024-01-17,Standard,Two Year,2024-01-07,No longer needed,12.43,1699,61,Yes,Priya verma,India,Telangana,Male,1961-03-29,,,,
+0729-TWTOG,2022-06-18,Refferal,2024-06-18,Standard,Annual,,,11.98,540,19,No,Raghav sharma,India,Tamil Nadu,Female,1975-05-27,,,,
+0730-UUHRY,2019-11-23,Refferal,2020-04-23,Standard,Monthly,2020-03-24,Price too high,14.9,864,39,Yes,Kavya shah,India,Delhi,Male,1967-05-09,,,,
+0731-KYZIO,2020-05-29,Paid,2021-05-29,Basic,Annual,2021-07-05,Poor service,7.68,505,58,Yes,Keshav kumar,India,,Female,1958-03-25,2025-05-28,N,20.0,1.0
+0732-AGQUW,2019-10-11,Refferal,2020-01-11,Standard,Monthly,,,14.95,678,10,No,Neha iyer,Canada,Ontario,Male,1955-08-29,2023-12-27,N,90.0,3.0
+0733-VXSQT,2019-01-19,Refferal,2023-01-19,Standard,Annual,,,15.91,1039,38,No,Arjun joshi,India,Tamil Nadu,Female,1990-03-23,,,,
+0734-OPUZH,2020-12-01,Refferal,2021-04-01,Basic,Monthly,,,9.65,600,1,No,Tara kapoor,India,West Bengal,Female,1964-07-29,2024-10-04,N,90.0,1.0
+0735-EREEN,2022-06-28,Organic,2022-11-28,Basic,Monthly,2023-01-13,Switched to competitor,6.49,457,75,Yes,Neha joshi,India,Uttar Pradesh,Male,,,,,
+0736-JLODP,2022-10-11,Paid,2023-02-11,Premium,Monthly,2022-12-29,Switched to competitor,26.69,1640,64,Yes,Tara verma,India,Gujarat,Female,1999-10-27,2025-11-28,Y,30.0,1.0
+0737-GISED,2020-02-22,Paid,2026-02-22,Premium,Two Year,,,24.06,1212,35,No,Nisha patel,India,Gujarat,Female,1961-12-20,,,,
+0738-IBYQR,2023-02-04,Organic,2023-06-04,Basic,Monthly,,,6.82,244,49,No,Arjun sharma,USA,California,Female,1969-04-23,2024-05-03,Y,100.0,3.0
+0739-MOJUI,2020-11-17,Refferal,2022-11-17,Premium,Annual,,,24.03,1502,63,No,Ishaan mehta,India,Karnataka,Female,1982-02-05,2025-04-21,N,90.0,1.0
+0740-FEBNK,2023-08-15,Refferal,2023-12-15,Premium,Monthly,2024-02-07,Billing issues,21.56,1092,75,Yes,Arjun patel,India,Delhi,Female,1956-04-15,,,,
+0741-NCFFI,2023-11-14,Organic,2024-02-14,Premium,Monthly,,,19.99,527,1,No,Aditya verma,India,Delhi,Female,1974-05-01,,,,
+0742-JFTNZ,2023-09-21,Refferal,2024-09-21,Basic,Two Year,2024-09-12,Poor service,9.36,432,29,Yes,Aanya mehta,India,Karnataka,Female,1980-03-12,,,,
+0743-VZARL,2022-07-23,Paid,2026-07-23,Standard,Annual,,,16.67,801,17,No,Lalita iyer,India,Maharashtra,Male,1994-01-21,,,,
+0744-XPQYR,2020-10-07,Refferal,2025-10-07,Basic,Annual,,,6.41,558,30,No,Pooja kapoor,India,Delhi,Female,1988-06-27,,,,
+0745-IXYKO,2022-10-23,Paid,2026-10-23,Premium,Annual,,,26.49,2523,40,No,Pooja das,India,Tamil Nadu,Female,1968-03-30,2025-03-28,Y,50.0,1.0
+0746-HXVJU,2022-05-11,Paid,2026-05-11,Standard,Two Year,,,11.2,945,15,No,Meera das,USA,Texas,Male,1996-11-09,2023-11-06,Y,90.0,1.0
+0747-LBXFN,2019-01-30,Paid,2024-01-30,Premium,Two Year,2025-03-16,Poor service,27.6,1977,58,Yes,Saanvi singh,USA,Texas,Male,1969-04-21,,,,
+0748-YEYNA,2020-03-19,Refferal,2020-05-19,Premium,Monthly,,,21.08,396,14,No,Kabir kapoor,India,Karnataka,Female,1955-05-13,,,,
+0749-BRUWL,2022-01-27,Paid,2024-01-27,Premium,Annual,,,18.89,428,17,No,Diya nair,India,Telangana,Female,2004-03-15,2024-12-03,N,90.0,1.0
+0750-CNSZU,2022-02-25,Paid,2026-02-25,Standard,Two Year,,,11.09,448,1,No,Aanya sharma,India,Delhi,Female,1971-11-24,2025-03-12,N,60.0,1.0
+0751-QYTDL,2023-02-27,Paid,2025-02-27,Basic,Annual,,,9.63,773,11,No,Lalita joshi,India,Tamil Nadu,Male,1973-10-09,,,,
+0752-ICBUO,2021-10-16,Organic,2021-12-16,Standard,Monthly,,,13.38,1044,2,No,Ira shah,India,,Male,1965-09-02,2022-09-07,N,70.0,1.0
+0753-OFGKQ,2023-10-02,Refferal,2025-10-02,Premium,Annual,,,19.69,704,10,No,Pooja reddy,USA,Texas,Male,1958-10-04,,,,
+0754-LARNQ,2022-01-23,Refferal,2023-01-23,Standard,Annual,,,14.93,400,51,No,Pooja reddy,USA,California,Female,1986-06-30,,,,
+0755-QTPSB,2019-04-12,Paid,2019-05-12,Premium,Monthly,,,20.39,1663,11,No,Meera verma,USA,Texas,Male,1963-06-08,,,,
+0756-YCUHC,2020-09-18,Refferal,2021-02-18,Premium,Monthly,,,24.43,955,82,No,Pooja singh,India,Karnataka,Female,1955-12-04,,,,
+0757-TLKRM,2020-10-26,Refferal,2024-10-26,Premium,Annual,,,21.22,817,39,No,Kabir gupta,Canada,Ontario,Male,1959-05-16,,,,
+0758-NDKUO,2022-01-14,Organic,2022-02-14,Premium,Monthly,,,28.29,918,33,No,Aditya kumar,India,Karnataka,Female,1968-11-20,2025-04-20,N,100.0,2.0
+0759-YDRXU,2019-04-14,Organic,2020-04-14,Premium,Annual,,,28.55,1398,12,No,Ananya mishra,India,Delhi,Male,1975-01-17,2024-08-29,Y,80.0,1.0
+0760-SJYOO,2019-07-22,Paid,2019-10-22,Standard,Monthly,,,15.38,1245,44,No,Meera reddy,India,Delhi,Female,1957-02-14,2023-03-29,Y,80.0,1.0
+0761-DAPNY,2021-10-19,Paid,2026-10-19,Standard,Annual,,,12.92,897,18,No,Lalita iyer,India,Tamil Nadu,Female,1994-02-21,,,,
+0762-HTXIK,2019-07-24,Paid,2023-07-24,Standard,Two Year,2023-05-25,Poor service,13.81,277,57,Yes,Rohan patel,India,Karnataka,Non-binary,1957-03-01,,,,
+0763-QNEFV,2021-12-03,Paid,2025-12-03,Premium,Annual,,,28.26,551,81,No,Arjun nair,India,Delhi,Female,1992-01-28,2025-02-13,N,100.0,1.0
+0764-FEUWW,2021-02-22,Organic,2021-05-22,Basic,Monthly,,,6.61,541,28,No,Saanvi nair,Canada,Ontario,Female,1978-11-08,,,,
+0765-YZLOH,2023-04-26,Organic,2025-04-26,Standard,Annual,2025-06-07,Moving,16.59,2153,77,Yes,Arjun singh,India,Uttar Pradesh,Female,1974-03-18,,,,
+0766-BCSMI,2021-04-12,Organic,2025-04-12,Basic,Two Year,2024-03-23,Billing issues,8.04,750,40,Yes,Kavya patel,India,Karnataka,Female,1997-11-08,,,,
+0767-DRCQX,2019-05-11,Paid,2019-07-11,Standard,Monthly,,,12.15,728,29,No,Ananya das,India,West Bengal,Male,1958-11-07,2025-07-07,N,90.0,1.0
+0768-ILQHP,2019-11-12,Organic,2026-11-12,Premium,Two Year,2025-12-24,Moving,22.92,1624,90,Yes,Ira joshi,India,Uttar Pradesh,Female,2000-09-17,,,,
+0769-OJILA,2022-06-06,Organic,2024-06-06,Basic,Annual,,,9.92,530,17,No,Aanya kapoor,India,Karnataka,Male,1962-08-12,,,,
+0770-GFTLV,2020-07-05,Refferal,2021-07-05,Premium,Annual,,,27.23,2876,66,No,Dev mishra,USA,California,Female,1984-05-06,2025-09-15,Y,80.0,1.0
+0771-DTWMJ,2021-09-19,Organic,2026-09-19,Standard,Two Year,2024-08-09,Poor service,11.8,652,69,Yes,Ananya patel,India,Delhi,Female,1997-02-07,,,,
+0772-HOEPV,2021-03-08,Paid,2026-03-08,Basic,Annual,,,7.19,320,18,No,Ananya kapoor,Canada,Ontario,Male,1975-06-10,,,,
+0773-WDOGX,2023-03-20,Organic,2026-03-20,Premium,Annual,2026-03-01,Moving,29.67,2164,67,Yes,Pooja joshi,India,Tamil Nadu,Female,1993-01-09,,,,
+0774-BBANA,2020-05-29,Paid,2023-05-29,Premium,Annual,,,27.93,389,49,No,Meera gupta,India,Telangana,Male,1973-05-05,,,,
+0775-PKPXO,2019-01-03,Organic,2019-06-03,Standard,Monthly,,,12.61,1588,42,No,Raghav verma,India,Uttar Pradesh,Female,1988-08-22,2025-09-20,Y,100.0,1.0
+0776-OZMUJ,2019-07-04,Organic,2019-12-04,Premium,Monthly,2019-12-10,No longer needed,29.69,1424,23,Yes,Diya sharma,India,West Bengal,Female,2004-05-27,,,,
+0777-FUTHM,2020-01-27,Paid,2022-01-27,Basic,Annual,,,6.9,477,15,No,Vivaan verma,India,Gujarat,Male,1978-11-02,,,,
+0778-NKNRW,2020-08-08,Organic,2024-08-08,Standard,Annual,,,14.65,478,25,No,Aditya mehta,India,Maharashtra,Male,1958-09-06,2025-01-03,Y,90.0,2.0
+0779-UPENL,2021-11-17,Refferal,2026-11-17,Premium,Two Year,2026-09-18,Switched to competitor,24.26,1634,53,Yes,Arjun shah,India,Maharashtra,Male,1955-11-19,2024-11-10,N,70.0,2.0
+0780-EYRZT,2023-09-15,Paid,2024-09-15,Standard,Annual,,,15.17,417,42,No,Aarav nair,India,Gujarat,Female,1968-08-11,2024-09-09,N,90.0,2.0
+0781-MJFMB,2019-11-22,Refferal,2020-01-22,Basic,Monthly,,,9.87,989,33,No,Priya patel,USA,California,Male,1979-03-14,,,,
+0782-JBFXJ,2022-01-28,Refferal,2022-06-28,Standard,Monthly,,,11.98,608,3,No,Ira gupta,India,Gujarat,Male,1982-09-04,,,,
+0783-MLBZI,2020-03-05,Organic,2020-07-05,Basic,Monthly,,,8.79,400,37,No,Aarav nair,India,West Bengal,Male,1989-02-08,2025-11-01,N,80.0,3.0
+0784-SNVVG,2022-09-07,Organic,2024-09-07,Standard,Two Year,,,11.54,1680,42,No,Nisha kumar,India,West Bengal,Female,1994-09-02,2025-12-04,N,60.0,1.0
+0785-OEQJQ,2021-08-17,Paid,2023-08-17,Standard,Annual,,,15.66,1309,41,No,Raghav iyer,India,West Bengal,Male,,,,,
+0786-VNJXN,2022-02-27,Organic,2022-07-27,Premium,Monthly,2022-07-20,No longer needed,25.11,1807,76,Yes,Diya gupta,India,Uttar Pradesh,Female,1956-12-17,,,,
+0787-JWMMP,2023-01-24,Organic,2023-05-24,Basic,Monthly,,,7.79,319,46,No,Kabir reddy,India,Tamil Nadu,Female,1987-11-21,,,,
+0788-NDECQ,2023-12-16,Paid,2024-04-16,Premium,Monthly,2024-05-16,Poor service,27.92,3422,64,Yes,Aditya iyer,India,Maharashtra,Male,1975-07-05,2024-03-01,Y,70.0,2.0
+0789-FEJSD,2023-08-15,Paid,2024-01-15,Premium,Monthly,2024-03-08,No longer needed,25.64,1437,53,Yes,Kabir mishra,India,Delhi,Female,1994-02-08,,,,
+0790-FVSMM,2022-04-04,Organic,2022-07-04,Basic,Monthly,,,8.5,453,1,No,Dev nair,USA,Texas,Male,1970-10-14,,,,
+0791-FEVAB,2022-04-30,Refferal,2026-04-30,Premium,Annual,2026-04-27,Price too high,25.48,1644,63,Yes,Rohan nair,India,Karnataka,Female,1979-02-20,,,,
+0792-OEQBO,2020-12-23,Refferal,2023-12-23,Standard,Annual,,,14.61,596,34,No,Kavya mishra,India,Delhi,Male,1979-06-07,2025-08-28,Y,90.0,1.0
+0793-BGEYP,2023-04-10,Refferal,2025-04-10,Basic,Annual,,,7.61,391,35,No,Meera kumar,India,Telangana,Male,1980-01-21,2023-06-11,N,50.0,1.0
+0794-OASRH,2021-06-26,Organic,2021-11-26,Basic,Monthly,,,9.43,762,4,No,Meera nair,India,Maharashtra,Female,1980-10-07,,,,
+0795-CLZWE,2019-11-06,Organic,2020-03-06,Premium,Monthly,2020-03-26,Billing issues,19.3,2076,33,Yes,Kabir nair,USA,California,Male,,2023-10-14,Y,90.0,1.0
+0796-VPUVE,2023-10-07,Refferal,2023-11-07,Premium,Monthly,,,28.53,1258,51,No,Diya verma,India,,Female,1991-12-31,2024-05-24,Y,100.0,2.0
+0797-RGSIL,2023-06-05,Organic,2024-06-05,Premium,Annual,2025-07-13,Billing issues,27.4,1064,54,Yes,Diya kumar,India,Delhi,Male,1982-02-03,,,,
+0798-PFKCF,2023-08-22,Organic,2024-08-22,Standard,Annual,,,15.28,650,43,No,Vivaan kumar,India,Delhi,Male,1992-04-20,,,,
+0799-WNKDC,2019-04-07,Refferal,2019-06-07,Basic,Monthly,2019-06-18,Switched to competitor,7.91,223,55,Yes,Aadhya mishra,India,Karnataka,Female,1981-05-16,,,,
+0800-MPBUN,2020-04-03,Paid,2020-09-03,Premium,Monthly,,,29.15,1491,30,No,Arjun singh,India,Delhi,Female,1955-12-29,2022-04-13,Y,60.0,1.0
+0801-DMDPV,2019-04-05,Refferal,2019-07-05,Basic,Monthly,,,7.67,560,48,No,Aadhya gupta,USA,California,Female,1996-04-17,2022-05-05,Y,70.0,1.0
+0802-XUQNJ,2023-05-23,Paid,2025-05-23,Basic,Annual,,,7.34,169,19,No,Tara iyer,USA,Texas,Female,2004-02-29,2022-06-25,N,80.0,1.0
+0803-BNFUU,2020-04-28,Organic,2022-04-28,Premium,Annual,2022-04-09,Billing issues,28.78,1212,56,Yes,Ishaan das,India,Tamil Nadu,Male,1967-12-01,2022-12-20,N,40.0,1.0
+0804-JPTTS,2023-09-25,Paid,2024-09-25,Premium,Annual,,,28.85,1423,20,No,Ishaan verma,India,Gujarat,Male,1992-06-18,,,,
+0805-CDMGW,2022-06-19,Paid,2024-06-19,Premium,Annual,,,21.28,513,21,No,Meera kapoor,India,Karnataka,Male,1974-08-28,2025-01-13,Y,60.0,2.0
+0806-HWKES,2021-11-08,Refferal,2022-11-08,Basic,Annual,,,7.24,648,23,No,Saanvi nair,India,Uttar Pradesh,Female,1978-02-25,,,,
+0807-UPDAR,2022-12-07,Paid,2023-02-07,Basic,Monthly,,,9.9,567,34,No,Raghav mishra,USA,California,Female,1977-01-02,,,,
+0808-RIJEQ,2022-01-02,Refferal,2024-01-02,Standard,Two Year,,,14.76,1977,20,No,Kabir patel,USA,California,Male,1981-12-11,2025-07-11,N,70.0,1.0
+0809-GWLJH,2019-06-02,Organic,2024-06-02,Premium,Annual,,,23.24,1688,55,No,Ira iyer,Canada,Ontario,Male,1987-07-26,2025-07-21,Y,60.0,1.0
+0810-RTKUM,2023-11-25,Paid,2025-11-25,Premium,Two Year,,,29.67,1811,12,No,Ira singh,India,West Bengal,Male,1991-06-02,,,,
+0811-JOGHI,2021-11-15,Organic,2022-03-15,Standard,Monthly,,,14.44,1885,26,No,Diya verma,USA,California,Male,1974-03-15,2023-09-07,Y,30.0,1.0
+0812-STWRT,2023-08-06,Paid,2025-08-06,Standard,Annual,2026-07-04,No longer needed,15.88,1130,46,Yes,Tara sharma,India,Karnataka,Female,1962-05-21,2024-03-28,N,100.0,2.0
+0813-LSEFK,2020-03-23,Paid,2025-03-23,Premium,Annual,2025-04-06,Billing issues,20.49,2209,83,Yes,Vivaan singh,India,Uttar Pradesh,Female,1970-12-06,,,,
+0814-IOSSE,2019-11-25,Organic,2021-11-25,Premium,Annual,2021-11-15,Billing issues,23.26,2059,58,Yes,Arjun sharma,India,Tamil Nadu,Male,1984-08-14,2024-06-14,N,100.0,3.0
+0815-ZACDY,2019-03-19,Organic,2019-04-19,Standard,Monthly,,,14.35,950,50,No,Saanvi mehta,India,Karnataka,Male,1978-12-25,,,,
+0816-LBFCA,2023-08-10,Refferal,2023-10-10,Standard,Monthly,,,11.53,899,1,No,Priya gupta,Canada,Ontario,Male,1963-08-16,,,,
+0817-JZPNS,2020-12-11,Paid,2023-12-11,Premium,Annual,,,20.96,628,35,No,Neha iyer,India,Tamil Nadu,Female,1981-05-06,,,,
+0818-PYVQL,2020-02-29,Refferal,2020-06-29,Standard,Monthly,,,15.24,858,47,No,Aditya sharma,India,Delhi,Male,1958-04-20,2024-04-05,Y,80.0,2.0
+0819-FRUHA,2022-07-18,Refferal,2025-07-18,Standard,Annual,,,14.89,752,31,No,Aanya reddy,India,Telangana,Female,1976-06-18,2023-09-05,Y,30.0,1.0
+0820-PNGEA,2019-08-24,Refferal,2019-12-24,Basic,Monthly,,,7.34,522,51,No,Rohan verma,India,Maharashtra,Female,1987-09-04,,,,
+0821-GAEZU,2022-09-22,Organic,2023-02-22,Premium,Monthly,,,18.85,1157,19,No,Ishaan mishra,India,Telangana,Male,1995-05-03,,,,
+0822-JKPNT,2020-04-11,Refferal,2023-04-11,Standard,Annual,,,15.0,899,58,No,Ira patel,India,Delhi,Female,1977-06-25,2024-12-22,N,70.0,1.0
+0823-BCHVX,2020-06-06,Organic,2022-06-06,Premium,Annual,,,23.83,567,75,No,Vivaan das,India,Delhi,Female,1992-06-27,,,,
+0824-JZHPF,2022-04-26,Organic,2024-04-26,Premium,Annual,,,22.85,1332,22,No,Ishaan shah,India,Gujarat,Male,1973-12-08,2024-01-02,N,90.0,2.0
+0825-YOGKC,2023-07-21,Organic,2023-10-21,Premium,Monthly,,,18.34,1202,21,No,Tara das,India,Gujarat,Male,1994-01-08,2025-09-06,Y,80.0,1.0
+0826-BHYUY,2019-08-27,Paid,2021-08-27,Standard,Annual,,,13.25,1222,59,No,Priya mishra,USA,California,Female,1960-08-19,,,,
+0827-WVOSZ,2021-04-27,Paid,2021-05-27,Basic,Monthly,,,6.55,504,61,No,Raghav joshi,India,Tamil Nadu,Female,1958-06-22,2024-10-15,N,60.0,2.0
+0828-OUTYL,2019-12-23,Organic,2020-12-23,Basic,Annual,,,9.16,320,19,No,Aditya das,India,West Bengal,Female,,,,,
+0829-LPADB,2020-07-04,Paid,2025-07-04,Basic,Annual,,,6.28,514,21,No,Saanvi kumar,India,Maharashtra,Female,1999-07-22,2025-05-28,N,70.0,3.0
+0830-QZRFI,2022-02-08,Paid,2022-06-08,Standard,Monthly,,,13.14,346,24,No,Aarav joshi,USA,Texas,Male,1972-12-19,2025-02-26,Y,80.0,1.0
+0831-YNAVG,2022-06-12,Organic,2022-08-12,Premium,Monthly,,,21.64,486,3,No,Ira singh,India,Tamil Nadu,Male,1978-01-24,2024-09-16,N,70.0,1.0
+0832-CRVBY,2022-06-17,Paid,2022-08-17,Standard,Monthly,,,11.37,871,11,No,Ishaan mishra,India,Karnataka,Male,1961-11-02,,,,
+0833-MJXGY,2023-12-11,Paid,2024-04-11,Basic,Monthly,,,6.43,512,9,No,Arjun nair,India,Uttar Pradesh,Male,1985-04-13,2025-11-10,N,60.0,2.0
+0834-RXMFT,2020-03-22,Paid,2020-08-22,Standard,Monthly,,,15.4,1761,14,No,Diya das,India,Telangana,Female,1970-10-29,,,,
+0835-WFFGQ,2020-12-30,Paid,2022-12-30,Premium,Annual,,,20.18,1446,29,No,Rohan nair,India,Delhi,Female,1985-09-09,,,,
+0836-ECXRR,2023-07-21,Refferal,2023-12-21,Basic,Monthly,,,6.1,789,34,No,Kavya das,India,West Bengal,Female,1964-04-16,,,,
+0837-PTOBM,2020-10-24,Organic,2020-12-24,Premium,Monthly,,,27.61,2899,61,No,Lalita das,India,Gujarat,Female,,2023-07-19,Y,80.0,1.0
+0838-QMZXW,2023-08-31,Organic,2024-08-31,Standard,Two Year,2024-09-10,Moving,16.54,901,35,Yes,Ira iyer,India,Telangana,Male,1985-05-22,,,,
+0839-MZXHF,2022-01-02,Paid,2022-02-02,Standard,Monthly,2022-05-31,Poor service,13.8,254,74,Yes,Priya nair,India,Delhi,Female,,2024-11-25,N,90.0,1.0
+0840-OBUMO,2021-02-13,Paid,2022-02-13,Standard,Annual,,,15.11,1057,25,No,Vivaan mishra,India,West Bengal,Non-binary,1981-04-29,2024-06-30,N,60.0,2.0
+0841-NKREZ,2019-07-10,Organic,2019-12-10,Standard,Monthly,,,14.15,1126,29,No,Kavya shah,India,West Bengal,Male,1961-09-03,,,,
+0842-SLRAF,2019-10-02,Refferal,2021-10-02,Standard,Two Year,,,11.07,423,43,No,Aadhya patel,USA,California,Female,1963-12-25,2025-06-08,N,80.0,1.0
+0843-PIPGO,2021-06-10,Organic,2021-11-10,Basic,Monthly,,,6.2,326,7,No,Lalita kapoor,India,Tamil Nadu,Female,2004-05-12,,,,
+0844-GMPJM,2019-07-24,Organic,2024-07-24,Standard,Annual,2024-06-20,Price too high,16.78,754,62,Yes,Dev kapoor,India,West Bengal,Female,1958-08-27,2023-09-19,Y,100.0,1.0
+0845-FSJWH,2020-05-27,Paid,2020-09-27,Premium,Monthly,,,22.94,3171,33,No,Vivaan reddy,India,Karnataka,Male,1997-10-16,2025-09-08,N,30.0,1.0
+0846-EDOFC,2023-06-24,Paid,2024-06-24,Standard,Annual,,,11.57,720,39,No,Neha kapoor,India,Delhi,Male,1971-08-11,,,,
+0847-HGLJD,2021-05-16,Organic,2021-08-16,Standard,Monthly,,,16.02,1289,35,No,Raghav verma,USA,Texas,Female,2000-09-22,2025-02-28,Y,100.0,1.0
+0848-YDUEM,2019-10-20,Paid,2026-10-20,Premium,Two Year,,,20.37,1064,79,No,Keshav mishra,India,Gujarat,Female,1989-11-06,,,,
+0849-ZWNSU,2020-01-03,Refferal,2022-01-03,Basic,Annual,2021-11-28,No longer needed,7.61,120,42,Yes,Neha gupta,India,West Bengal,Male,1977-11-16,,,,
+0850-HOOKR,2023-11-26,Paid,2024-02-26,Premium,Monthly,,,18.22,1176,19,No,Ishaan iyer,India,Karnataka,Female,1977-04-27,2025-04-07,N,90.0,1.0
+0851-BVMQL,2023-02-26,Organic,2023-05-26,Basic,Monthly,,,6.1,100,17,No,Neha kumar,USA,California,,1955-04-03,,,,
+0852-IJOYG,2020-06-08,Organic,2020-11-08,Premium,Monthly,2020-12-28,Switched to competitor,19.69,1015,43,Yes,Aadhya shah,USA,Texas,Male,1966-01-21,,,,
+0853-ADWZF,2023-10-05,Organic,2025-10-05,Basic,Annual,2025-08-10,Other,6.53,199,42,Yes,Priya reddy,India,Gujarat,Male,1976-10-12,,,,
+0854-OQEUJ,2022-04-17,Refferal,2022-06-17,Basic,Monthly,2022-04-21,Moving,7.48,288,78,Yes,Ira patel,India,Tamil Nadu,Male,,2024-09-24,N,100.0,1.0
+0855-RMTXJ,2023-04-01,Organic,2023-05-01,Basic,Monthly,2023-04-10,Switched to competitor,9.02,250,83,Yes,Dev joshi,India,Uttar Pradesh,Female,1986-03-17,,,,
+0856-HQDEV,2020-04-11,Organic,2023-04-11,Basic,Annual,,,8.06,293,18,No,Neha reddy,India,Maharashtra,Female,1976-01-12,,,,
+0857-IQOWB,2020-05-13,Organic,2023-05-13,Standard,Annual,,,15.98,607,13,No,Pooja nair,India,Karnataka,Female,1979-05-21,2022-08-19,N,50.0,1.0
+0858-EFIHG,2020-09-15,Organic,2021-01-15,Standard,Monthly,,,15.63,874,39,No,Nisha gupta,USA,Texas,Female,2004-11-16,2022-09-13,Y,90.0,1.0
+0859-QHLWJ,2019-12-21,Refferal,2020-05-21,Standard,Monthly,2020-06-25,Poor service,13.57,370,43,Yes,Aarav reddy,India,West Bengal,Female,1985-08-14,,,,
+0860-PZKEA,2020-05-21,Paid,2020-09-21,Premium,Monthly,,,26.03,3399,42,No,Arjun verma,USA,Texas,Male,1987-01-07,,,,
+0861-SRYSC,2022-09-17,Organic,2025-09-17,Basic,Annual,,,8.48,394,34,No,Lalita sharma,India,Gujarat,Male,1993-08-26,,,,
+0862-ECBWO,2020-11-16,Paid,2024-11-16,Standard,Annual,,,13.22,779,1,No,Pooja nair,India,Karnataka,Male,1964-03-16,,,,
+0863-AKTCG,2023-04-14,Paid,2026-04-14,Standard,Two Year,,,15.72,612,60,No,Keshav patel,USA,Texas,Female,1995-05-11,,,,
+0864-ERXIG,2021-05-02,Refferal,2021-08-02,Standard,Monthly,,,15.69,578,65,No,Rohan joshi,India,Tamil Nadu,Female,2003-07-17,2023-11-14,N,70.0,1.0
+0865-HQDVA,2022-11-30,Paid,2023-02-28,Standard,Monthly,,,15.65,2078,17,No,Saanvi mehta,Canada,Ontario,Female,1975-07-29,2023-08-13,N,50.0,1.0
+0866-RWIMZ,2023-01-13,Paid,2023-03-13,Standard,Monthly,,,12.24,1219,22,No,Keshav singh,India,Maharashtra,Male,1979-09-11,2025-09-12,N,90.0,1.0
+0867-OHLZS,2019-09-18,Refferal,2024-09-18,Premium,Annual,,,28.65,725,35,No,Nisha singh,India,Uttar Pradesh,Male,1975-03-30,,,,
+0868-EPQQO,2023-03-27,Paid,2025-03-27,Premium,Two Year,2026-03-27,Other,19.8,343,61,Yes,Priya verma,India,Karnataka,Female,1969-04-09,2023-12-23,N,70.0,1.0
+0869-NQIJO,2022-08-13,Organic,2026-08-13,Basic,Annual,,,8.97,292,43,No,Ira patel,India,Karnataka,Female,1968-10-16,,,,
+0870-ULJGH,2022-09-12,Paid,2023-02-12,Standard,Monthly,,,13.99,1215,70,No,Meera singh,USA,California,Male,1984-08-11,2025-08-21,N,70.0,3.0
+0871-AVWIM,2023-05-27,Refferal,2023-10-27,Basic,Monthly,,,7.17,421,26,No,Tara das,USA,,Male,1974-03-19,2022-11-07,Y,100.0,1.0
+0872-AXYMA,2023-03-21,Refferal,2024-03-21,Premium,Two Year,2024-05-10,Price too high,18.92,857,39,Yes,Raghav iyer,India,Delhi,Male,1959-10-29,,,,
+0873-LHGAJ,2019-07-27,Paid,2019-12-27,Premium,Monthly,,,20.35,302,2,No,Raghav das,India,Delhi,Female,2003-05-11,2023-12-17,Y,90.0,1.0
+0874-KOKET,2023-07-10,Organic,2023-09-10,Standard,Monthly,,,11.34,1357,15,No,Aditya mehta,Canada,Ontario,Male,2003-03-24,,,,
+0875-KJGKG,2019-07-15,Refferal,2019-12-15,Standard,Monthly,,,15.88,1968,29,No,Kavya singh,USA,Texas,Female,1963-01-07,2023-12-06,N,90.0,1.0
+0876-TXURH,2019-10-14,Organic,2020-01-14,Premium,Monthly,2019-11-30,Moving,20.49,834,90,Yes,Aarav das,India,Maharashtra,Female,,,,,
+0877-TVKWE,2023-04-23,Refferal,2023-08-23,Standard,Monthly,,,12.09,787,19,No,Arjun reddy,India,Gujarat,Female,1998-02-18,,,,
+0878-HQQHQ,2023-08-30,Organic,2026-08-30,Premium,Annual,,,21.55,1122,34,No,Kavya joshi,India,West Bengal,Female,1965-05-01,2024-01-12,Y,80.0,1.0
+0879-EABNE,2022-05-09,Paid,2022-07-09,Premium,Monthly,,,29.16,2404,29,No,Ishaan singh,Canada,Ontario,Male,1961-11-15,,,,
+0880-CGSSG,2019-01-24,Refferal,2019-06-24,Standard,Monthly,,,14.02,722,53,No,Aarav joshi,India,Maharashtra,Male,1959-05-20,2024-12-23,N,80.0,1.0
+0881-DMIIU,2021-04-27,Refferal,2025-04-27,Premium,Annual,,,21.5,1506,80,No,Raghav verma,India,West Bengal,Male,1966-01-11,,,,
+0882-ZMUIV,2019-02-22,Paid,2019-07-22,Basic,Monthly,2019-06-06,Price too high,6.86,100,44,Yes,Aanya sharma,India,Maharashtra,Male,2004-07-27,2023-02-01,N,40.0,1.0
+0883-YBUBM,2019-12-14,Paid,2020-05-14,Basic,Monthly,,,6.44,277,20,No,Rohan singh,USA,California,Male,2002-03-05,2025-09-03,N,70.0,1.0
+0884-EVVVD,2023-02-06,Refferal,2024-02-06,Basic,Annual,2024-01-11,No longer needed,6.9,253,75,Yes,Neha iyer,India,Maharashtra,Female,1978-06-21,,,,
+0885-TGULT,2023-09-03,Refferal,2025-09-03,Premium,Annual,,,21.27,551,43,No,Neha patel,India,Gujarat,Male,2002-05-26,,,,
+0886-ALUNZ,2022-01-22,Refferal,2025-01-22,Basic,Annual,,,8.9,839,66,No,Ira mehta,USA,Texas,Female,1982-08-03,,,,
+0887-MRIIQ,2020-03-19,Refferal,2020-06-19,Premium,Monthly,,,19.08,921,41,No,Aditya reddy,India,Tamil Nadu,Non-binary,1977-08-05,,,,
+0888-BYNGQ,2022-04-23,Organic,2023-04-23,Basic,Annual,,,6.18,891,22,No,Raghav iyer,India,Delhi,Male,1991-03-07,,,,
+0889-FXWFC,2019-11-05,Refferal,2023-11-05,Standard,Annual,,,16.54,1673,41,No,Ira das,India,West Bengal,Female,1982-08-10,2022-07-28,N,70.0,1.0
+0890-QIEHD,2019-05-29,Refferal,2025-05-29,Basic,Two Year,2026-07-16,Billing issues,6.98,460,77,Yes,Aanya nair,India,Gujarat,Female,2004-11-20,2025-07-21,Y,50.0,2.0
+0891-UABUM,2020-11-05,Refferal,2021-02-05,Basic,Monthly,2021-01-01,No longer needed,9.98,222,71,Yes,Pooja joshi,India,Maharashtra,Female,1980-12-27,2025-03-17,N,100.0,2.0
+0892-PJCEC,2022-03-04,Refferal,2024-03-04,Standard,Two Year,,,16.01,313,40,No,Aanya patel,India,Tamil Nadu,Male,1983-04-08,2024-10-19,N,70.0,1.0
+0893-QYZQB,2021-02-21,Organic,2021-05-21,Standard,Monthly,,,11.58,375,51,No,Vivaan gupta,India,Karnataka,Female,2003-11-03,2022-09-09,N,10.0,1.0
+0894-QSUDG,2020-02-21,Organic,2022-02-21,Premium,Two Year,,,26.17,1377,53,No,Tara patel,India,West Bengal,Female,1958-02-12,2022-07-26,Y,30.0,1.0
+0895-ZUTUL,2020-09-13,Paid,2022-09-13,Basic,Two Year,,,9.87,1067,57,No,Lalita iyer,Canada,Ontario,,1991-07-14,,,,
+0896-FRJDX,2019-07-08,Refferal,2019-12-08,Standard,Monthly,,,16.1,667,42,No,Lalita singh,India,West Bengal,,1965-01-18,2024-02-24,N,80.0,2.0
+0897-MLHSE,2019-06-03,Paid,2024-06-03,Basic,Annual,,,9.87,571,26,No,Tara kapoor,USA,,Male,1965-09-27,2022-03-10,N,80.0,1.0
+0898-EJTHV,2020-08-26,Refferal,2024-08-26,Premium,Two Year,,,18.85,273,32,No,Arjun mishra,India,Tamil Nadu,Female,1961-05-12,2024-12-19,N,60.0,1.0
+0899-XOBEH,2021-10-19,Refferal,2021-11-19,Premium,Monthly,2021-12-02,Switched to competitor,29.82,927,79,Yes,Ira kumar,USA,California,Female,1967-07-01,,,,
+0900-GJAQJ,2019-09-01,Paid,2019-10-01,Basic,Monthly,2019-09-13,Moving,8.83,279,38,Yes,Aditya patel,India,Telangana,Female,1992-07-10,,,,
+0901-EAWUG,2022-09-20,Organic,2022-11-20,Standard,Monthly,,,11.39,934,37,No,Raghav reddy,India,Maharashtra,Female,1985-04-11,,,,
+0902-SROKN,2020-10-23,Paid,2021-02-23,Premium,Monthly,2021-01-11,Billing issues,21.73,1478,47,Yes,Keshav mishra,India,Maharashtra,Male,1958-10-13,2025-12-12,Y,30.0,1.0
+0903-MOPIQ,2023-07-15,Paid,2023-11-15,Premium,Monthly,,,24.5,1086,30,No,Pooja reddy,India,West Bengal,Female,1968-10-25,,,,
+0904-CNBVD,2021-05-22,Organic,2021-08-22,Premium,Monthly,,,24.83,1403,55,No,Lalita singh,India,West Bengal,Female,2000-09-02,,,,
+0905-WFMCO,2021-01-26,Paid,2021-04-26,Standard,Monthly,,,13.7,1306,33,No,Tara sharma,India,Tamil Nadu,Female,1981-01-19,2023-12-31,N,20.0,3.0
+0906-VRNSG,2021-01-15,Organic,2024-01-15,Basic,Annual,2024-02-05,No longer needed,9.4,502,55,Yes,Tara kapoor,USA,Texas,Female,2004-05-14,,,,
+0907-JPBYF,2021-04-07,Refferal,2021-07-07,Standard,Monthly,2021-08-27,Price too high,13.19,232,27,Yes,Kavya shah,India,Maharashtra,Male,1959-04-06,,,,
+0908-MXCUB,2019-06-19,Paid,2019-09-19,Basic,Monthly,2019-11-02,Other,9.35,509,69,Yes,Nisha iyer,India,Delhi,Female,1991-02-21,,,,
+0909-OYKJS,2020-01-04,Paid,2020-06-04,Standard,Monthly,2020-04-05,No longer needed,15.66,405,67,Yes,Aditya kapoor,USA,California,Female,1995-12-05,2022-09-20,Y,80.0,1.0
+0910-VGBBH,2022-01-13,Organic,2025-01-13,Basic,Annual,,,7.93,138,73,No,Kavya kapoor,India,Tamil Nadu,Male,1956-11-28,2023-02-02,Y,30.0,2.0
+0911-YYCSN,2020-01-29,Organic,2021-01-29,Basic,Annual,,,7.39,161,23,No,Ishaan das,India,Gujarat,Female,1981-05-31,,,,
+0912-ENGQE,2022-02-04,Organic,2022-04-04,Premium,Monthly,2022-03-10,Moving,19.85,1048,59,Yes,Meera das,USA,Texas,Male,1965-07-24,2024-08-16,N,40.0,1.0
+0913-TKCQJ,2020-01-30,Refferal,2020-06-30,Premium,Monthly,2020-06-04,Poor service,25.14,365,59,Yes,Neha kumar,India,Telangana,Female,,,,,
+0914-LRWEE,2021-07-15,Organic,2022-07-15,Basic,Annual,,,7.48,410,61,No,Ishaan kapoor,India,West Bengal,Female,1965-07-27,2023-10-05,N,90.0,2.0
+0915-KIEZL,2020-12-11,Organic,2023-12-11,Basic,Annual,,,7.26,609,28,No,Ira joshi,USA,Texas,Male,1968-02-26,2024-06-23,Y,100.0,1.0
+0916-JIZIJ,2023-04-19,Refferal,2025-04-19,Basic,Annual,2025-06-16,Billing issues,9.68,454,60,Yes,Ira patel,Canada,Ontario,Male,1998-03-27,2023-02-06,Y,90.0,1.0
+0917-TLSPO,2022-09-23,Organic,2023-01-23,Premium,Monthly,,,29.76,1871,42,No,Lalita singh,India,Tamil Nadu,Female,1990-10-07,,,,
+0918-FTYGZ,2019-09-19,Refferal,2021-09-19,Basic,Two Year,,,6.08,372,33,No,Raghav sharma,India,Delhi,Male,1997-12-02,2025-02-22,Y,70.0,2.0
+0919-LKSZP,2020-11-05,Organic,2020-12-05,Premium,Monthly,,,21.98,2544,21,No,Keshav patel,India,West Bengal,Female,2000-03-16,2022-12-23,N,50.0,1.0
+0920-NZHHF,2022-09-05,Organic,2023-01-05,Premium,Monthly,,,22.91,2707,33,No,Nisha joshi,Canada,Ontario,Female,1960-01-09,,,,
+0921-WAVRH,2022-02-01,Paid,2022-03-01,Premium,Monthly,,,24.11,1368,51,No,Neha verma,India,Gujarat,Female,1994-10-09,2023-05-01,N,90.0,1.0
+0922-OOYEA,2020-03-30,Paid,2024-03-30,Premium,Annual,,,25.7,3100,9,No,Vivaan iyer,India,West Bengal,Female,1969-07-24,,,,
+0923-JDJPG,2022-02-17,Refferal,2023-02-17,Premium,Annual,2023-03-13,No longer needed,19.74,1827,57,Yes,Tara joshi,India,Karnataka,Non-binary,1999-02-23,2024-03-10,N,100.0,2.0
+0924-VCKXT,2020-05-28,Refferal,2024-05-28,Premium,Two Year,,,22.82,1416,15,No,Kavya joshi,India,Maharashtra,Male,1990-08-23,,,,
+0925-SUEVR,2020-10-23,Paid,2026-10-23,Standard,Two Year,,,14.54,735,53,No,Diya patel,India,Gujarat,Male,1985-12-05,2022-09-16,Y,100.0,1.0
+0926-OXPHT,2020-01-18,Paid,2021-01-18,Standard,Annual,,,14.61,659,1,No,Diya patel,India,Delhi,Non-binary,1955-01-16,,,,
+0927-OCBUJ,2021-01-05,Organic,2025-01-05,Premium,Two Year,,,27.6,887,18,No,Keshav kumar,India,West Bengal,Male,1965-11-17,,,,
+0928-VKWWF,2021-03-06,Organic,2021-07-06,Basic,Monthly,,,6.92,344,37,No,Diya mehta,India,Maharashtra,Male,1967-08-21,,,,
+0929-QPAUJ,2019-06-19,Organic,2019-08-19,Standard,Monthly,,,13.48,885,61,No,Priya nair,India,Karnataka,Female,1990-09-27,,,,
+0930-HBODN,2020-09-04,Paid,2025-09-04,Basic,Annual,2025-07-08,Billing issues,6.55,343,53,Yes,Priya kapoor,India,Delhi,Female,1963-04-12,,,,
+0931-FBTKL,2021-03-27,Paid,2023-03-27,Premium,Annual,,,25.34,897,18,No,Tara mishra,Canada,Ontario,Male,1985-07-07,,,,
+0932-PNFHK,2023-10-27,Paid,2024-10-27,Basic,Two Year,,,8.12,403,67,No,Lalita joshi,Canada,Ontario,Female,1970-11-25,2022-06-04,N,80.0,1.0
+0933-DCOBK,2019-12-23,Organic,2020-05-23,Basic,Monthly,2020-05-21,Billing issues,9.06,504,26,Yes,Diya joshi,Canada,Ontario,Male,1993-06-17,,,,
+0934-CNUDD,2020-11-08,Refferal,2021-03-08,Premium,Monthly,,,19.29,890,1,No,Aarav verma,India,Maharashtra,Male,1987-10-03,,,,
+0935-OMQFQ,2019-02-28,Organic,2019-06-28,Premium,Monthly,2019-06-03,Switched to competitor,27.7,802,63,Yes,Aarav das,India,West Bengal,Female,1987-11-03,2022-11-22,N,30.0,1.0
+0936-TGBUI,2023-04-12,Organic,2023-06-12,Premium,Monthly,,,27.53,1075,19,No,Saanvi singh,India,Delhi,Female,,,,,
+0937-YCRLJ,2023-10-04,Organic,2024-03-04,Basic,Monthly,2024-02-08,Moving,8.09,218,34,Yes,Dev das,USA,,Female,,2024-09-28,Y,100.0,2.0
+0938-IPAHZ,2021-06-10,Refferal,2021-11-10,Premium,Monthly,2021-11-12,Switched to competitor,19.08,1220,69,Yes,Ira iyer,USA,Texas,Male,2003-08-26,2023-06-25,N,70.0,1.0
+0939-QZLDB,2023-08-26,Organic,2023-11-26,Basic,Monthly,,,7.62,486,34,No,Neha patel,Canada,Ontario,Female,2004-08-29,2023-01-06,N,90.0,1.0
+0940-VFJTW,2021-01-05,Organic,2026-01-05,Basic,Annual,,,9.59,351,18,No,Rohan kumar,India,Karnataka,Male,1987-01-09,2022-06-06,Y,80.0,1.0
+0941-CBYYW,2021-03-22,Refferal,2021-05-22,Standard,Monthly,,,15.5,581,4,No,Aditya gupta,India,Tamil Nadu,Female,1989-02-17,2024-12-26,N,30.0,2.0
+0942-VASCL,2019-11-18,Organic,2022-11-18,Premium,Annual,,,27.35,347,47,No,Priya iyer,India,West Bengal,Female,2000-05-18,,,,
+0943-AFNFN,2021-05-06,Organic,2021-10-06,Basic,Monthly,2021-09-07,No longer needed,6.41,212,68,Yes,Aarav verma,India,Telangana,Male,2002-01-17,,,,
+0944-GMSDS,2022-05-22,Refferal,2025-05-22,Basic,Annual,,,6.0,247,28,No,Pooja reddy,India,West Bengal,Male,1984-10-09,,,,
+0945-APRBE,2020-11-30,Paid,2021-03-30,Basic,Monthly,,,6.73,692,66,No,Kavya verma,India,Tamil Nadu,Female,1971-05-18,2025-02-05,Y,90.0,1.0
+0946-HUQBR,2022-12-04,Paid,2024-12-04,Premium,Annual,,,22.41,558,8,No,Tara gupta,USA,Texas,Male,2002-10-16,,,,
+0947-AKHWR,2022-04-01,Organic,2026-04-01,Basic,Two Year,,,5.99,370,1,No,Kabir patel,India,West Bengal,Female,1969-10-01,2024-05-28,N,90.0,1.0
+0948-WAWQG,2019-10-07,Organic,2020-10-07,Standard,Annual,,,14.9,1976,16,No,Saanvi singh,India,West Bengal,Male,1970-01-16,2024-10-14,Y,60.0,3.0
+0949-JZCIW,2020-08-06,Refferal,2020-11-06,Standard,Monthly,,,15.39,503,29,No,Lalita iyer,Canada,Ontario,Female,1964-07-12,2022-07-19,Y,50.0,1.0
+0950-NENLY,2019-08-31,Refferal,2022-08-31,Basic,Annual,,,8.7,326,34,No,Pooja mehta,India,Telangana,Female,1998-10-05,,,,
+0951-AGNIK,2021-07-13,Paid,2024-07-13,Standard,Two Year,,,15.26,543,25,No,Nisha reddy,India,Karnataka,Male,1998-03-04,,,,
+0952-EJJQG,2022-08-20,Refferal,2026-08-20,Basic,Two Year,,,6.49,224,37,No,Aditya shah,India,West Bengal,Male,1982-08-05,2024-03-08,Y,50.0,1.0
+0953-ZNVQW,2022-08-20,Organic,2023-01-20,Basic,Monthly,2023-02-21,Switched to competitor,7.62,343,29,Yes,Tara mishra,India,West Bengal,Male,1997-09-09,2024-03-19,N,70.0,1.0
+0954-XVAOH,2019-05-22,Refferal,2023-05-22,Standard,Annual,,,14.75,491,58,No,Dev das,India,Delhi,Male,1964-10-15,,,,
+0955-DXRCJ,2023-08-19,Refferal,2023-12-19,Basic,Monthly,2023-11-14,Poor service,7.33,596,53,Yes,Nisha iyer,India,Uttar Pradesh,,1960-05-24,,,,
+0956-YPQFG,2022-04-14,Paid,2022-06-14,Standard,Monthly,,,15.9,813,52,No,Rohan kapoor,India,Telangana,Female,1991-01-31,2025-03-19,Y,100.0,2.0
+0957-DZXIO,2021-04-28,Organic,2021-08-28,Basic,Monthly,,,6.32,390,36,No,Ira das,USA,California,Female,2000-06-08,2024-02-12,Y,90.0,1.0
+0958-FDOUW,2019-03-24,Refferal,2019-05-24,Standard,Monthly,,,15.97,688,39,No,Neha shah,India,Tamil Nadu,Female,2003-07-26,2024-05-12,N,90.0,1.0
+0959-ISNDZ,2022-03-02,Refferal,2026-03-02,Basic,Two Year,2026-01-19,Billing issues,8.8,347,66,Yes,Nisha kapoor,India,Delhi,Non-binary,,2024-05-02,Y,100.0,2.0
+0960-ZDYXI,2022-07-06,Refferal,2026-07-06,Standard,Annual,2026-07-07,Poor service,14.67,1892,63,Yes,Aadhya joshi,India,Delhi,Female,1982-07-12,2024-10-23,N,90.0,1.0
+0961-OYDIW,2019-07-31,Paid,2024-07-31,Basic,Annual,,,9.2,485,42,No,Aarav shah,India,Karnataka,Female,1973-09-10,,,,
+0962-STWKK,2020-03-06,Paid,2024-03-06,Basic,Two Year,,,6.37,694,56,No,Nisha verma,Canada,Ontario,Male,2002-01-30,,,,
+0963-LYXYH,2023-07-05,Organic,2023-11-05,Standard,Monthly,,,12.75,1631,33,No,Neha verma,India,,Female,1981-04-04,,,,
+0964-UCETP,2023-11-20,Organic,2025-11-20,Basic,Two Year,,,7.94,538,44,No,Rohan iyer,Canada,Ontario,Male,1974-08-06,,,,
+0965-GOGGR,2023-07-13,Paid,2026-07-13,Standard,Two Year,,,15.03,1208,28,No,Nisha patel,India,Maharashtra,Female,1982-05-08,2025-10-06,Y,70.0,1.0
+0966-JRMNP,2021-04-21,Refferal,2021-08-21,Premium,Monthly,,,21.51,563,58,No,Lalita singh,India,Telangana,Female,1957-03-04,2024-03-31,N,80.0,1.0
+0967-SJWMD,2020-08-12,Paid,2021-08-12,Basic,Annual,,,7.22,186,16,No,Lalita joshi,India,Tamil Nadu,Female,,2025-04-20,Y,70.0,2.0
+0968-FATAH,2022-03-30,Organic,2022-08-30,Standard,Monthly,,,12.95,855,66,No,Diya kapoor,USA,Texas,Male,1995-09-10,,,,
+0969-KTZTB,2023-08-04,Refferal,2026-08-04,Basic,Annual,,,8.99,763,29,No,Pooja kumar,India,Karnataka,Female,1996-01-06,2025-03-11,Y,100.0,1.0
+0970-YZWMI,2020-04-18,Paid,2021-04-18,Premium,Annual,,,23.28,1146,1,No,Tara verma,India,Delhi,Female,1974-03-17,2024-09-23,Y,50.0,1.0
+0971-LGKBT,2023-11-10,Organic,2024-01-10,Premium,Monthly,,,19.31,2058,32,No,Rohan shah,India,Delhi,Female,1976-03-19,2025-09-17,Y,90.0,1.0
+0972-JIPTP,2020-01-17,Refferal,2020-03-17,Standard,Monthly,,,16.35,1905,16,No,Priya iyer,India,West Bengal,Male,1965-12-16,2022-04-19,Y,80.0,1.0
+0973-NWUNL,2022-09-30,Organic,2023-09-30,Standard,Annual,,,16.45,1520,46,No,Nisha iyer,India,Tamil Nadu,Female,1999-09-09,,,,
+0974-VBZNK,2021-02-04,Refferal,2021-07-04,Standard,Monthly,2021-05-08,Moving,15.18,425,41,Yes,Vivaan shah,India,Karnataka,Female,1969-07-17,,,,
+0975-TONQB,2019-10-02,Organic,2020-02-02,Premium,Monthly,,,26.16,1886,21,No,Saanvi nair,India,Telangana,Male,1967-05-29,,,,
+0976-HKHVL,2020-01-31,Organic,2020-03-31,Premium,Monthly,,,18.66,1252,1,No,Keshav singh,India,Maharashtra,Female,2004-02-29,,,,
+0977-KPBND,2023-01-09,Refferal,2025-01-09,Standard,Two Year,,,15.59,620,20,No,Aadhya joshi,USA,California,Male,1994-04-30,,,,
+0978-VLSCU,2020-03-25,Organic,2025-03-25,Standard,Annual,2025-02-10,Price too high,12.19,1584,6,Yes,Aarav mehta,India,Maharashtra,Male,1973-02-13,2025-02-18,Y,50.0,1.0
+0979-YSDKL,2023-08-10,Paid,2025-08-10,Premium,Two Year,,,26.1,2148,1,No,Rohan kumar,India,Karnataka,Male,1986-02-13,2025-04-01,N,70.0,2.0
+0980-EPSFL,2023-08-01,Refferal,2024-01-01,Basic,Monthly,,,6.81,528,45,No,Pooja sharma,USA,California,Female,1986-03-30,2022-05-18,Y,80.0,1.0
+0981-GRXUS,2022-03-26,Refferal,2022-08-26,Basic,Monthly,,,9.74,666,45,No,Priya patel,USA,California,Female,1992-04-13,2023-11-30,Y,70.0,1.0
+0982-DCLJN,2023-02-24,Paid,2025-02-24,Standard,Annual,,,11.04,700,38,No,Keshav singh,India,Delhi,Male,1965-05-14,,,,
+0983-JUNYJ,2023-12-30,Refferal,2024-05-30,Basic,Monthly,,,6.09,591,10,No,Arjun patel,USA,Texas,Male,1963-01-03,2022-12-23,Y,70.0,1.0
+0984-JTXOR,2023-01-04,Refferal,2024-01-04,Basic,Annual,,,6.57,793,29,No,Meera kapoor,India,Telangana,Male,2002-06-22,,,,
+0985-DWESK,2020-03-16,Paid,2020-04-16,Basic,Monthly,,,6.42,226,29,No,Meera joshi,India,Maharashtra,Male,1971-01-17,,,,
+0986-ITLQD,2023-05-31,Refferal,2025-05-31,Premium,Two Year,2025-06-07,Other,28.52,2503,31,Yes,Neha nair,India,Maharashtra,,1990-06-02,,,,
+0987-DFQGL,2023-01-31,Paid,2026-01-31,Standard,Annual,2025-12-09,No longer needed,14.82,489,85,Yes,Saanvi kumar,India,Delhi,Female,1956-07-14,,,,
+0988-WOAWG,2021-02-27,Refferal,2026-02-27,Basic,Two Year,,,8.74,321,47,No,Aanya joshi,India,Maharashtra,Female,1974-04-03,,,,
+0989-PMKCP,2019-07-31,Organic,2019-09-30,Standard,Monthly,,,12.85,491,25,No,Keshav verma,India,Delhi,Male,1979-09-18,,,,
+0990-GOQOV,2022-07-02,Paid,2023-07-02,Standard,Annual,,,14.09,602,30,No,Ishaan reddy,India,Delhi,Male,1957-04-20,,,,
+0991-BDQAW,2023-09-18,Paid,2026-09-18,Standard,Annual,,,11.21,477,34,No,Meera iyer,USA,California,Female,1960-07-08,2023-04-18,N,50.0,3.0
+0992-RVHXB,2023-06-07,Organic,2025-06-07,Standard,Two Year,,,16.37,1311,1,No,Kabir mishra,India,Telangana,Male,1983-08-29,,,,
+0993-KERPR,2021-09-17,Refferal,2025-09-17,Basic,Annual,,,6.42,322,25,No,Diya reddy,India,Maharashtra,Male,1987-08-01,,,,
+0994-PUELP,2021-05-15,Refferal,2021-10-15,Premium,Monthly,,,23.63,1227,16,No,Dev verma,India,Telangana,Female,1988-05-15,,,,
+0995-YCHJJ,2022-12-30,Organic,2024-12-30,Basic,Annual,,,7.65,193,9,No,Vivaan das,India,Maharashtra,Male,2004-10-14,2022-06-19,Y,70.0,1.0
+0996-BLOHD,2020-11-12,Paid,2025-11-12,Basic,Two Year,2026-12-04,No longer needed,7.49,307,49,Yes,Kabir das,India,Uttar Pradesh,Male,,,,,
+0997-SHNNS,2020-11-01,Refferal,2021-01-01,Premium,Monthly,,,22.43,1321,65,No,Ishaan gupta,India,Uttar Pradesh,Female,1964-08-20,,,,
+0998-PCSQZ,2022-09-05,Paid,2026-09-05,Basic,Annual,,,7.12,384,42,No,Meera iyer,India,Gujarat,Female,1959-11-01,,,,
+0999-MRYZH,2023-05-10,Paid,2026-05-10,Premium,Annual,,,18.51,1651,18,No,Arjun iyer,India,,Male,1970-09-12,,,,
+1000-PINZJ,2021-05-26,Refferal,2026-05-26,Basic,Annual,,,6.01,116,41,No,Priya sharma,USA,California,Non-binary,1977-10-07,,,,
